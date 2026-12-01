@@ -3,7 +3,7 @@ import Icon from '../components/Icon';
 import StatusTag from '../components/StatusTag';
 import { hubModules, project, type IconName } from '../hub.config';
 import { formatDate, syncedAt } from '../lib/content';
-import { categories, diffRoute, itemsOf } from '../lib/diferencias';
+import { brechas } from '../lib/brechas';
 import s from './Home.module.css';
 
 interface HubCard {
@@ -15,23 +15,20 @@ interface HubCard {
 }
 
 export default function Hub() {
-  const total = categories.reduce((n, c) => n + itemsOf(c.id).length, 0);
-  const docs = hubModules.reduce((n, m) => n + m.docs.length, 0);
-
   const cards: HubCard[] = [
     {
-      to: diffRoute(categories[0]?.id ?? 'componentes'),
+      to: '/brechas/alta',
       icon: 'diff',
-      title: 'Diferencias',
-      description: `${total} diferencias entre Figma y la web (producción y dev), con capturas lado a lado.`,
-      status: 'En revisión',
+      title: 'Brechas Figma · web DEV · prototipo',
+      description: `${brechas.items.length} puntos del envío internacional sin fines comerciales: alta, Mis envíos y Gestionar. Relevado el 01/12/2026.`,
+      status: 'Vigente',
     },
     {
-      to: '/documentacion',
+      to: '/anterior',
       icon: 'docs',
-      title: 'Documentación',
-      description: `${docs} documentos: auditoría, planes, tareas de Figma y handoff para desarrollo.`,
-      status: 'En revisión',
+      title: 'Versión anterior',
+      description: 'Diferencias y documentación hasta el 16/11/2026 (Design System contra la landing y auditoría del 10/11).',
+      status: 'Deprecada',
     },
   ];
 

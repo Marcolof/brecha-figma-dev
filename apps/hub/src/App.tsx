@@ -8,6 +8,9 @@ import DocPage from './pages/DocPage';
 import NotFound from './pages/NotFound';
 import DiffList from './pages/DiffList';
 import DiffDetail from './pages/DiffDetail';
+import BrechasList from './pages/BrechasList';
+import BrechasDetail from './pages/BrechasDetail';
+import Archive from './pages/Archive';
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -23,6 +26,10 @@ export default function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Hub />} />
+        <Route path="/brechas" element={<Navigate to="/brechas/alta" replace />} />
+        <Route path="/brechas/:tab" element={<BrechasList />} />
+        <Route path="/brechas/:tab/:num" element={<BrechasDetail />} />
+        <Route path="/anterior" element={<Archive />} />
         <Route path="/diferencias" element={<Navigate to="/diferencias/componentes" replace />} />
         <Route path="/diferencias/:tab" element={<DiffList />} />
         <Route path="/diferencias/:tab/:id" element={<DiffDetail />} />

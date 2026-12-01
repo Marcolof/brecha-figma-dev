@@ -11,7 +11,7 @@ const workRoot = resolve(repoRoot, '..'); // «Book de componentes CORREO»
 const dest = join(repoRoot, 'packages', 'content', 'src');
 
 // Carpetas de origen que forman el reporte. PEI-166 no se publica.
-const SOURCES = ['auditoria-brecha', 'design-system-handoff', 'propuestas'];
+const SOURCES = ['auditoria-brecha', 'design-system-handoff', 'propuestas', 'relevamiento-2026-12'];
 
 const missing = SOURCES.filter((s) => !existsSync(join(workRoot, s)));
 if (missing.length) {

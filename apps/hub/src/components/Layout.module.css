@@ -98,3 +98,18 @@
   margin: 0 auto;
   padding: 32px var(--gutter) 64px;
 }
+
+.oldBanner {
+  margin: 0 0 20px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff6d1;
+  color: #6b5700;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.oldBanner a {
+  color: #4a3c00;
+  font-weight: 600;
+}
