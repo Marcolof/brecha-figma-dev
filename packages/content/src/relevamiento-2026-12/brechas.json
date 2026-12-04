@@ -413,7 +413,7 @@
         "text": "Igual a Figma",
         "image": "proto/q01-modal-info-limite-usd.jpg"
       },
-      "ref": "Figma, D-37",
+      "ref": "Figma, D-37 (solo sin fines comerciales: el 04/12 se quitó del modal con fines comerciales)",
       "ajustar": "DEV",
       "owners": [
         "DEV"
@@ -443,32 +443,6 @@
       "ajustar": "DEV (ver también 8.5)",
       "owners": [
         "DEV"
-      ]
-    },
-    {
-      "num": "1.24",
-      "tab": "alta",
-      "group": "Declaración",
-      "title": "Aviso del límite de USD 5.000 en el modal con fines comerciales (D-37, 04/12)",
-      "figma": {
-        "state": "ref",
-        "text": "Párrafo final, después de la lista de «(hacé click acá)», con el mismo texto literal (14459:54298)",
-        "image": "figma/f18-modal-info-comercial-limite-usd-14459-54298.png"
-      },
-      "dev": {
-        "state": "info",
-        "text": "No se puede relevar: con fines comerciales está bloqueado (1.22)",
-        "image": null
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Igual a Figma (04/12)",
-        "image": "proto/q06-modal-info-comercial-limite-usd.jpg"
-      },
-      "ref": "Figma, D-37",
-      "ajustar": "A verificar en DEV cuando se destrabe 1.22",
-      "owners": [
-        "Decidir"
       ]
     },
     {

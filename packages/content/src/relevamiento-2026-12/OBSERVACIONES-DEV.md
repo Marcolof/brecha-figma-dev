@@ -79,5 +79,5 @@ Capturas e01–e21. Mismo recorrido sin fines comerciales; en Origen se ocultan 
 ## Pendiente
 
 - **Mis envíos y Gestionar: todavía no están implementados en DEV** (informado por el usuario, 01/12). Se relevan cuando estén; la columna DEV queda «No implementado».
-- Con fines comerciales: bloqueado por la validación del CUIT (E4). Se releva cuando DEV la resuelva; incluye verificar el aviso del límite de USD 5.000 en el modal con fines comerciales (1.24, D-37).
+- Con fines comerciales: bloqueado por la validación del CUIT (E4). Se releva cuando DEV la resuelva.
 - Verificar el tab «Masivo» con el usuario consumidor final.

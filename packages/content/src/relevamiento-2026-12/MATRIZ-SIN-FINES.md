@@ -2,9 +2,9 @@
 
 **Relevado el 01/12/2026 y actualizado el 04/12/2026.** Mismo recorrido en las tres fuentes: Uruguay · Regalo · 1 artículo (2 u., USD 10, 0,3 kg) · paquete 30×20×10 cm, 1 kg · sucursal La Plata.
 
-- **Figma:** Mi Correo 2.0, Propuesta 05 (`11695:15086`). Capturas en `figma/` (f01–f18, f20–f22, f30–f36).
+- **Figma:** Mi Correo 2.0, Propuesta 05 (`11695:15086`). Capturas en `figma/` (f01–f17, f20–f22, f30–f36).
 - **Web DEV:** `/internacional` en el entorno dev2. Capturas en `dev/`: d01–d23 del 01/12 (usuario consumidor final) y e01–e21 del 04/12 (usuario empresa, con CUIT). No se tocó «Guardar» con datos completos. En Origen se ocultan el nombre y la dirección de la cuenta.
-- **Prototipo:** `expo-envio-internacional-v2.vercel.app/internacional`. Capturas en `proto/`: p01–p34 del 01/12 y q01–q06 del 04/12. El 04/12 se volvieron a mirar en pantalla los puntos 1.1, 1.12, 1.21, 1.22, 1.24, 5.5, 5.7 y 5.10; el resto del prototipo es del 01/12 o del registro de cambios (se indica).
+- **Prototipo:** `expo-envio-internacional-v2.vercel.app/internacional`. Capturas en `proto/`: p01–p34 del 01/12 y q01–q05 del 04/12. El 04/12 se volvieron a mirar en pantalla los puntos 1.1, 1.12, 1.21, 1.22, 5.5, 5.7 y 5.10; el resto del prototipo es del 01/12 o del registro de cambios (se indica).
 - **Referencia** (orden del proyecto desde D-34, 03/12): 1) Figma, 2) definiciones acordadas D-01…D-37 (ALINEACION-FIGMA-PROTO.md §6), 3) prototipo y ambiente DEV. El HTML de la PM ya no se usa como referencia. Si ninguna fuente define el punto: **A decidir**.
 - **Alcance:** alta completa (con estados de error y categoría Documento), Mis envíos y Gestionar sin fines comerciales. Mis envíos y Gestionar **no están implementados en DEV**: ahí se compara Figma con el prototipo.
 - **Con fines comerciales: bloqueado en DEV** (04/12). Con el usuario empresa, al activar el interruptor la validación del CUIT responde 401 y la app vuelve a la landing (puntos 1.22 y 8.5).
@@ -30,9 +30,8 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ❌ Borde azul (04/12) | Figma | **Prototipo** |
 | 1.13 | Switch de fines comerciales | Versión 2 | ✅ | ✅ | Figma | — (resuelto en DEV desde el 10/11) |
 | 1.14 | Leyenda de la declaración | Termina en «…punto E.» | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37, 04/12) | Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (`14469:65546`) | ❌ No lo tiene: el modal arranca en «También revisá y controlá aquí si:» | ✅ Igual a Figma | Figma, D-37 | **DEV** |
+| 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37, 04/12) | Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (`14469:65546`) | ❌ No lo tiene: el modal arranca en «También revisá y controlá aquí si:» | ✅ Igual a Figma | Figma, D-37 (solo sin fines comerciales: el 04/12 se quitó del modal con fines comerciales) | **DEV** |
 | 1.22 | Activar «Envío con fines comerciales» con una cuenta empresa (D-27) | CUIT validado en ARCA: se activa. Sin validar: modal «Inscripción en ARCA requerida» (`11695:15657`). Consumidor final: modal «Cuenta con CUIT requerida» (`11695:15656`) | ❌ El interruptor valida el CUIT, el servicio responde 401 y la app vuelve a la landing: se pierde lo cargado y no hay ningún aviso | ✅ «Validando CUIT en ARCA…» y después se activa o abre el modal | Figma, D-27 | **DEV** (ver también 8.5) |
-| 1.24 | Aviso del límite de USD 5.000 en el modal con fines comerciales (D-37, 04/12) | Párrafo final, después de la lista de «(hacé click acá)», con el mismo texto literal (`14459:54298`) | No se puede relevar: con fines comerciales está bloqueado (1.22) | ✅ Igual a Figma (04/12) | Figma, D-37 | **A verificar** en DEV cuando se destrabe 1.22 |
 
 ## 1b. Paso 1 · Estados de error y categoría Documento
 
@@ -137,14 +136,14 @@ DEV: **no implementado** (informado por el usuario). Se compara Figma con el pro
 
 | | DEV | Prototipo | Figma | A decidir / verificar |
 |---|---|---|---|---|
-| Declaración y estados de error | 11 | 6 | — | 6 |
+| Declaración y estados de error | 11 | 6 | — | 5 |
 | Agregar artículo | 4 | 3 | — | — |
 | Paquete | 4 | 2 | — | 1 |
 | Origen | 3 | 2 | — | — |
 | Destino | 9 | 1 | — | 2 |
 | Mis envíos | No implementado | — | — | — |
 | Gestionar sin fines | No implementado | 1 | 2 | 3 |
-| **Total** | **31** | **15** | **2** | **12** |
+| **Total** | **31** | **15** | **2** | **11** |
 
 Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
