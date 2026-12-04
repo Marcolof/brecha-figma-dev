@@ -59,7 +59,25 @@
 | T5 | Casilla «Acepto que Correo Argentino realice todos los pasos correspondientes…». Comparar con Figma (representación ante Aduana). | — |
 | T6 | Resumen › Destino con la fila «Servicio postal». | RES-08, sigue |
 
+## Vuelta del 04/12/2026 · usuario empresa (con CUIT)
+
+Capturas e01–e21. Mismo recorrido sin fines comerciales; en Origen se ocultan el nombre y la dirección de la cuenta.
+
+| # | Observación en DEV | Respecto del 01/12 |
+|---|---|---|
+| E1 | El modal «Información a tener en cuenta» se abre al entrar. | **Resuelto** (1.1) |
+| E2 | No aparece el tab «Masivo». | **Resuelto** con este usuario; verificar con consumidor final (1.2) |
+| E3 | El modal informativo no tiene el aviso del límite de USD 5.000 (D-37, 04/12). | Nuevo (1.21) |
+| E4 | Al activar «Envío con fines comerciales», la validación del CUIT responde 401 y la app vuelve a la landing; se pierde lo cargado. Probado cuatro veces, con y sin país elegido. | Nuevo (1.22, 8.5): bloquea el relevamiento con fines comerciales |
+| E5 | Al agregar el artículo: «No pudimos validar el artículo con Zonos. Podés reintentar al continuar.»; al tocar «Siguiente»: «No pudimos validar el contenido con Zonos…». Pasa al tercer intento. | Nuevo (1.23, 8.4) |
+| E6 | VUCE: la sugerencia lleva la marca «IA»; el nivel intermedio ya dice «Los demás», el último sigue con «Los dem?s». | 8.1 y 8.2, siguen |
+| E7 | Los campos usan punto decimal («10.00», «0.3») y el detalle coma («0,600 kg»), como pide D-24. | Coincide (2.10) |
+| E8 | Siguen sin cambios: selects con «Seleccione», «Limítrofes», resumen con ceros, cantidad de artículos = 1, tarjeta «--Remaches» sin «Unidad de medida», sin ayudas de peso, «dolares», Paquete sin peso aforado, títulos de Origen, Destino sin código de país, sin ayudas y con «Línea 1 de dirección». | Siguen |
+| E9 | «Provincia / estado» es una lista con 5 departamentos de Uruguay que muestra «Canelones» sin que esté elegido: al guardar pide la provincia, y «Ciudad» queda deshabilitada hasta elegir otro. | Nuevo (5.11) |
+| E10 | «Guardar» con campos vacíos valida: error debajo de cada campo y recuadro rojo «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.» | Resuelve lo pendiente de 5.10; difiere del texto de D-23 |
+
 ## Pendiente
 
 - **Mis envíos y Gestionar: todavía no están implementados en DEV** (informado por el usuario, 01/12). Se relevan cuando estén; la columna DEV queda «No implementado».
-- Comparar cada punto contra Figma y contra el prototipo.
+- Con fines comerciales: bloqueado por la validación del CUIT (E4). Se releva cuando DEV la resuelva.
+- Verificar el tab «Masivo» con el usuario consumidor final.

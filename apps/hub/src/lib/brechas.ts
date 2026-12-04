@@ -1,4 +1,4 @@
-// Brechas Figma · web DEV · prototipo (relevamiento del 01/12/2026).
+// Brechas Figma · web DEV · prototipo (relevamiento del 01/12/2026, actualizado el 04/12/2026).
 // Fuente editable: ../relevamiento-2026-12/brechas.json, generado desde MATRIZ-SIN-FINES.md.
 import { images, texts } from '@brecha/content';
 

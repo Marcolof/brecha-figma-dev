@@ -18,7 +18,7 @@ export default function BrechasList() {
       <header className={s.intro}>
         <BackTitle title={brechas.title} className={s.title} />
         <p className={s.lead}>
-          {brechas.scope} · relevado el 01/12/2026. Cada punto compara la pantalla de Figma, la web DEV y el prototipo, y dice cuál es la referencia y qué lado
+          {brechas.scope} · relevado el 01/12/2026 y actualizado el 04/12/2026. Cada punto compara la pantalla de Figma, la web DEV y el prototipo, y dice cuál es la referencia y qué lado
           hay que ajustar.
         </p>
         <ul className={s.notes}>
