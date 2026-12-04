@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T21:54:11.579Z",
+  "syncedAt": "2026-12-04T22:00:35.320Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -244,6 +244,7 @@
     "relevamiento-2026-12/figma/f15-comercial-declaracion-vacia-11695-15835.png",
     "relevamiento-2026-12/figma/f16-modal-info-limite-usd-14469-65546.png",
     "relevamiento-2026-12/figma/f17-modal-inscripcion-arca-11695-15657.png",
+    "relevamiento-2026-12/figma/f18-modal-info-comercial-limite-usd-14459-54298.png",
     "relevamiento-2026-12/figma/f20-mis-envios-default-15876-37121.png",
     "relevamiento-2026-12/figma/f21-mis-envios-todos-los-estados-16296-37157.png",
     "relevamiento-2026-12/figma/f22-mis-envios-menu-arrepentimiento-16409-38337.png",
@@ -287,6 +288,7 @@
     "relevamiento-2026-12/proto/q02-validando-cuit.jpg",
     "relevamiento-2026-12/proto/q03-modal-inscripcion-arca.jpg",
     "relevamiento-2026-12/proto/q04-destino-servicios.jpg",
-    "relevamiento-2026-12/proto/q05-destino-error-representacion.jpg"
+    "relevamiento-2026-12/proto/q05-destino-error-representacion.jpg",
+    "relevamiento-2026-12/proto/q06-modal-info-comercial-limite-usd.jpg"
   ]
 }
