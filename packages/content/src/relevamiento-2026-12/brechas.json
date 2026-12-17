@@ -79,9 +79,9 @@
         "image": "proto/p02-declaracion-vacia.jpg"
       },
       "ref": "D-01",
-      "ajustar": "A verificar en DEV con el usuario consumidor final",
+      "ajustar": "— (pendiente: verificar en DEV con el usuario consumidor final, que el 01/12 sí veía el tab)",
       "owners": [
-        "Decidir"
+        "Coincide"
       ]
     },
     {
@@ -444,9 +444,9 @@
         "image": "proto/q03-modal-inscripcion-arca.jpg"
       },
       "ref": "Figma, D-27",
-      "ajustar": "A verificar en QA los dos modales",
+      "ajustar": "— (pendiente: verificar en QA los modales de cuenta sin CUIT y sin ARCA)",
       "owners": [
-        "Decidir"
+        "Coincide"
       ]
     },
     {
@@ -465,7 +465,7 @@
         "image": "dev/d20-ucrania-sin-aviso.jpg"
       },
       "proto": {
-        "state": "ok",
+        "state": "diff",
         "text": "Igual a Figma, pero deshabilita «Siguiente» (01/12)",
         "image": "proto/p21-pais-no-disponible-pie.jpg"
       },
@@ -540,13 +540,13 @@
         "image": "figma/g19-documento-sin-zonos-11695-15443.png"
       },
       "dev": {
-        "state": "ok",
-        "text": "El resumen dice «Cantidad de documentos» (QA 17/12). Peso máximo 20 kg (dev2 01/12)",
+        "state": "diff",
+        "text": "Peso máximo 20 kg (dev2 01/12). El resumen ya dice «Cantidad de documentos» (QA 17/12)",
         "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
       },
       "proto": {
-        "state": "ok",
-        "text": "«Documento» (PM-17); peso máximo 20 kg (01/12)",
+        "state": "diff",
+        "text": "Peso máximo 20 kg (01/12). La categoría ya dice «Documento» (PM-17)",
         "image": "proto/p22-categoria-documentos.jpg"
       },
       "ref": "Figma, PM-09, PM-17",
@@ -587,7 +587,7 @@
       "group": "Destino con Zonos, sin fines (D-38)",
       "title": "Regalo con Zonos: estado vacío y casilla (R-01)",
       "figma": {
-        "state": "ref",
+        "state": "diff",
         "text": "Estado vacío «El contenido se declara en Zonos», sin «Agregar artículo»; casilla «Confirmo que declararé el contenido del regalo en Zonos (sin cargar artículos aquí)». La pantalla 16832:48931 la muestra marcada: no está dibujado el estado inicial sin marcar",
         "image": "figma/g01-decl-zonos-regalo-16832-48931.png"
       },
@@ -675,8 +675,8 @@
         "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
       },
       "proto": {
-        "state": "ok",
-        "text": "Igual; error «Tenés que confirmar que el envío contiene solo documentos.» (17/12)",
+        "state": "info",
+        "text": "Casilla igual; error propio «Tenés que confirmar que el envío contiene solo documentos.», sin referencia (17/12)",
         "image": "proto/r03-decl-espana-documento-zonos.jpg"
       },
       "ref": "D-38, PM-24",
@@ -1479,7 +1479,7 @@
         "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "info",
+        "state": "diff",
         "text": "Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad",
         "image": "dev/q17-07-destino-zonos.jpg"
       },
@@ -1567,9 +1567,9 @@
         "image": "proto/r18-mis-envios.jpg"
       },
       "ref": "Figma, D-38",
-      "ajustar": "A verificar en QA los estados que faltan (M-08)",
+      "ajustar": "— (pendiente: verificar en QA los estados sin ejemplos en la cuenta, M-08)",
       "owners": [
-        "Decidir"
+        "Coincide"
       ]
     },
     {
@@ -1609,7 +1609,7 @@
         "image": "figma/g10-mis-envios-16833-55627.png"
       },
       "dev": {
-        "state": "info",
+        "state": "diff",
         "text": "Muestra el número, pero el estado sigue «Pagado sin factura E» (QA 17/12; en QA las facturas de prueba no coinciden con el CUIT)",
         "image": "dev/q17-10-mis-envios.jpg"
       },
@@ -1682,7 +1682,7 @@
       "group": "Gestionar · sin fines comerciales",
       "title": "Indicador de pasos con Zonos (Tributos · Pago)",
       "figma": {
-        "state": "ref",
+        "state": "diff",
         "text": "Stepper segmentado «Tributos · 2 Pago»: al primer paso le falta el «1» (16279:39722, 04/12; no se volvió a mirar en v2.0)",
         "image": "figma/f30-gest-sf-paso1-tutorial-16279-39722.png"
       },
@@ -1708,7 +1708,7 @@
       "group": "Gestionar · sin fines comerciales",
       "title": "Error «El ID de declaración es incorrecto»",
       "figma": {
-        "state": "ref",
+        "state": "diff",
         "text": "Dice «iconrrecto» (16279:39788, 04/12)",
         "image": "figma/f35-gest-sf-id-incorrecto-16279-39788.png"
       },
@@ -1949,7 +1949,7 @@
         "image": null
       },
       "dev": {
-        "state": "info",
+        "state": "diff",
         "text": "Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12)",
         "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
       },
