@@ -1,152 +1,210 @@
-# Brechas Figma · web DEV · prototipo — Envío internacional sin fines comerciales
+# Brechas Figma · web DEV · prototipo — Envío internacional sin y con fines comerciales
 
-**Relevado el 01/12/2026 y actualizado el 04/12/2026.** Mismo recorrido en las tres fuentes: Uruguay · Regalo · 1 artículo (2 u., USD 10, 0,3 kg) · paquete 30×20×10 cm, 1 kg · sucursal La Plata.
+**Relevado el 01/12/2026, actualizado el 04/12 y el 17/12/2026.** Recorridos de base: Uruguay sin Zonos (Regalo, 1 artículo) y, desde el 17/12, España con Zonos (Regalo, Documento, Ayuda familiar y con fines comerciales), Mis envíos y Gestionar.
 
-- **Figma:** Mi Correo 2.0, Propuesta 05 (`11695:15086`). Capturas en `figma/` (f01–f17, f20–f22, f30–f36).
-- **Web DEV:** `/internacional` en el entorno dev2. Capturas en `dev/`: d01–d23 del 01/12 (usuario consumidor final) y e01–e21 del 04/12 (usuario empresa, con CUIT). No se tocó «Guardar» con datos completos. En Origen se ocultan el nombre y la dirección de la cuenta.
-- **Prototipo:** `expo-envio-internacional-v2.vercel.app/internacional`. Capturas en `proto/`: p01–p34 del 01/12 y q01–q05 del 04/12. El 04/12 se volvieron a mirar en pantalla los puntos 1.1, 1.12, 1.21, 1.22, 5.5, 5.7 y 5.10; el resto del prototipo es del 01/12 o del registro de cambios (se indica).
-- **Referencia** (orden del proyecto desde D-34, 03/12): 1) Figma, 2) definiciones acordadas D-01…D-37 (ALINEACION-FIGMA-PROTO.md §6), 3) prototipo y ambiente DEV. El HTML de la PM ya no se usa como referencia. Si ninguna fuente define el punto: **A decidir**.
-- **Alcance:** alta completa (con estados de error y categoría Documento), Mis envíos y Gestionar sin fines comerciales. Mis envíos y Gestionar **no están implementados en DEV**: ahí se compara Figma con el prototipo.
-- **Con fines comerciales: bloqueado en DEV** (04/12). Con el usuario empresa, al activar el interruptor la validación del CUIT responde 401 y la app vuelve a la landing (puntos 1.22 y 8.5).
+- **Figma:** Mi Correo v2.0 (GDD-1848, sección `11695:15084`). Capturas en `figma/`: f01–f36 (01–04/12) y g01–g19 (17/12).
+- **Web DEV:** `/internacional`. Capturas en `dev/`: d01–d23 (dev2, 01/12, consumidor final), e01–e21 (dev2, 04/12, empresa con CUIT) y q17-01–q17-19 (**ambiente QA, 17/12**, cuenta empresa de prueba). Algunos puntos citan la reunión con DEV/QA del 15/12. Cada celda dice de qué ambiente y fecha es la evidencia: lo que QA no mostró el 17/12 sigue con lo visto en dev2. En QA no se guardó, no se pagó, no se creó rótulo, no se usó Arrepentimiento ni se finalizó ninguna factura.
+- **Datos personales:** en las capturas se difuminan el remitente, los destinatarios de Mis envíos y los datos del modal de detalle. En Origen se ocultan el nombre y la dirección de la cuenta.
+- **Prototipo:** `expo-envio-internacional-v2.vercel.app/internacional` (commit `e78d04e`). Capturas en `proto/`: p01–p34 y q01–q05 (01–04/12), r01–r25 (17/12).
+- **Referencia** (orden del proyecto desde D-34): 1) Figma v2.0, 2) definiciones acordadas D-01…D-48 y PM-xx (ALINEACION-FIGMA-PROTO.md §6 y §7), 3) prototipo, 4) DEV. Si ninguna fuente define el punto: **A decidir**.
+- **Pedir a DEV:** definiciones de UX tomadas desde el 15/12 que DEV todavía no tiene (D-39 título de Origen, D-40, D-41, D-42, D-43, D-46, D-47, D-48, PM-06, PM-11, PM-13, PM-14, PM-20, PM-21, PM-26, PM-27, PM-34). No son errores de DEV: son pedidos nuevos.
 - **Responsive:** esta matriz compara escritorio. El prototipo se alineó con Figma responsive v1.9 (D-36, 03/12). Por decisión del usuario quedaron sin alinear: la botonera de Paquete y Origen (no entra en 375 px), el visor PDF (más ancho que la pantalla), los botones del modal Arrepentimiento (siguen lado a lado) e «Ingresar un cupón» en Mercado Pago.
 
 Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no aplica.
 
-## 1. Paso 1 · Declaración
+## 1. Paso 1 · Declaración sin fines comerciales
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 1.1 | Modal «Información a tener en cuenta» al entrar | Se abre solo al elegir Internacional (`14469:65546`) | ✅ Se abre al entrar (04/12; el 01/12 no se abría) | ✅ Se abre | Figma | — (resuelto en DEV el 04/12) |
-| 1.2 | Tab «Masivo» | Oculto | ✅ Oculto con el usuario empresa (04/12); el 01/12 se veía con el usuario consumidor final | ✅ Oculto | D-01 | **A verificar** en DEV con el usuario consumidor final |
-| 1.3 | Valor inicial de los selects | Placeholder «País de destino» / «Categoría de envío» | ❌ «Seleccione» | ❌ «-» | Figma | **DEV y prototipo** |
-| 1.4 | Rango geográfico | «Rango geográfico: **País limítrofe**» | ❌ «Limítrofes» (formulario) y «Países Limítrofes» (resumen), sin negrita | ✅ | D-10 | **DEV** |
-| 1.5 | Resumen sin datos | «-» | ❌ «0», «USD 0,00», «0,000 kg» | ✅ | Figma | **DEV** |
-| 1.6 | «Cantidad de artículos» | Cuenta unidades (3 artículos × 3 = 9) | ❌ Cuenta artículos (1) | ✅ Cuenta unidades (2) | Figma | **DEV** |
-| 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») | ✅ «Remera» | Figma | **DEV** |
-| 1.8 | Tarjeta: fila «Unidad de medida» | Sí | ❌ No | ✅ Sí | Figma | **DEV** |
-| 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ❌ No (pendiente conocido, 01/12) | Figma | **Prototipo** |
-| 1.10 | Error al seguir sin la declaración jurada | No hay pantalla de error en Figma | Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (01/12) | Recuadro rojo sin ícono: «Tenés que confirmar la declaración jurada.» (01/12) | FV v0.2 (Error Box); texto sin definir | **A decidir** el texto; después DEV o prototipo |
-| 1.11 | Categorías de envío | No se ven en las pantallas | ✅ Regalo · Documento · Ayuda familiar | ✅ Regalo · Documentos · Ayuda familiar, sin «Muestra comercial» | D-25 | — (el rótulo «Documentos» sigue en 1.18) |
-| 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ❌ Borde azul (04/12) | Figma | **Prototipo** |
+| 1.1 | Modal «Información a tener en cuenta» al entrar | Se abre solo al elegir Internacional (`14469:65546`) | ✅ Se abre al entrar (dev2, 04/12) | ✅ Se abre | Figma | — (resuelto en DEV el 04/12) |
+| 1.2 | Tab «Masivo» | Oculto | ✅ Oculto con la cuenta empresa (dev2 04/12 y QA 17/12); el 01/12 se veía con el usuario consumidor final | ✅ Oculto | D-01 | **A verificar** en DEV con el usuario consumidor final |
+| 1.3 | Valor inicial de los selects | Placeholder «País de destino» / «Categoría de envío» | ❌ «Seleccione» (dev2 04/12; en QA el 17/12 sigue en Provincia / estado) | ❌ «-» (17/12) | Figma | **DEV y prototipo** |
+| 1.4 | Rango geográfico de un país limítrofe | «Rango geográfico: País limítrofe» | ❌ «Limítrofes» en el formulario y «Países Limítrofes» en el resumen (dev2 04/12) | ✅ «País limítrofe» (17/12) | D-10 | **DEV** |
+| 1.5 | Resumen sin datos | «-» | ❌ «0», «USD 0,00», «0,000 kg» (dev2 04/12; igual en QA el 17/12) | ✅ | Figma | **DEV** |
+| 1.6 | «Cantidad de artículos» | Cuenta unidades (3 artículos × 3 = 9) | ❌ Cuenta artículos (dev2 04/12; en la reunión del 15/12 DEV dijo que lo está corrigiendo) | ✅ Cuenta unidades | Figma | **DEV** |
+| 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») (dev2 04/12) | ✅ | Figma | **DEV** |
+| 1.8 | Tarjeta: fila «Unidad de medida» | Sí | ❌ No (dev2 04/12) | ✅ Sí | Figma | **DEV** |
+| 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ✅ «Editar» y «Eliminar artículo» (17/12) | Figma, PM-16 | — (resuelto en el prototipo el 16/12) |
+| 1.10 | Error al seguir sin la declaración jurada | No hay pantalla de error en Figma | Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (dev2 01/12) | Recuadro rojo sin ícono: «Tenés que confirmar la declaración jurada.» (01/12) | FV v0.2 (Error Box); texto sin definir | **A decidir** el texto; después DEV o prototipo |
+| 1.11 | Categorías de envío | Regalo · Documento · Ayuda familiar | ✅ Regalo · Documento · Ayuda familiar | ✅ Igual, «Documento» en singular (17/12) | D-25, PM-17 | — |
+| 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ❌ Borde azul (17/12) | Figma | **Prototipo** |
 | 1.13 | Switch de fines comerciales | Versión 2 | ✅ | ✅ | Figma | — (resuelto en DEV desde el 10/11) |
 | 1.14 | Leyenda de la declaración | Termina en «…punto E.» | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37, 04/12) | Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (`14469:65546`) | ❌ No lo tiene: el modal arranca en «También revisá y controlá aquí si:» | ✅ Igual a Figma | Figma, D-37 (solo sin fines comerciales: el 04/12 se quitó del modal con fines comerciales) | **DEV** |
-| 1.22 | Activar «Envío con fines comerciales» con una cuenta empresa (D-27) | CUIT validado en ARCA: se activa. Sin validar: modal «Inscripción en ARCA requerida» (`11695:15657`). Consumidor final: modal «Cuenta con CUIT requerida» (`11695:15656`) | ❌ El interruptor valida el CUIT, el servicio responde 401 y la app vuelve a la landing: se pierde lo cargado y no hay ningún aviso | ✅ «Validando CUIT en ARCA…» y después se activa o abre el modal | Figma, D-27 | **DEV** (ver también 8.5) |
+| 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37) | Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (`14469:65546`) | ❌ No lo tiene: el modal arranca en «También revisá y controlá aquí si:» (dev2 04/12; no se volvió a mirar en QA) | ✅ Igual a Figma | Figma, D-37 (solo sin fines comerciales) | **DEV** |
+| 1.22 | Activar «Envío con fines comerciales» con una cuenta empresa (D-27) | CUIT validado en ARCA: se activa. Sin validar: modal «Inscripción en ARCA requerida» (`11695:15657`). Consumidor final: modal «Cuenta con CUIT requerida» (`11695:15656`) | ✅ En QA (17/12) se activa con la cuenta empresa de prueba. El 04/12, en dev2, respondía 401 y volvía a la landing. No se probaron los modales de cuenta sin CUIT ni sin ARCA | ✅ «Validando CUIT en ARCA…» y después se activa o abre el modal | Figma, D-27 | **A verificar** en QA los dos modales |
 
 ## 1b. Paso 1 · Estados de error y categoría Documento
 
 | N.º | Estado | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 1.15 | País no disponible (`11695:15177`, ejemplo Ucrania) | País y rango en rojo; recuadro «El país seleccionado no está disponible para envíos internacionales.»; «Siguiente» habilitado | ❌ Ucrania se acepta: no hay aviso (puede depender de los datos del servicio) | ✅ Igual a Figma, pero deshabilita «Siguiente» | Figma + FV v0.2 (el CTA no se deshabilita) | **DEV** (verificar qué países no están disponibles); **prototipo** (no deshabilitar «Siguiente») |
-| 1.16 | Rango geográfico de un país no limítrofe | «Países del resto del mundo» | ❌ «Europa» / «Países de Europa» | ✅ | D-10 | **DEV** |
-| 1.17 | Límite de peso superado (`11739:25379`) | Peso total en rojo; recuadro «Tus artículos declarados superan el límite de peso de 20 kg. Ajustá los pesos ingresados para continuar.» | ✅ Igual (suma un ícono al recuadro) | ❌ «El peso declarado supera el máximo de 20 kg por bulto.»; peso sin rojo; «Siguiente» deshabilitado con «Revisá el peso total.» | Figma + FV v0.2 | **Prototipo** |
-| 1.18 | Categoría Documento (`11695:15443`) | Categoría «Documento»; «Agregar documento»; resumen «Cantidad de documentos»; **peso máximo 2 kg** | ❌ Resumen dice «Cantidad de artículos»; peso máximo 20 kg | ❌ Categoría «Documentos»; peso máximo 20 kg (01/12) | Figma, D-25 (EMS Documentación, 2 kg) | **DEV y prototipo** |
-| 1.19 | Cambiar de categoría con artículos cargados | No definido | Borra los artículos sin avisar | No probado | Sin definir | **A decidir** |
-| 1.20 | Contenido no permitido para el destino (`11695:15714`) | Recuadro «El contenido declarado no está permitido para envíos con destino a [país]…» y tarjeta en rojo | No se pudo disparar | Simulado desde el panel (no se probó) | Figma | **A verificar** |
-| 1.23 | Validación del contenido con Zonos (04/12) | No hay pantalla en Figma | Al agregar el artículo: «No pudimos validar el artículo con Zonos. Podés reintentar al continuar.»; al tocar «Siguiente»: «No pudimos validar el contenido con Zonos. Revisá la conexión e intentá de nuevo.» Pasa al tercer intento | No valida con Zonos en el alta | Sin definir | **A decidir**: si el alta valida con Zonos, sumar el estado a Figma y al prototipo (la falla en sí es del ambiente, 8.4) |
+| 1.15 | País no disponible (`11695:15177`, ejemplo Ucrania) | País y rango en rojo; recuadro «El país seleccionado no está disponible para envíos internacionales.»; «Siguiente» habilitado | ❌ Ucrania se acepta sin aviso (dev2 01/12; puede depender de los datos del servicio) | ✅ Igual a Figma, pero deshabilita «Siguiente» (01/12) | Figma + FV v0.2 (el CTA no se deshabilita) | **DEV** (verificar qué países no están disponibles); **prototipo** (no deshabilitar «Siguiente») |
+| 1.16 | Rango geográfico de un país no limítrofe | España: «Países de Europa». Estados Unidos: «Países del resto del mundo» (`16881:46971`) | ❌ España: «Rango geográfico: Europa» en el formulario y «Países de Europa» en el resumen. Estados Unidos: «Resto de América» y «Países del resto de América» (QA 17/12) | ✅ España «Países de Europa»; Estados Unidos «Países del resto del mundo» (17/12) | D-10, FP-20 | **DEV** (el formulario usa el mismo texto que el resumen); **A decidir** el rango de Estados Unidos: «resto de América» (QA) o «resto del mundo» (Figma, D-10) |
+| 1.17 | Límite de peso superado (`11739:25379`) | Peso total en rojo; recuadro «Tus artículos declarados superan el límite de peso de 20 kg. Ajustá los pesos ingresados para continuar.» | ✅ Igual, con un ícono en el recuadro (dev2 01/12) | ❌ «El peso declarado supera el máximo de 20 kg por bulto.»; peso sin rojo; «Siguiente» deshabilitado (01/12) | Figma + FV v0.2 | **Prototipo** |
+| 1.18 | Categoría Documento sin Zonos (`11695:15443`) | «Documento», «Agregar documento», «Eliminar documento», resumen «Cantidad de documentos» y **peso máximo 2,000 kg** | ✅ El resumen dice «Cantidad de documentos» (QA 17/12). Peso máximo 20 kg (dev2 01/12) | ✅ «Documento» (PM-17); peso máximo 20 kg (01/12) | Figma, PM-09, PM-17 | **A decidir** el peso máximo de Documento: 2 kg (Figma) o 20 kg (con PM-09, Documento va por EMS Paquetería) |
+| 1.19 | Cambiar de categoría con artículos cargados | Modal de confirmación (`11695:15658`, FP-08) | ✅ Modal «¿Querés cambiar la categoría?…»; al confirmar vacía los artículos (reunión 15/12, punto 2.7) | ✅ Modal de confirmación (17/12) | FP-08 | — (definido el 15/12) |
 
-## 2. Modal «Agregar artículo» (`12795:20185`)
+## 1c. Paso 1 · Destino con Zonos, sin fines comerciales (D-38)
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 2.1 | Estructura de dos pasos, niveles y radio en la posición final | 01 a 07 | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 2.2 | Estado inicial | Ilustración de lupa, «Todavía no hay resultados» y ayuda «Ej.: Remera» | ✅ | ❌ Sin ilustración ni ayuda (01/12) | Figma | **Prototipo** |
-| 2.3 | Ícono junto a «Agregar artículo» | ⓘ | ✅ ⓘ | ❌ «!» (01/12) | Figma | **Prototipo** |
-| 2.4 | «Todavía no hay resultados» con sugerencias a la vista | No se muestra | ✅ | ❌ Se muestra debajo de la lista (01/12) | Figma | **Prototipo** |
-| 2.5 | Descripción al elegir una sugerencia | Pasa al texto de VUCE (03 · Nivel 1) | ❌ Igual, pero con guiones («--Remaches») | ✅ | Figma | **DEV** (quitar los guiones) |
-| 2.6 | Paso 2: subtítulo «Datos del artículo» | Sí | ❌ Sólo en el rótulo del paso («Paso 2 de 2 · Datos del artículo») | ✅ | Figma | **DEV** |
-| 2.7 | Paso 2: ayuda del peso | «Hasta 3 decimales. Ej.: 0.582» | ❌ No | ✅ Sí | Figma, D-17, D-24 | **DEV** |
-| 2.8 | «Precio total en dólares» | Con tilde | ❌ «dolares» | ✅ | Figma | **DEV** |
-| 2.9 | «Agregar» deshabilitado hasta completar | Sí | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 2.10 | Decimales en los campos y en el detalle | Punto en los campos («0.582»), coma en el detalle («0,600 kg») | ✅ «10.00» y «0.3» en los campos; «USD 10,00» y «0,600 kg» en la tarjeta | ✅ | D-24 | — |
+| 1.30 | Regalo con Zonos: estado vacío y casilla (R-01) | Estado vacío «El contenido se declara en Zonos», sin «Agregar artículo»; casilla «Confirmo que declararé el contenido del regalo en Zonos (sin cargar artículos aquí)». La pantalla `16832:48931` la muestra marcada: no está dibujado el estado inicial sin marcar | ✅ Igual; la casilla arranca sin marcar (QA 17/12) | ✅ Igual; arranca sin marcar (17/12) | D-38, FV (`requiresExplicitAction`) | **Figma** (detalle): dibujar el estado inicial con la casilla sin marcar |
+| 1.31 | Error al seguir sin marcar la casilla de Zonos | «Tenés que confirmar que vas a declarar el contenido en Zonos.» en Error Box (`16832:49104`) | ❌ «Debés confirmar que declararás el contenido en Zonos para continuar.» (QA 17/12) | ✅ Igual a Figma (17/12) | Figma | **DEV** (texto) |
+| 1.32 | Ayuda familiar con Zonos (R-02) | Como Regalo, con «…el contenido de la ayuda familiar…» (`16999:52576`) | ✅ Igual (QA 17/12) | No se volvió a capturar | D-38 | — |
+| 1.33 | Documento con Zonos (R-03) | Ícono de documento, sin «Agregar documento»; casilla «Confirmo que el envío contiene exclusivamente documentos y ningún artículo sujeto a tributos» (`16999:52620`). No hay pantalla de error | ✅ Igual (QA 17/12) | ✅ Igual; error «Tenés que confirmar que el envío contiene solo documentos.» (17/12) | D-38, PM-24 | **A decidir** el texto del error de la casilla de Documento (no está en Figma ni se vio en QA) |
+| 1.34 | Resumen con Zonos (R-04) | Regalo: «Contenido: Se declara en Zonos», sin totales. Documento: sin fila «Contenido» (resumen pendiente en Figma) | ❌ Regalo: «Cantidad de artículos 0», «Valor total declarado USD 0,00», «Peso total declarado 0,000 kg». Documento: «Cantidad de documentos 0» y los mismos ceros (QA 17/12) | ✅ Regalo como Figma; Documento sin «Contenido», como Figma (17/12) | PM-20 | **Pedir a DEV** (PM-20); **A decidir** el resumen de Documento con Zonos |
+
+## 2. Modal «Agregar artículo» sin fines comerciales (D-40)
+
+| N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
+|---|---|---|---|---|---|---|
+| 2.11 | Un solo paso, sin posición arancelaria ni VUCE | Modal `14534:32859`, Fines = Sin fines comerciales: ayuda, descripción, cantidad, valor unitario, peso unitario y total | ✅ Un paso con descripción, cantidad, valor y peso, con el texto de ayuda (reunión 15/12, punto 2.6) | ✅ Igual (17/12) | D-40 | — |
+| 2.12 | Tarjeta del artículo sin fila «Posición arancelaria» | Sin la fila en Regalo, Ayuda familiar y Documento (`5524:31980`, FP-13) | ❌ Muestra la fila vacía (reunión 15/12) | ✅ Sin la fila (17/12) | D-40, FP-13 | **Pedir a DEV** (D-40) |
+| 2.13 | «Hecho en»: país de fabricación (PEI-294) | Desplegable obligatorio con buscador y bandera, Argentina primera; fila «Hecho en» en la tarjeta | No lo tiene (definición del 17/12) | ✅ Desplegable con banderas y fila en la tarjeta (17/12) | D-46 | **Pedir a DEV** (D-46) |
+| 2.14 | Ayuda de «Agregar documento» | «Describí cada documento con detalle (por ejemplo, “contrato de compraventa”). No uses descripciones generales como “papeles”.» | No la muestra (reunión 15/12) | No se volvió a capturar | PM-14 | **Pedir a DEV** (PM-14) |
 
 ## 3. Paso 2 · Paquete (`11695:15272`)
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 3.1 | Peso aforado en el resumen | Sí (L×A×H/6000) | ❌ No aparece | ✅ | Figma | **DEV** |
-| 3.2 | «Medidas frecuentes» y «Guardar medida» | No están en la pantalla por defecto | ✅ No están | ❌ Están | Figma | **A decidir**: quitar del prototipo o sumar a Figma |
-| 3.3 | Rótulo del peso de los artículos | «Peso total de artículos declarados» | ❌ «Peso Total de Artículos» | ❌ «Peso total de artículos/documentos declarados» | Figma | **DEV y prototipo** |
-| 3.4 | Orden de los bloques | Peso del paquete → peso máximo → peso total | ✅ | ❌ Peso total arriba del peso del paquete (01/12) | Figma | **Prototipo** |
-| 3.5 | «Peso máximo» | Ayuda chica debajo del campo | ❌ Fila de texto normal | ✅ | Figma | **DEV** |
+| 3.1 | Peso aforado en el resumen | Sí (L×A×H/6000) | ❌ No aparece (dev2 04/12) | ✅ | Figma | **DEV** |
+| 3.2 | «Medidas frecuentes» y «Guardar medida» | No están | ✅ No están | ❌ Están (17/12) | Figma | **A decidir**: quitar del prototipo o sumar a Figma |
+| 3.3 | Rótulo del peso de los artículos | «Peso total de artículos declarados» | ❌ «Peso Total de Artículos» (QA 17/12) | ❌ «Peso total de artículos/documentos declarados» (17/12) | Figma | **DEV y prototipo** |
+| 3.4 | Orden de los bloques | Peso del paquete → peso máximo → peso total | ✅ | ❌ Peso total arriba del peso del paquete (17/12) | Figma | **Prototipo** |
+| 3.5 | «Peso máximo» | Ayuda chica debajo del campo | ❌ Fila de texto normal (QA 17/12) | ✅ | Figma | **DEV** |
 | 3.6 | El resumen abre la sección del paso | Sí | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 3.7 | Ayuda del peso del paquete | «Hasta 3 decimales. Ej.: 3.200» | ❌ No | ✅ | Figma, D-17 | **DEV** |
+| 3.7 | Ayuda del peso del paquete | «Hasta 3 decimales. Ej.: 3.200» | ❌ No (QA 17/12) | ✅ | Figma, D-17 | **DEV** |
+| 3.8 | Paquete con Zonos y sin fines (R-05) | No hay pantalla para este caso (sin artículos cargados) | Muestra «Peso Total de Artículos 0,000 kg» (QA 17/12) | No se volvió a capturar | Sin definir | **A decidir** qué muestra Paquete cuando el contenido se declara en Zonos |
+| 3.9 | Medidas máximas | Error: la suma de los lados no supera 105 cm y ningún lado supera 90 cm (`11695:15336`) | Sin referencia (en la reunión del 15/12 DEV habló de un largo máximo cercano a 1,05 m para EMS) | ✅ Mismo error y límites (17/12) | PM-34 | **Pedir a DEV** (PM-34) |
 
 ## 4. Paso 3 · Origen (`11695:15612`)
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 4.1 | Títulos y rótulo del selector | Título «Remitente»; selector «Dirección de devolución» (F-01) | ❌ «Origen» + «Remitente»; selector «Remitente» | ✅ | Figma | **DEV** |
-| 4.2 | Nombre del remitente | Dato fijo (texto) | ❌ Campo deshabilitado (también con el usuario empresa) | ✅ | Figma | **DEV** |
-| 4.3 | Mapa de sucursales | Mapa | ✅ Carga | ❌ Recuadro gris (pendiente conocido, 01/12) | Figma | **Prototipo** |
-| 4.4 | Resumen › Origen | Rótulo arriba, valor abajo | ❌ En filas | ✅ Apilado, pero rotula «Remitente» a la dirección | Figma | **DEV**; **prototipo** revisa el rótulo |
+| 4.1 | Título del paso y subsección «Remitente» | Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito» | ❌ En la reunión del 15/12 QA volvió al título «Remitente» y desarrollo pidió que UX lo defina | ✅ (17/12) | D-39 | **Pedir a DEV** (D-39) |
+| 4.2 | Nombre del remitente | Dato fijo (texto) | ❌ Campo deshabilitado (dev2 04/12) | ✅ | Figma | **DEV** |
+| 4.3 | Mapa de sucursales | Mapa | ✅ Carga (dev2 04/12) | ❌ Recuadro gris (17/12) | Figma | **Prototipo** |
+| 4.4 | Resumen › Origen | Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución | ❌ En filas (dev2 04/12) | ✅ Apilado (17/12) | Figma, D-47 | **DEV** |
+| 4.5 | Sucursales que se ofrecen | Solo sucursales con asiento aduanero (sin texto que lo explique) | Muestra solo algunas sucursales; la regla no quedó clara en la reunión del 15/12 | ✅ Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (17/12) | D-42 | **Pedir a DEV** (D-42) |
+| 4.6 | Bloque «Devolución» | «Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen | No lo tiene (dev2 04/12) | ✅ (17/12) | PM-06 | **Pedir a DEV** (PM-06) |
 
-## 5. Paso 4 · Destino (`11695:15365`, `16077:36396`)
+## 5. Paso 4 · Destino (`16077:36396`)
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 5.1 | Código de país del teléfono | Precargado según el destino (🇺🇾 +598) | ❌ Vacío («-») | ✅ | Figma | **DEV** |
-| 5.2 | Ayudas: teléfono, ID fiscal, código postal | «Ej.: 30 12345678», «Ingresá el número fiscal…», «Código postal · Ej.: 11200» | ❌ No están | ✅ | Figma | **DEV** |
-| 5.3 | Rótulo del país | «País de destino seleccionado:» | ❌ «País de destino» | ✅ | Figma | **DEV** |
-| 5.4 | Rótulo de la línea de dirección | «Línea de dirección 1» | ❌ «Línea 1 de dirección» | ✅ | Figma | **DEV** |
-| 5.5 | Servicios postales que se ofrecen | Sólo los que admiten la categoría, el peso y las medidas, con «Hasta X kg» (D-25) | ✅ EMS Paquetería (preseleccionado), Encomienda Internacional y Pequeño Paquete, con «Hasta X kg»: los tres admiten 1 kg y 30×20×10 | ❌ Filtra según D-25, pero no muestra «Hasta X kg» | Figma, D-25 | **Prototipo** (sumar «Hasta X kg») |
-| 5.6 | Subtítulo del servicio | «Disponibles según destino y peso declarado» | ❌ «Disponible…» | ✅ | Figma | **DEV** |
-| 5.7 | Representación ante Aduana | Casilla «Representación ante Aduana» con su texto; es obligatoria | ❌ Otra casilla: «Acepto que Correo Argentino realice todos los pasos correspondientes…» | ✅ Casilla y texto correctos (la maqueta la marca al autocompletar) | Figma, D-23, D-28 | **DEV** |
-| 5.8 | Resumen › Destino | País, Ciudad, Dirección | ❌ Suma «Servicio postal» | ✅ | Figma | **DEV** |
+| 5.1 | Código de país del teléfono | Precargado según el destino (🇺🇾 +598) | ❌ Vacío («-») (QA 17/12) | ✅ | Figma | **DEV** |
+| 5.2 | Ayudas: teléfono, ID fiscal, código postal | Sin ayudas; código postal libre | ✅ Sin ayudas (QA 17/12) | ✅ | PM-02, PM-03, PM-04 | — (definido el 16/12: se quitaron las ayudas) |
+| 5.3 | Rótulo del país | «País de destino» | ✅ «País de destino» (QA 17/12) | ✅ | PM-31 | — (definido el 16/12) |
+| 5.4 | Dirección | «Calle» (40) y «Altura» (10), «Agregar otra línea de dirección» (Líneas 2 y 3) | ✅ (QA 17/12) | ✅ (17/12) | D-39 | — |
+| 5.5 | Servicios postales que se ofrecen | EMS Paquetería y Pequeño Paquete según el destino, el peso y la categoría, con «Hasta X kg» | ✅ EMS Paquetería y Pequeño Paquete con «hasta X kg» (reunión 15/12) | ❌ Filtra bien, pero no muestra «Hasta X kg» (17/12) | Figma, PM-09 | **Prototipo** (sumar «Hasta X kg») |
+| 5.6 | Subtítulo del servicio | «Disponibles según destino y peso declarado» | ❌ «Disponible…» (reunión 15/12) | ✅ | Figma | **DEV** |
+| 5.7 | Representación ante Aduana | Casilla «Representación ante Aduana» con «Acepto que Correo Argentino me represente ante Aduana para la gestión de este envío.»; obligatoria | ❌ Otra casilla: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío» (reunión 15/12) | ✅ (17/12) | Figma, D-23, D-39 | **DEV** |
+| 5.8 | Resumen › Destino: datos | País de destino, Ciudad, Dirección | ✅ Sin «Servicio postal» (QA 17/12) | ✅ | Figma | — (resuelto en DEV) |
 | 5.9 | «N.º de orden» y datos de ejemplo precargados | No | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 5.10 | «Guardar» sin aceptar la representación (D-23) | Error Box al final del formulario: «Aceptá la representación ante Aduana para continuar.» (`16371:39823`) | ❌ Valida al presionar, pero el recuadro dice «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.»; además marca cada campo vacío | ✅ Igual a Figma | Figma, D-23 | **DEV** (texto); **a verificar** si los errores por campo van (FV-12) |
-| 5.11 | Provincia / estado y Ciudad (04/12) | Campos de texto | ❌ Lista con 5 departamentos de Uruguay que muestra «Canelones» sin que esté elegido: al guardar pide «Ingresá la provincia / estado» y «Ciudad» queda deshabilitada hasta elegir otro | ✅ Campos de texto | Figma | **DEV** (corregir la preselección); **a decidir** si se usa una lista |
+| 5.10 | «Guardar» sin aceptar la representación (D-23) | Error Box: «Aceptá la representación ante Aduana para continuar.» (`16371:39823`) | ❌ «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.»; además marca cada campo vacío (dev2 04/12) | ✅ Igual a Figma | Figma, D-23 | **DEV** (texto); **a verificar** si van los errores por campo (FV-12) |
+| 5.11 | Provincia / estado y Ciudad | Campos de texto | Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad | ✅ Campos de texto | Figma | **A decidir**: listas (DEV) o texto (Figma) |
+| 5.12 | Un solo «Guardar» | «Guardar» en el resumen y «Atrás» en el pie | ✅ (QA 17/12) | ✅ (17/12) | D-39 | — |
+| 5.13 | Resumen › Destino: formato | Etiqueta arriba y valor abajo, como Origen (`5638:15681`) | ❌ En filas (QA 17/12) | ✅ Apilado (17/12) | D-47 | **Pedir a DEV** (D-47) |
 
-## 6. Mis envíos (`15876:37121`, todos los estados `16296:37157`)
+## 6. Mis envíos (`16833:55627`)
 
-DEV: **no implementado** (informado por el usuario el 01/12). Se compara Figma con el prototipo.
-
-| N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
-|---|---|---|---|---|---|---|
-| 6.1 | Lista única con todos los estados (11 filas: pendiente de declaración, prepagado, pendiente de pago, cotización vencida, pendiente de FE, lista para llevar, caducado) | Sí | No implementado | ✅ Mismas filas, columnas, textos y botón por fila (D-07) | Figma, D-05, D-07 | — |
-| 6.2 | Menú de tres puntos abierto | Dibujado: Ver detalle · Modificar · Arrepentimiento · Eliminar (`16409:38337`) | No implementado | ✅ Mismo menú, con «Arrepentimiento» (según el registro del prototipo, D-29) | Figma, D-29 | — (resuelto en Figma el 03/12) |
-
-## 7. Gestionar · sin fines comerciales (sección `16277:42323`)
-
-DEV: **no implementado** (informado por el usuario). Se compara Figma con el prototipo; la referencia suma las definiciones D-02, D-11, D-16, D-32, D-35 y el relevamiento G-xx.
+DEV: implementado en QA (17/12, 9 envíos de prueba).
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 7.1 | Indicador de pasos | Stepper segmentado «Tributos · 2 Pago»: al primer paso le falta el «1» | No implementado | Stepper segmentado «1 Tributos · 2 Pago» (según D-32) | D-32 | **Figma**: sumar el «1» a «Tributos» (detalle) |
-| 7.2 | Error «El ID de declaración es incorrecto» | Dice «iconrrecto» (`16279:39788`, sigue el 04/12) | No implementado | Texto corregido (G-14) | G-14 | **Figma**: corregir el tipeo en la sección sin fines comerciales |
-| 7.3 | Acordeón «¿Cómo declaro en Zonos?» | Cerrado por defecto; la tabla «Datos para declarar en Zonos» está fuera del acordeón (`16279:39722`) | No implementado | Abierto por defecto, con pasos, enlaces a tiendas, la tabla adentro y «Ir a Zonos» (01/12) | Figma (comparar también con la variante desplegada `16279:39755`) | **A verificar** contra la variante desplegada |
-| 7.4 | Paso Pago pendiente | Tabla de cotización, Mercado Pago, «Encomienda Internacional $93.800,00 · Derechos de exportación Exento» (D-30) | No implementado | ✅ Mismos montos y estructura (01/12) | Figma, D-12, D-30 | — |
-| 7.5 | Pagado: medio de pago | Visible y deshabilitado («Mercado Pago» en gris, `16279:40088`); D-35 usa el mismo criterio con el ID caducado | No implementado | Lo ocultaba (G-11) el 01/12 | Figma, D-35 | **A decidir**: ocultarlo (G-11) o mostrarlo deshabilitado (Figma) |
-| 7.6 | Resumen lateral | Incluye «Dirección de destino» | No implementado | ❌ Muestra «Destino» (país · ciudad) sin la dirección | Figma | **Prototipo** |
-| 7.7 | Éxito · envío listo | «Tu envío está listo para llevar a la sucursal», resumen, «Crear rótulo» y «Volver a Mis envíos» | No implementado | ✅ | Figma, D-03, D-04 | — |
-| 7.8 | Verificación de seguridad y Mercado Pago | Modal hCaptcha y réplica de Mercado Pago | No implementado | Réplica presente (no se recorrió: no se completan verificaciones de seguridad, ni simuladas) | Figma | — |
-| 7.9 | ID caducado, pago conservado y error al confirmar (D-08, D-09, D-16, D-35) | Pantallas `16279:39821`, `16279:40246`, `16279:40207` | No implementado | Implementados según el registro del prototipo (no se verificaron en pantalla) | D-08, D-09, D-16, D-35 | **A verificar** |
+| 6.1 | Tabla: columnas, estados y botón por fila | Producto · Fecha · Sucursal de origen · Destinatario · Destino · Declaración Zonos · Factura · Seguimiento · Estado; 10 estados (con y sin Zonos) | ✅ Mismas columnas. Se vieron Pendiente de pago, Pagado sin factura E, Validando Factura E (ARCA) y Lista para llevar; la cuenta no tiene ejemplos de los demás (M-08) (QA 17/12) | ✅ Mismas columnas y todos los estados (17/12) | Figma, D-38 | **A verificar** en QA los estados que faltan (M-08) |
+| 6.2 | Menú de tres puntos | Ver detalle · Modificar · Arrepentimiento, sin «Eliminar» (`5793:38120`) | ❌ Suma «Eliminar» (QA 17/12) | ✅ Sin «Eliminar» (17/12) | D-48 | **Pedir a DEV** (D-48) |
+| 6.3 | Fila con la factura E escrita (M-09) | Factura «Factura E cargada» con el número; el estado pasa a «Validando Factura E (ARCA)» | Muestra el número, pero el estado sigue «Pagado sin factura E» (QA 17/12; en QA las facturas de prueba no coinciden con el CUIT) | ✅ Como Figma (17/12) | Figma, PM-10 | **A decidir** si «Pagado sin factura E» puede tener la factura escrita |
+| 6.4 | Modal «Ver detalle» (M-01) | «Detalles del envío internacional» con Origen, Destino y Datos del paquete; con Zonos el valor dice «Se declara en Zonos» (`16970:53515`, `16970:53705`) | ❌ Bloque «Envío» (N.º de orden, estado, fecha, seguimiento), Origen, Destino y Datos del paquete (QA 17/12) | ✅ Como Figma (17/12) | PM-26 | **Pedir a DEV** (PM-26) |
+| 6.5 | Botón de la fila en «Validando Factura E (ARCA)» y «Obteniendo datos del envío» | «Ver detalle», sin acciones | ❌ «Gestionar» en «Validando Factura E (ARCA)» (QA 17/12) | ✅ «Ver detalle» (17/12) | PM-27 | **Pedir a DEV** (PM-27) |
 
-## 8. Problemas del ambiente DEV (no son diferencias con Figma)
+## 7. Gestionar · sin fines comerciales (sección `16833:57777`)
+
+DEV: implementado en QA (17/12). Se compara con Figma v2.0 y con las definiciones D-38, D-43 y PM-11 a PM-13.
+
+| N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
+|---|---|---|---|---|---|---|
+| 7.1 | Indicador de pasos con Zonos (Tributos · Pago) | Stepper segmentado «Tributos · 2 Pago»: al primer paso le falta el «1» (`16279:39722`, 04/12; no se volvió a mirar en v2.0) | No se vio en QA el 17/12 | Stepper segmentado «1 Tributos · 2 Pago» (01/12) | D-32 | **Figma**: sumar el «1» a «Tributos» (detalle) |
+| 7.2 | Error «El ID de declaración es incorrecto» | Dice «iconrrecto» (`16279:39788`, 04/12) | No se vio en QA | Texto corregido (G-14) | G-14 | **Figma**: corregir el tipeo |
+| 7.3 | Tributos: tabla y acordeón «¿Cómo declaro en Zonos?» | Tabla «Datos para declarar en Zonos» y debajo el acordeón, cerrado por defecto (`16235:36801`) | ❌ Acordeón abierto por defecto, arriba de la tabla (QA 17/12, envío con fines) | ❌ Tabla arriba y acordeón abierto por defecto (17/12) | Figma | **DEV y prototipo** (acordeón cerrado por defecto) |
+| 7.4 | Pago: desglose (M-04) | Servicio, Derechos de exportación, Tasa de gestión, Costo de no representación, IVA «No aplica», Subtotal y «Cotización USD BNA del…» (`16833:57778`) | ❌ Sin «Costo de no representación» ni la cotización del dólar (QA 17/12) | ✅ (17/12) | Figma, D-28, PM-12 | **DEV** |
+| 7.5 | Pagado: medio de pago | Visible y deshabilitado («Mercado Pago» en gris, `15989:46334`) | No se vio en QA | ❌ Lo oculta (17/12, G-11) | Figma, D-35 | **A decidir**: ocultarlo (G-11) o mostrarlo deshabilitado (Figma) |
+| 7.6 | Resumen lateral: destino | «Dirección de destino» con la dirección completa | ❌ «Destino» con país y ciudad (QA 17/12) | ❌ «Destino» con país y ciudad (17/12) | Figma | **DEV y prototipo** |
+| 7.7 | Éxito · envío listo | «Tu envío está listo para llevar a la sucursal», resumen, «Crear rótulo» y «Volver a Mis envíos» | ✅ «El Éxito es el del Figma» (reunión 15/12, no se recorrió en QA) | ✅ | Figma, D-03, D-04 | — |
+| 7.8 | Verificación de seguridad y Mercado Pago | Modal hCaptcha y réplica de Mercado Pago | No se recorrió (no se paga en QA) | Réplica presente (no se recorrió: no se completan verificaciones de seguridad) | Figma | — |
+| 7.9 | ID caducado, pago conservado y error al confirmar (D-08, D-09, D-16, D-35) | Pantallas `16279:39821`, `16279:40246`, `16279:40207` | No se vio en QA | Implementados según el registro del prototipo (no se verificaron en pantalla) | D-08, D-09, D-16, D-35 | **A verificar** |
+| 7.10 | Sin Zonos: solo Pago, sin stepper | Título «Realizá tu pago», sin stepper (`16833:57778`) | ❌ Un único nodo «Pago» sobre una línea (QA 17/12) | ✅ Sin stepper (17/12) | D-38 | **DEV** |
+| 7.11 | Resumen de un envío Documento (M-05) | No hay pantalla de Gestionar para Documento | Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12) | No se volvió a capturar | PM-17 | **DEV** («Documento» en singular); **A decidir** si el resumen dice «Artículos» o «Documentos» |
+| 7.12 | Encabezado | «Gestionar envío» y, si existe, el N.º de seguimiento; «Volver a mis envíos» debajo; sin Destinatario, Destino ni Estado | ❌ «Volver a mis envíos» arriba del título y repite Destinatario, Destino y Estado (QA 17/12) | ✅ (17/12) | PM-13 | **Pedir a DEV** (PM-13; desarrollo pidió el texto) |
+| 7.13 | Espera «Validando factura E» (M-02) | «Gestionar envío», «Validando tu factura E con ARCA · Puede tardar unos segundos», sin botones (`16930:59839`); variante «tarda más de lo normal» con «Ir a Mis envíos» | ❌ Título «Gestionar», «Validando Factura E con ARCA…», texto y botones «Volver a Mis envíos» / «Actualizar estado» (QA 17/12) | En el panel de la maqueta (no se capturó) | PM-11 | **Pedir a DEV** (PM-11) |
+| 7.14 | Pago sin «Ítems cotizados» (M-03) | Sin el rótulo | ❌ «Ítems cotizados: 4» (QA 17/12) | ✅ (17/12) | D-43 | **Pedir a DEV** (D-43) |
+
+## 9. Alta y Gestionar con fines comerciales
+
+Relevado en QA el 17/12 con España (con Zonos) y Brasil (sin Zonos). El 04/12 no se pudo probar en dev2.
+
+| N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
+|---|---|---|---|---|---|---|
+| 9.1 | Declaración con fines | Categoría «Venta de mercadería» bloqueada; totales con «Derechos de exportación» (`16881:46971`) | ✅ Igual (QA 17/12) | ✅ Igual (17/12) | Figma | — |
+| 9.2 | Casilla de la Declaración de Exportación Simplificada Postal (ARCA) | Solo con fines: «Los datos ingresados serán utilizados para la Declaración de Exportación Simplificada Postal ante ARCA/DGA…» | ✅ Igual, sin marcar al entrar (QA 17/12) | ✅ Igual (17/12) | PM-01, FP-09 | — |
+| 9.3 | «Siguiente» sin completar | «Siguiente» habilitado; al presionar, la Error Box suma los errores | ❌ «Siguiente» deshabilitado hasta marcar la casilla (Declaración) y hasta completar el paquete (Paquete) (QA 17/12) | No se verificó | FV v0.2 | **DEV** (no deshabilitar el CTA); **A decidir** el texto del error de la casilla de ARCA |
+| 9.4 | Resumen › Declaración con fines | Suma «Derechos de exportación» | ✅ (QA 17/12) | ❌ No muestra «Derechos de exportación» (17/12) | Figma | **Prototipo** |
+| 9.5 | Avisos de Zonos | Alternativa A: recuadro amarillo con título, texto genérico, «Ver documento PDF ›» y X (`16881:46971`) | ❌ Un recuadro por observación con el código técnico (PRODUCT_COMPLIANCE, INFORMATION, COST) y «Consultar regulación» (reunión 15/12; no se vio en QA el 17/12) | ✅ Alternativa A (17/12) | PM-21 | **Pedir a DEV** (PM-21) |
+| 9.6 | VUCE sin resultados o con error | «No hay resultados para…»; error de VUCE con «Reintentar» e «Ingresar la posición a mano» | No se vio | ✅ Simulado desde el panel (no se capturó) | D-41 | **Pedir a DEV** (D-41; confirmar si DEV ya lo tiene) |
+| 9.7 | Gestionar con Zonos: Tributos · Pago · Factura E | Stepper de tres pasos (`16235:36801`) | ✅ (QA 17/12) | ✅ (17/12) | D-38 | — |
+| 9.8 | Gestionar sin Zonos: Pago · Factura E | Stepper de dos pasos (`16833:58339`) | ✅ (QA 17/12) | No se volvió a capturar | D-38 | — |
+| 9.9 | Factura E | Texto «Este envío tiene fines comerciales: tenés que asociar la factura E…», campo «N° de factura E», caja «¿Qué factura tenés que cargar?» con «Monto a facturar (valor declarado)», «Atrás» y «Finalizar» | ✅ Igual (QA 17/12) | ✅ Igual (17/12) | Figma, PM-28 | — |
+| 9.10 | Volver a «Pago» en un envío ya pagado (M-06) | Aviso verde «Envío pagado» y el detalle del pago (`15989:46334`) | ❌ Recuadro rojo «No pudimos cotizar el envío. Intentá de nuevo.» y solo «Siguiente» (QA 17/12) | ✅ Como Figma (17/12) | Figma | **DEV** |
+| 9.11 | Volver a «Tributos» en un envío ya pagado (M-07) | No hay pantalla de Tributos después del pago (`16235:36801` es antes de pagar) | El ID de declaración se ve editable (QA 17/12) | El campo aparece vacío y editable (17/12) | Sin definir | **A decidir** si el ID queda de solo lectura después del pago |
+
+## 9a. Modal «Agregar artículo» con fines comerciales · VUCE (`12795:20185`)
+
+Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines comerciales. La evidencia de DEV es de dev2 (01 y 04/12), cuando también se usaba sin fines.
+
+| N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
+|---|---|---|---|---|---|---|
+| 2.1 | Estructura de dos pasos, niveles y radio en la posición final | 01 a 07 | ✅ | ✅ | Figma | — (resuelto en DEV) |
+| 2.2 | Estado inicial | Ilustración de lupa, «Todavía no hay resultados» y ayuda «Ej.: Remera» | ✅ | ❌ Tiene la ayuda pero no la ilustración (17/12) | Figma | **Prototipo** |
+| 2.3 | Ícono junto a «Agregar artículo» | ⓘ | ✅ ⓘ | ❌ «!» (17/12) | Figma | **Prototipo** |
+| 2.4 | «Todavía no hay resultados» con sugerencias a la vista | No se muestra | ✅ | ❌ Se muestra debajo de la lista (01/12) | Figma | **Prototipo** |
+| 2.5 | Descripción al elegir una sugerencia | Pasa al texto de VUCE (03 · Nivel 1) | ❌ Igual, pero con guiones («--Remaches») | ✅ | Figma | **DEV** (quitar los guiones) |
+| 2.6 | Paso 2: subtítulo «Datos del artículo» | Sí | ❌ Solo en el rótulo del paso («Paso 2 de 2 · Datos del artículo») | ✅ | Figma | **DEV** |
+| 2.7 | Paso 2: ayuda del peso | «Hasta 3 decimales. Ej.: 0.582» | ❌ No | ✅ Sí | Figma, D-17, D-24 | **DEV** |
+| 2.8 | «Precio total en dólares» | Con tilde | ❌ «dolares» | ✅ | Figma | **DEV** |
+| 2.9 | «Agregar» deshabilitado hasta completar | Sí | ✅ | ✅ | Figma | — (resuelto en DEV) |
+| 2.10 | Decimales en los campos y en el detalle | Punto en los campos («0.582»), coma en el detalle («0,600 kg») | ✅ | ✅ | D-24 | — |
+
+## 8. Problemas del ambiente (no son diferencias con Figma)
 
 | N.º | Problema |
 |---|---|
-| 8.1 | VUCE devuelve una sola sugerencia para «Remera» («Remaches 7318.23.00»), ahora con la marca «IA». |
-| 8.2 | Texto con error de codificación en VUCE: «Los dem?s» en el último nivel (el nivel anterior ya dice «Los demás»). |
-| 8.3 | Panel «Analytics Debug» abierto sobre la pantalla. |
-| 8.4 | La validación con Zonos falla: hay que tocar «Siguiente» tres veces para pasar a Paquete (04/12). |
-| 8.5 | La validación del CUIT responde 401 con el usuario empresa y la sesión vuelve a la landing: no se puede probar el envío con fines comerciales (04/12). |
+| 8.1 | dev2 (04/12): VUCE devuelve una sola sugerencia para «Remera» («Remaches 7318.23.00»), con la marca «IA». |
+| 8.2 | dev2 (04/12): texto con error de codificación en VUCE: «Los dem?s» en el último nivel. |
+| 8.3 | dev2 (01/12): panel «Analytics Debug» abierto sobre la pantalla. |
+| 8.4 | dev2 (04/12): la validación con Zonos fallaba y había que tocar «Siguiente» tres veces para pasar a Paquete. Con D-38, sin fines ya no se validan artículos con Zonos. |
+| 8.5 | dev2 (04/12): la validación del CUIT respondía 401 y la sesión volvía a la landing. En QA (17/12) el envío con fines se pudo activar. |
+| 8.6 | QA (17/12): las facturas de prueba no coinciden con el CUIT, así que los envíos con fines quedan en «Pagado sin factura E» (reunión 15/12, punto 7.10). |
+
+## Ya no aplica (17/12)
+
+- **1.20** Contenido no permitido sin fines comerciales: desde FP-15 (16/12) el bloqueo de Zonos existe solo con fines comerciales y destino con Zonos; la pantalla sin fines `11695:15714` quedó deprecada.
+- **1.23** Validación con Zonos al agregar un artículo sin fines: desde D-38, sin fines y con Zonos no se cargan artículos, y sin Zonos no hay validación de Zonos.
 
 ## Resumen
 
-| | DEV | Prototipo | Figma | A decidir / verificar |
-|---|---|---|---|---|
-| Declaración y estados de error | 11 | 6 | — | 5 |
-| Agregar artículo | 4 | 3 | — | — |
-| Paquete | 4 | 2 | — | 1 |
-| Origen | 3 | 2 | — | — |
-| Destino | 9 | 1 | — | 2 |
-| Mis envíos | No implementado | — | — | — |
-| Gestionar sin fines | No implementado | 1 | 2 | 3 |
-| **Total** | **31** | **15** | **2** | **11** |
+| | DEV | Pedir a DEV | Prototipo | Figma | A decidir / verificar |
+|---|---|---|---|---|---|
+| Declaración sin fines y estados | 10 | 1 | 4 | 1 | 7 |
+| Agregar artículo sin fines | — | 3 | — | — | — |
+| Paquete | 4 | 1 | 2 | — | 2 |
+| Origen | 2 | 3 | 1 | — | — |
+| Destino | 4 | 1 | 1 | — | 2 |
+| Mis envíos | — | 3 | — | — | 2 |
+| Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
+| Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
+| **Total** | **31** | **17** | **14** | **3** | **18** |
 
-Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+98 puntos de diseño (25 coinciden) y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
-Resuelto desde el 01/12: modal informativo al entrar (DEV), tab «Masivo» oculto (DEV, a verificar con consumidor final), «Muestra comercial» quitada (prototipo, D-25), menú de tres puntos de Mis envíos (Figma, D-29), stepper segmentado de Gestionar (Figma, D-32), servicios postales definidos por D-25 y representación ante Aduana definida por D-23.
+Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 
 Resuelto en DEV desde la auditoría del 10/11: switch v2, leyenda de la declaración, modal de artículo en dos pasos con niveles y «Agregar» deshabilitado, mapa de Origen, «N.º de orden» y datos de ejemplo de Destino, un radio por servicio y el resumen que abre la sección del paso.

@@ -1,4 +1,4 @@
-// Brechas Figma · web DEV · prototipo (relevamiento del 01/12/2026, actualizado el 04/12/2026).
+// Brechas Figma · web DEV · prototipo (relevamiento del 01/12/2026, actualizado el 04/12 y el 17/12/2026).
 // Fuente editable: ../relevamiento-2026-12/brechas.json, generado desde MATRIZ-SIN-FINES.md.
 import { images, texts } from '@brecha/content';
 
@@ -6,7 +6,7 @@ const SOURCE = 'relevamiento-2026-12/brechas.json';
 const BASE = 'relevamiento-2026-12/';
 
 export type SideState = 'ref' | 'ok' | 'diff' | 'na' | 'info';
-export type Owner = 'DEV' | 'Prototipo' | 'Figma' | 'Decidir' | 'Coincide';
+export type Owner = 'DEV' | 'Pedido' | 'Prototipo' | 'Figma' | 'Decidir' | 'Coincide';
 
 export interface BrechaSide {
   state: SideState;
@@ -58,6 +58,7 @@ export function groupBrechas(items: Brecha[]) {
 
 export const ownerLabel: Record<Owner, string> = {
   DEV: 'Ajustar en DEV',
+  Pedido: 'Pedir a DEV (definición nueva)',
   Prototipo: 'Ajustar en el prototipo',
   Figma: 'Ajustar en Figma',
   Decidir: 'A decidir / verificar',

@@ -1,11 +1,15 @@
 {
   "title": "Brechas Figma · web DEV · prototipo",
-  "scope": "Envío internacional sin fines comerciales",
-  "surveyed": "2026-12-04",
+  "scope": "Envío internacional sin y con fines comerciales",
+  "surveyed": "2026-12-17",
   "tabs": [
     {
       "id": "alta",
-      "title": "Alta del envío"
+      "title": "Alta sin fines"
+    },
+    {
+      "id": "con-fines",
+      "title": "Con fines comerciales"
     },
     {
       "id": "mis-envios",
@@ -17,21 +21,21 @@
     },
     {
       "id": "ambiente",
-      "title": "Ambiente DEV"
+      "title": "Ambiente"
     }
   ],
   "notes": [
-    "Relevado el 01/12 y actualizado el 04/12 (DEV con un usuario empresa, con CUIT). Mismo recorrido en las tres fuentes: Uruguay · Regalo · 1 artículo · paquete 30×20×10 cm, 1 kg · sucursal La Plata.",
-    "Referencia (D-34, 03/12): 1) Figma, 2) definiciones acordadas D-01…D-37, 3) prototipo y DEV. El HTML de la PM ya no se usa. Si ninguna fuente define el punto: a decidir.",
-    "Con fines comerciales no se pudo probar en DEV: al activar el interruptor la validación del CUIT responde 401 y la app vuelve a la landing (1.22, 8.5). Mis envíos y Gestionar todavía no están implementados en DEV.",
-    "En las capturas de Origen se ocultan el nombre y la dirección de la cuenta empresa.",
+    "Relevado el 01/12 y actualizado el 04/12 y el 17/12. DEV: dev2 (01 y 04/12) y ambiente QA (17/12, cuenta empresa de prueba). Cada punto dice de qué ambiente y fecha es la evidencia; algunos citan la reunión con DEV/QA del 15/12.",
+    "Referencia (D-34): 1) Figma v2.0, 2) definiciones acordadas D-01…D-48 y PM-xx, 3) prototipo, 4) DEV. Si ninguna fuente define el punto: a decidir.",
+    "«Pedir a DEV» marca definiciones de UX tomadas desde el 15/12 que DEV todavía no tiene. No son errores de DEV: son pedidos nuevos.",
+    "En las capturas de QA se difuminan el remitente, los destinatarios y los datos del detalle del envío; en Origen se ocultan el nombre y la dirección de la cuenta. En QA no se guardó, pagó ni finalizó nada.",
     "Responsive: la brecha compara escritorio. El prototipo se alineó con Figma responsive v1.9 (D-36, 03/12); por decisión del usuario quedaron sin alinear la botonera de Paquete y Origen, el visor PDF, los botones del modal Arrepentimiento e «Ingresar un cupón» en Mercado Pago."
   ],
   "items": [
     {
       "num": "1.1",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Modal «Información a tener en cuenta» al entrar",
       "figma": {
         "state": "ref",
@@ -40,7 +44,7 @@
       },
       "dev": {
         "state": "ok",
-        "text": "Se abre al entrar (04/12; el 01/12 no se abría)",
+        "text": "Se abre al entrar (dev2, 04/12)",
         "image": "dev/e01-modal-info-al-entrar.jpg"
       },
       "proto": {
@@ -57,16 +61,16 @@
     {
       "num": "1.2",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Tab «Masivo»",
       "figma": {
         "state": "ref",
         "text": "Oculto",
-        "image": "figma/f01-declaracion-vacia-11695-15224.png"
+        "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "ok",
-        "text": "Oculto con el usuario empresa (04/12); el 01/12 se veía con el usuario consumidor final",
+        "text": "Oculto con la cuenta empresa (dev2 04/12 y QA 17/12); el 01/12 se veía con el usuario consumidor final",
         "image": "dev/e02-declaracion-sin-masivo.jpg"
       },
       "proto": {
@@ -83,21 +87,21 @@
     {
       "num": "1.3",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Valor inicial de los selects",
       "figma": {
         "state": "ref",
         "text": "Placeholder «País de destino» / «Categoría de envío»",
-        "image": "figma/f01-declaracion-vacia-11695-15224.png"
+        "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Seleccione»",
+        "text": "«Seleccione» (dev2 04/12; en QA el 17/12 sigue en Provincia / estado)",
         "image": "dev/e02-declaracion-sin-masivo.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "«-»",
+        "text": "«-» (17/12)",
         "image": "proto/p02-declaracion-vacia.jpg"
       },
       "ref": "Figma",
@@ -110,22 +114,22 @@
     {
       "num": "1.4",
       "tab": "alta",
-      "group": "Declaración",
-      "title": "Rango geográfico",
+      "group": "Declaración sin fines comerciales",
+      "title": "Rango geográfico de un país limítrofe",
       "figma": {
         "state": "ref",
         "text": "«Rango geográfico: País limítrofe»",
-        "image": "figma/f02-declaracion-filled-11695-15088.png"
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Limítrofes» (formulario) y «Países Limítrofes» (resumen), sin negrita",
+        "text": "«Limítrofes» en el formulario y «Países Limítrofes» en el resumen (dev2 04/12)",
         "image": "dev/e03-pais-uruguay.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p03-pais-y-categoria.jpg"
+        "text": "«País limítrofe» (17/12)",
+        "image": "proto/r04-decl-uruguay-sin-zonos.jpg"
       },
       "ref": "D-10",
       "ajustar": "DEV",
@@ -136,22 +140,22 @@
     {
       "num": "1.5",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Resumen sin datos",
       "figma": {
         "state": "ref",
         "text": "«-»",
-        "image": "figma/f01-declaracion-vacia-11695-15224.png"
+        "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«0», «USD 0,00», «0,000 kg»",
-        "image": "dev/e02-declaracion-sin-masivo.jpg"
+        "text": "«0», «USD 0,00», «0,000 kg» (dev2 04/12; igual en QA el 17/12)",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p02-declaracion-vacia.jpg"
+        "image": "proto/r04-decl-uruguay-sin-zonos.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -162,21 +166,21 @@
     {
       "num": "1.6",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "«Cantidad de artículos»",
       "figma": {
         "state": "ref",
         "text": "Cuenta unidades (3 artículos × 3 = 9)",
-        "image": "figma/f02-declaracion-filled-11695-15088.png"
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Cuenta artículos (1)",
+        "text": "Cuenta artículos (dev2 04/12; en la reunión del 15/12 DEV dijo que lo está corrigiendo)",
         "image": "dev/e09-declaracion-con-articulo.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Cuenta unidades (2)",
+        "text": "Cuenta unidades",
         "image": "proto/p11-declaracion-con-articulo.jpg"
       },
       "ref": "Figma",
@@ -188,21 +192,21 @@
     {
       "num": "1.7",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Título de la tarjeta del artículo",
       "figma": {
         "state": "ref",
         "text": "Descripción del usuario («Remera de algodón»)",
-        "image": "figma/f02-declaracion-filled-11695-15088.png"
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Texto de VUCE con guiones («--Remaches»)",
+        "text": "Texto de VUCE con guiones («--Remaches») (dev2 04/12)",
         "image": "dev/e09-declaracion-con-articulo.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "«Remera»",
+        "text": "",
         "image": "proto/p12-declaracion-con-articulo-pie.jpg"
       },
       "ref": "Figma",
@@ -214,22 +218,22 @@
     {
       "num": "1.8",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Tarjeta: fila «Unidad de medida»",
       "figma": {
         "state": "ref",
         "text": "Sí",
-        "image": "figma/f02-declaracion-filled-11695-15088.png"
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
         "state": "diff",
-        "text": "No",
+        "text": "No (dev2 04/12)",
         "image": "dev/e09-declaracion-con-articulo.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "Sí",
-        "image": "proto/p12-declaracion-con-articulo-pie.jpg"
+        "image": "proto/r07-tarjeta-articulo.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -240,12 +244,12 @@
     {
       "num": "1.9",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Tarjeta: «Editar»",
       "figma": {
         "state": "ref",
         "text": "Sí",
-        "image": "figma/f02-declaracion-filled-11695-15088.png"
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
         "state": "ok",
@@ -253,20 +257,20 @@
         "image": "dev/e09-declaracion-con-articulo.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "No (pendiente conocido, 01/12)",
-        "image": "proto/p12-declaracion-con-articulo-pie.jpg"
+        "state": "ok",
+        "text": "«Editar» y «Eliminar artículo» (17/12)",
+        "image": "proto/r07-tarjeta-articulo.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "Prototipo",
+      "ref": "Figma, PM-16",
+      "ajustar": "— (resuelto en el prototipo el 16/12)",
       "owners": [
-        "Prototipo"
+        "Coincide"
       ]
     },
     {
       "num": "1.10",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Error al seguir sin la declaración jurada",
       "figma": {
         "state": "ref",
@@ -275,7 +279,7 @@
       },
       "dev": {
         "state": "info",
-        "text": "Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (01/12)",
+        "text": "Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (dev2 01/12)",
         "image": "dev/d13-declaracion-error-dj.jpg"
       },
       "proto": {
@@ -292,11 +296,11 @@
     {
       "num": "1.11",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Categorías de envío",
       "figma": {
         "state": "ref",
-        "text": "No se ven en las pantallas",
+        "text": "Regalo · Documento · Ayuda familiar",
         "image": "figma/f13-regalo-ayuda-familiar-11695-15132.png"
       },
       "dev": {
@@ -306,11 +310,11 @@
       },
       "proto": {
         "state": "ok",
-        "text": "Regalo · Documentos · Ayuda familiar, sin «Muestra comercial»",
-        "image": "proto/p03-pais-y-categoria.jpg"
+        "text": "Igual, «Documento» en singular (17/12)",
+        "image": "proto/r03-decl-espana-documento-zonos.jpg"
       },
-      "ref": "D-25",
-      "ajustar": "— (el rótulo «Documentos» sigue en 1.18)",
+      "ref": "D-25, PM-17",
+      "ajustar": "—",
       "owners": [
         "Coincide"
       ]
@@ -318,7 +322,7 @@
     {
       "num": "1.12",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Borde del modal informativo",
       "figma": {
         "state": "ref",
@@ -332,7 +336,7 @@
       },
       "proto": {
         "state": "diff",
-        "text": "Borde azul (04/12)",
+        "text": "Borde azul (17/12)",
         "image": "proto/q01-modal-info-limite-usd.jpg"
       },
       "ref": "Figma",
@@ -344,12 +348,12 @@
     {
       "num": "1.13",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Switch de fines comerciales",
       "figma": {
         "state": "ref",
         "text": "Versión 2",
-        "image": "figma/f01-declaracion-vacia-11695-15224.png"
+        "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "ok",
@@ -370,12 +374,12 @@
     {
       "num": "1.14",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Leyenda de la declaración",
       "figma": {
         "state": "ref",
         "text": "Termina en «…punto E.»",
-        "image": "figma/f01-declaracion-vacia-11695-15224.png"
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
         "state": "ok",
@@ -396,8 +400,8 @@
     {
       "num": "1.21",
       "tab": "alta",
-      "group": "Declaración",
-      "title": "Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37, 04/12)",
+      "group": "Declaración sin fines comerciales",
+      "title": "Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37)",
       "figma": {
         "state": "ref",
         "text": "Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (14469:65546)",
@@ -405,7 +409,7 @@
       },
       "dev": {
         "state": "diff",
-        "text": "No lo tiene: el modal arranca en «También revisá y controlá aquí si:»",
+        "text": "No lo tiene: el modal arranca en «También revisá y controlá aquí si:» (dev2 04/12; no se volvió a mirar en QA)",
         "image": "dev/e01-modal-info-al-entrar.jpg"
       },
       "proto": {
@@ -413,7 +417,7 @@
         "text": "Igual a Figma",
         "image": "proto/q01-modal-info-limite-usd.jpg"
       },
-      "ref": "Figma, D-37 (solo sin fines comerciales: el 04/12 se quitó del modal con fines comerciales)",
+      "ref": "Figma, D-37 (solo sin fines comerciales)",
       "ajustar": "DEV",
       "owners": [
         "DEV"
@@ -422,7 +426,7 @@
     {
       "num": "1.22",
       "tab": "alta",
-      "group": "Declaración",
+      "group": "Declaración sin fines comerciales",
       "title": "Activar «Envío con fines comerciales» con una cuenta empresa (D-27)",
       "figma": {
         "state": "ref",
@@ -430,9 +434,9 @@
         "image": "figma/f17-modal-inscripcion-arca-11695-15657.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "El interruptor valida el CUIT, el servicio responde 401 y la app vuelve a la landing: se pierde lo cargado y no hay ningún aviso",
-        "image": "dev/e21-fines-comerciales-redirige-landing.jpg"
+        "state": "ok",
+        "text": "En QA (17/12) se activa con la cuenta empresa de prueba. El 04/12, en dev2, respondía 401 y volvía a la landing. No se probaron los modales de cuenta sin CUIT ni sin ARCA",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
       },
       "proto": {
         "state": "ok",
@@ -440,15 +444,15 @@
         "image": "proto/q03-modal-inscripcion-arca.jpg"
       },
       "ref": "Figma, D-27",
-      "ajustar": "DEV (ver también 8.5)",
+      "ajustar": "A verificar en QA los dos modales",
       "owners": [
-        "DEV"
+        "Decidir"
       ]
     },
     {
       "num": "1.15",
       "tab": "alta",
-      "group": "Declaración · errores y Documento",
+      "group": "Estados de error y categoría Documento",
       "title": "País no disponible (11695:15177, ejemplo Ucrania)",
       "figma": {
         "state": "ref",
@@ -457,12 +461,12 @@
       },
       "dev": {
         "state": "diff",
-        "text": "Ucrania se acepta: no hay aviso (puede depender de los datos del servicio)",
+        "text": "Ucrania se acepta sin aviso (dev2 01/12; puede depender de los datos del servicio)",
         "image": "dev/d20-ucrania-sin-aviso.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Igual a Figma, pero deshabilita «Siguiente»",
+        "text": "Igual a Figma, pero deshabilita «Siguiente» (01/12)",
         "image": "proto/p21-pais-no-disponible-pie.jpg"
       },
       "ref": "Figma + FV v0.2 (el CTA no se deshabilita)",
@@ -475,33 +479,34 @@
     {
       "num": "1.16",
       "tab": "alta",
-      "group": "Declaración · errores y Documento",
+      "group": "Estados de error y categoría Documento",
       "title": "Rango geográfico de un país no limítrofe",
       "figma": {
         "state": "ref",
-        "text": "«Países del resto del mundo»",
-        "image": "figma/f09-pais-no-disponible-11695-15177.png"
+        "text": "España: «Países de Europa». Estados Unidos: «Países del resto del mundo» (16881:46971)",
+        "image": "figma/g01-decl-zonos-regalo-16832-48931.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Europa» / «Países de Europa»",
-        "image": "dev/d20-ucrania-sin-aviso.jpg"
+        "text": "España: «Rango geográfico: Europa» en el formulario y «Países de Europa» en el resumen. Estados Unidos: «Resto de América» y «Países del resto de América» (QA 17/12)",
+        "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p20-pais-no-disponible.jpg"
+        "text": "España «Países de Europa»; Estados Unidos «Países del resto del mundo» (17/12)",
+        "image": "proto/r01-decl-espana-regalo-zonos.jpg"
       },
-      "ref": "D-10",
-      "ajustar": "DEV",
+      "ref": "D-10, FP-20",
+      "ajustar": "DEV (el formulario usa el mismo texto que el resumen); A decidir el rango de Estados Unidos: «resto de América» (QA) o «resto del mundo» (Figma, D-10)",
       "owners": [
-        "DEV"
+        "DEV",
+        "Decidir"
       ]
     },
     {
       "num": "1.17",
       "tab": "alta",
-      "group": "Declaración · errores y Documento",
+      "group": "Estados de error y categoría Documento",
       "title": "Límite de peso superado (11739:25379)",
       "figma": {
         "state": "ref",
@@ -510,12 +515,12 @@
       },
       "dev": {
         "state": "ok",
-        "text": "Igual (suma un ícono al recuadro)",
+        "text": "Igual, con un ícono en el recuadro (dev2 01/12)",
         "image": "dev/d22-limite-de-peso.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "«El peso declarado supera el máximo de 20 kg por bulto.»; peso sin rojo; «Siguiente» deshabilitado con «Revisá el peso total.»",
+        "text": "«El peso declarado supera el máximo de 20 kg por bulto.»; peso sin rojo; «Siguiente» deshabilitado (01/12)",
         "image": "proto/p24-limite-de-peso.jpg"
       },
       "ref": "Figma + FV v0.2",
@@ -527,366 +532,288 @@
     {
       "num": "1.18",
       "tab": "alta",
-      "group": "Declaración · errores y Documento",
-      "title": "Categoría Documento (11695:15443)",
+      "group": "Estados de error y categoría Documento",
+      "title": "Categoría Documento sin Zonos (11695:15443)",
       "figma": {
         "state": "ref",
-        "text": "Categoría «Documento»; «Agregar documento»; resumen «Cantidad de documentos»; peso máximo 2 kg",
-        "image": "figma/f11-documentos-11695-15443.png"
+        "text": "«Documento», «Agregar documento», «Eliminar documento», resumen «Cantidad de documentos» y peso máximo 2,000 kg",
+        "image": "figma/g19-documento-sin-zonos-11695-15443.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Resumen dice «Cantidad de artículos»; peso máximo 20 kg",
-        "image": "dev/d23-categoria-documento.jpg"
+        "state": "ok",
+        "text": "El resumen dice «Cantidad de documentos» (QA 17/12). Peso máximo 20 kg (dev2 01/12)",
+        "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Categoría «Documentos»; peso máximo 20 kg (01/12)",
+        "state": "ok",
+        "text": "«Documento» (PM-17); peso máximo 20 kg (01/12)",
         "image": "proto/p22-categoria-documentos.jpg"
       },
-      "ref": "Figma, D-25 (EMS Documentación, 2 kg)",
-      "ajustar": "DEV y prototipo",
+      "ref": "Figma, PM-09, PM-17",
+      "ajustar": "A decidir el peso máximo de Documento: 2 kg (Figma) o 20 kg (con PM-09, Documento va por EMS Paquetería)",
       "owners": [
-        "DEV",
-        "Prototipo"
+        "Decidir"
       ]
     },
     {
       "num": "1.19",
       "tab": "alta",
-      "group": "Declaración · errores y Documento",
+      "group": "Estados de error y categoría Documento",
       "title": "Cambiar de categoría con artículos cargados",
       "figma": {
         "state": "ref",
-        "text": "No definido",
+        "text": "Modal de confirmación (11695:15658, FP-08)",
         "image": null
-      },
-      "dev": {
-        "state": "info",
-        "text": "Borra los artículos sin avisar",
-        "image": "dev/d23-categoria-documento.jpg"
-      },
-      "proto": {
-        "state": "info",
-        "text": "No probado",
-        "image": null
-      },
-      "ref": "Sin definir",
-      "ajustar": "A decidir",
-      "owners": [
-        "Decidir"
-      ]
-    },
-    {
-      "num": "1.20",
-      "tab": "alta",
-      "group": "Declaración · errores y Documento",
-      "title": "Contenido no permitido para el destino (11695:15714)",
-      "figma": {
-        "state": "ref",
-        "text": "Recuadro «El contenido declarado no está permitido para envíos con destino a [país]…» y tarjeta en rojo",
-        "image": "figma/f12-productos-no-aptos-11695-15714.png"
-      },
-      "dev": {
-        "state": "na",
-        "text": "No se pudo disparar",
-        "image": null
-      },
-      "proto": {
-        "state": "info",
-        "text": "Simulado desde el panel (no se probó)",
-        "image": null
-      },
-      "ref": "Figma",
-      "ajustar": "A verificar",
-      "owners": [
-        "Decidir"
-      ]
-    },
-    {
-      "num": "1.23",
-      "tab": "alta",
-      "group": "Declaración · errores y Documento",
-      "title": "Validación del contenido con Zonos (04/12)",
-      "figma": {
-        "state": "ref",
-        "text": "No hay pantalla en Figma",
-        "image": null
-      },
-      "dev": {
-        "state": "info",
-        "text": "Al agregar el artículo: «No pudimos validar el artículo con Zonos. Podés reintentar al continuar.»; al tocar «Siguiente»: «No pudimos validar el contenido con Zonos. Revisá la conexión e intentá de nuevo.» Pasa al tercer intento",
-        "image": "dev/e11-error-zonos-al-continuar.jpg"
-      },
-      "proto": {
-        "state": "info",
-        "text": "No valida con Zonos en el alta",
-        "image": null
-      },
-      "ref": "Sin definir",
-      "ajustar": "A decidir: si el alta valida con Zonos, sumar el estado a Figma y al prototipo (la falla en sí es del ambiente, 8.4)",
-      "owners": [
-        "Decidir"
-      ]
-    },
-    {
-      "num": "2.1",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Estructura de dos pasos, niveles y radio en la posición final",
-      "figma": {
-        "state": "ref",
-        "text": "01 a 07",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
       },
       "dev": {
         "state": "ok",
-        "text": "",
-        "image": "dev/e06-articulo-niveles.jpg"
+        "text": "Modal «¿Querés cambiar la categoría?…»; al confirmar vacía los artículos (reunión 15/12, punto 2.7)",
+        "image": null
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p06-articulo-niveles.jpg"
+        "text": "Modal de confirmación (17/12)",
+        "image": "proto/r08-modal-cambio-categoria.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "— (resuelto en DEV)",
+      "ref": "FP-08",
+      "ajustar": "— (definido el 15/12)",
       "owners": [
         "Coincide"
       ]
     },
     {
-      "num": "2.2",
+      "num": "1.30",
       "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Estado inicial",
+      "group": "Destino con Zonos, sin fines (D-38)",
+      "title": "Regalo con Zonos: estado vacío y casilla (R-01)",
       "figma": {
         "state": "ref",
-        "text": "Ilustración de lupa, «Todavía no hay resultados» y ayuda «Ej.: Remera»",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
+        "text": "Estado vacío «El contenido se declara en Zonos», sin «Agregar artículo»; casilla «Confirmo que declararé el contenido del regalo en Zonos (sin cargar artículos aquí)». La pantalla 16832:48931 la muestra marcada: no está dibujado el estado inicial sin marcar",
+        "image": "figma/g01-decl-zonos-regalo-16832-48931.png"
       },
       "dev": {
         "state": "ok",
-        "text": "",
-        "image": "dev/e04-articulo-paso1-inicial.jpg"
+        "text": "Igual; la casilla arranca sin marcar (QA 17/12)",
+        "image": "dev/q17-01-decl-espana-regalo-zonos.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Sin ilustración ni ayuda (01/12)",
-        "image": "proto/p04-articulo-paso1-inicial.jpg"
+        "state": "ok",
+        "text": "Igual; arranca sin marcar (17/12)",
+        "image": "proto/r01-decl-espana-regalo-zonos.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "Prototipo",
+      "ref": "D-38, FV (requiresExplicitAction)",
+      "ajustar": "Figma (detalle): dibujar el estado inicial con la casilla sin marcar",
       "owners": [
-        "Prototipo"
+        "Figma"
       ]
     },
     {
-      "num": "2.3",
+      "num": "1.31",
       "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Ícono junto a «Agregar artículo»",
+      "group": "Destino con Zonos, sin fines (D-38)",
+      "title": "Error al seguir sin marcar la casilla de Zonos",
       "figma": {
         "state": "ref",
-        "text": "ⓘ",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
-      },
-      "dev": {
-        "state": "ok",
-        "text": "ⓘ",
-        "image": "dev/e04-articulo-paso1-inicial.jpg"
-      },
-      "proto": {
-        "state": "diff",
-        "text": "«!» (01/12)",
-        "image": "proto/p04-articulo-paso1-inicial.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "Prototipo",
-      "owners": [
-        "Prototipo"
-      ]
-    },
-    {
-      "num": "2.4",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "«Todavía no hay resultados» con sugerencias a la vista",
-      "figma": {
-        "state": "ref",
-        "text": "No se muestra",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
-      },
-      "dev": {
-        "state": "ok",
-        "text": "",
-        "image": "dev/e05-articulo-sugerencia.jpg"
-      },
-      "proto": {
-        "state": "diff",
-        "text": "Se muestra debajo de la lista (01/12)",
-        "image": "proto/p05-articulo-sugerencias.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "Prototipo",
-      "owners": [
-        "Prototipo"
-      ]
-    },
-    {
-      "num": "2.5",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Descripción al elegir una sugerencia",
-      "figma": {
-        "state": "ref",
-        "text": "Pasa al texto de VUCE (03 · Nivel 1)",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
+        "text": "«Tenés que confirmar que vas a declarar el contenido en Zonos.» en Error Box (16832:49104)",
+        "image": "figma/g02-decl-zonos-error-16832-49104.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Igual, pero con guiones («--Remaches»)",
-        "image": "dev/e06-articulo-niveles.jpg"
+        "text": "«Debés confirmar que declararás el contenido en Zonos para continuar.» (QA 17/12)",
+        "image": "dev/q17-05-decl-zonos-error-sin-confirmar.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p06-articulo-niveles.jpg"
+        "text": "Igual a Figma (17/12)",
+        "image": "proto/r02-decl-zonos-error-sin-confirmar.jpg"
       },
       "ref": "Figma",
-      "ajustar": "DEV (quitar los guiones)",
+      "ajustar": "DEV (texto)",
       "owners": [
         "DEV"
       ]
     },
     {
-      "num": "2.6",
+      "num": "1.32",
       "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Paso 2: subtítulo «Datos del artículo»",
+      "group": "Destino con Zonos, sin fines (D-38)",
+      "title": "Ayuda familiar con Zonos (R-02)",
       "figma": {
         "state": "ref",
-        "text": "Sí",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "Sólo en el rótulo del paso («Paso 2 de 2 · Datos del artículo»)",
-        "image": "dev/e08-articulo-paso2-completo.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/p10-articulo-paso2-completo.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "DEV",
-      "owners": [
-        "DEV"
-      ]
-    },
-    {
-      "num": "2.7",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Paso 2: ayuda del peso",
-      "figma": {
-        "state": "ref",
-        "text": "«Hasta 3 decimales. Ej.: 0.582»",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "No",
-        "image": "dev/e08-articulo-paso2-completo.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Sí",
-        "image": "proto/p23-articulo-21kg-modal.jpg"
-      },
-      "ref": "Figma, D-17, D-24",
-      "ajustar": "DEV",
-      "owners": [
-        "DEV"
-      ]
-    },
-    {
-      "num": "2.8",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "«Precio total en dólares»",
-      "figma": {
-        "state": "ref",
-        "text": "Con tilde",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "«dolares»",
-        "image": "dev/e08-articulo-paso2-completo.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/p10-articulo-paso2-completo.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "DEV",
-      "owners": [
-        "DEV"
-      ]
-    },
-    {
-      "num": "2.9",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "«Agregar» deshabilitado hasta completar",
-      "figma": {
-        "state": "ref",
-        "text": "Sí",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
+        "text": "Como Regalo, con «…el contenido de la ayuda familiar…» (16999:52576)",
+        "image": "figma/g14-decl-zonos-ayuda-familiar-16999-52576.png"
       },
       "dev": {
         "state": "ok",
-        "text": "",
-        "image": "dev/d09-articulo-paso2-vacio.jpg"
+        "text": "Igual (QA 17/12)",
+        "image": "dev/q17-03-decl-espana-ayuda-familiar-zonos.jpg"
       },
       "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/p09-articulo-paso2-vacio.jpg"
+        "state": "info",
+        "text": "No se volvió a capturar",
+        "image": null
       },
-      "ref": "Figma",
-      "ajustar": "— (resuelto en DEV)",
-      "owners": [
-        "Coincide"
-      ]
-    },
-    {
-      "num": "2.10",
-      "tab": "alta",
-      "group": "Modal «Agregar artículo»",
-      "title": "Decimales en los campos y en el detalle",
-      "figma": {
-        "state": "ref",
-        "text": "Punto en los campos («0.582»), coma en el detalle («0,600 kg»)",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
-      },
-      "dev": {
-        "state": "ok",
-        "text": "«10.00» y «0.3» en los campos; «USD 10,00» y «0,600 kg» en la tarjeta",
-        "image": "dev/e09-declaracion-con-articulo.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/p10-articulo-paso2-completo.jpg"
-      },
-      "ref": "D-24",
+      "ref": "D-38",
       "ajustar": "—",
       "owners": [
         "Coincide"
+      ]
+    },
+    {
+      "num": "1.33",
+      "tab": "alta",
+      "group": "Destino con Zonos, sin fines (D-38)",
+      "title": "Documento con Zonos (R-03)",
+      "figma": {
+        "state": "ref",
+        "text": "Ícono de documento, sin «Agregar documento»; casilla «Confirmo que el envío contiene exclusivamente documentos y ningún artículo sujeto a tributos» (16999:52620). No hay pantalla de error",
+        "image": "figma/g03-decl-zonos-documento-16999-52620.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "Igual (QA 17/12)",
+        "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual; error «Tenés que confirmar que el envío contiene solo documentos.» (17/12)",
+        "image": "proto/r03-decl-espana-documento-zonos.jpg"
+      },
+      "ref": "D-38, PM-24",
+      "ajustar": "A decidir el texto del error de la casilla de Documento (no está en Figma ni se vio en QA)",
+      "owners": [
+        "Decidir"
+      ]
+    },
+    {
+      "num": "1.34",
+      "tab": "alta",
+      "group": "Destino con Zonos, sin fines (D-38)",
+      "title": "Resumen con Zonos (R-04)",
+      "figma": {
+        "state": "ref",
+        "text": "Regalo: «Contenido: Se declara en Zonos», sin totales. Documento: sin fila «Contenido» (resumen pendiente en Figma)",
+        "image": "figma/g01-decl-zonos-regalo-16832-48931.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Regalo: «Cantidad de artículos 0», «Valor total declarado USD 0,00», «Peso total declarado 0,000 kg». Documento: «Cantidad de documentos 0» y los mismos ceros (QA 17/12)",
+        "image": "dev/q17-01-decl-espana-regalo-zonos.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Regalo como Figma; Documento sin «Contenido», como Figma (17/12)",
+        "image": "proto/r01-decl-espana-regalo-zonos.jpg"
+      },
+      "ref": "PM-20",
+      "ajustar": "Pedir a DEV (PM-20); A decidir el resumen de Documento con Zonos",
+      "owners": [
+        "Pedido",
+        "Decidir"
+      ]
+    },
+    {
+      "num": "2.11",
+      "tab": "alta",
+      "group": "Agregar artículo sin fines (D-40)",
+      "title": "Un solo paso, sin posición arancelaria ni VUCE",
+      "figma": {
+        "state": "ref",
+        "text": "Modal 14534:32859, Fines = Sin fines comerciales: ayuda, descripción, cantidad, valor unitario, peso unitario y total",
+        "image": null
+      },
+      "dev": {
+        "state": "ok",
+        "text": "Un paso con descripción, cantidad, valor y peso, con el texto de ayuda (reunión 15/12, punto 2.6)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual (17/12)",
+        "image": "proto/r05-modal-articulo-sin-fines.jpg"
+      },
+      "ref": "D-40",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "2.12",
+      "tab": "alta",
+      "group": "Agregar artículo sin fines (D-40)",
+      "title": "Tarjeta del artículo sin fila «Posición arancelaria»",
+      "figma": {
+        "state": "ref",
+        "text": "Sin la fila en Regalo, Ayuda familiar y Documento (5524:31980, FP-13)",
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Muestra la fila vacía (reunión 15/12)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Sin la fila (17/12)",
+        "image": "proto/r07-tarjeta-articulo.jpg"
+      },
+      "ref": "D-40, FP-13",
+      "ajustar": "Pedir a DEV (D-40)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "2.13",
+      "tab": "alta",
+      "group": "Agregar artículo sin fines (D-40)",
+      "title": "«Hecho en»: país de fabricación (PEI-294)",
+      "figma": {
+        "state": "ref",
+        "text": "Desplegable obligatorio con buscador y bandera, Argentina primera; fila «Hecho en» en la tarjeta",
+        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "No lo tiene (definición del 17/12)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Desplegable con banderas y fila en la tarjeta (17/12)",
+        "image": "proto/r06-modal-hecho-en.jpg"
+      },
+      "ref": "D-46",
+      "ajustar": "Pedir a DEV (D-46)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "2.14",
+      "tab": "alta",
+      "group": "Agregar artículo sin fines (D-40)",
+      "title": "Ayuda de «Agregar documento»",
+      "figma": {
+        "state": "ref",
+        "text": "«Describí cada documento con detalle (por ejemplo, “contrato de compraventa”). No uses descripciones generales como “papeles”.»",
+        "image": null
+      },
+      "dev": {
+        "state": "info",
+        "text": "No la muestra (reunión 15/12)",
+        "image": null
+      },
+      "proto": {
+        "state": "info",
+        "text": "No se volvió a capturar",
+        "image": null
+      },
+      "ref": "PM-14",
+      "ajustar": "Pedir a DEV (PM-14)",
+      "owners": [
+        "Pedido"
       ]
     },
     {
@@ -897,17 +824,17 @@
       "figma": {
         "state": "ref",
         "text": "Sí (L×A×H/6000)",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "diff",
-        "text": "No aparece",
+        "text": "No aparece (dev2 04/12)",
         "image": "dev/e13-paquete-completo.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p15-paquete-completo.jpg"
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -922,8 +849,8 @@
       "title": "«Medidas frecuentes» y «Guardar medida»",
       "figma": {
         "state": "ref",
-        "text": "No están en la pantalla por defecto",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "text": "No están",
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "ok",
@@ -932,8 +859,8 @@
       },
       "proto": {
         "state": "diff",
-        "text": "Están",
-        "image": "proto/p14-paquete-vacio.jpg"
+        "text": "Están (17/12)",
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma",
       "ajustar": "A decidir: quitar del prototipo o sumar a Figma",
@@ -949,17 +876,17 @@
       "figma": {
         "state": "ref",
         "text": "«Peso total de artículos declarados»",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Peso Total de Artículos»",
-        "image": "dev/e13-paquete-completo.jpg"
+        "text": "«Peso Total de Artículos» (QA 17/12)",
+        "image": "dev/q17-06-paquete-zonos.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "«Peso total de artículos/documentos declarados»",
-        "image": "proto/p15-paquete-completo.jpg"
+        "text": "«Peso total de artículos/documentos declarados» (17/12)",
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV y prototipo",
@@ -976,7 +903,7 @@
       "figma": {
         "state": "ref",
         "text": "Peso del paquete → peso máximo → peso total",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "ok",
@@ -985,8 +912,8 @@
       },
       "proto": {
         "state": "diff",
-        "text": "Peso total arriba del peso del paquete (01/12)",
-        "image": "proto/p15-paquete-completo.jpg"
+        "text": "Peso total arriba del peso del paquete (17/12)",
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma",
       "ajustar": "Prototipo",
@@ -1002,17 +929,17 @@
       "figma": {
         "state": "ref",
         "text": "Ayuda chica debajo del campo",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Fila de texto normal",
-        "image": "dev/e13-paquete-completo.jpg"
+        "text": "Fila de texto normal (QA 17/12)",
+        "image": "dev/q17-06-paquete-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p15-paquete-completo.jpg"
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -1028,7 +955,7 @@
       "figma": {
         "state": "ref",
         "text": "Sí",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "ok",
@@ -1038,7 +965,7 @@
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p14-paquete-vacio.jpg"
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma",
       "ajustar": "— (resuelto en DEV)",
@@ -1054,17 +981,17 @@
       "figma": {
         "state": "ref",
         "text": "«Hasta 3 decimales. Ej.: 3.200»",
-        "image": "figma/f04-paquete-11695-15272.png"
+        "image": "figma/g07-paquete-11695-15272.png"
       },
       "dev": {
         "state": "diff",
-        "text": "No",
-        "image": "dev/e13-paquete-completo.jpg"
+        "text": "No (QA 17/12)",
+        "image": "dev/q17-06-paquete-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p15-paquete-completo.jpg"
+        "image": "proto/r09-paquete.jpg"
       },
       "ref": "Figma, D-17",
       "ajustar": "DEV",
@@ -1073,29 +1000,81 @@
       ]
     },
     {
+      "num": "3.8",
+      "tab": "alta",
+      "group": "Paquete",
+      "title": "Paquete con Zonos y sin fines (R-05)",
+      "figma": {
+        "state": "ref",
+        "text": "No hay pantalla para este caso (sin artículos cargados)",
+        "image": null
+      },
+      "dev": {
+        "state": "info",
+        "text": "Muestra «Peso Total de Artículos 0,000 kg» (QA 17/12)",
+        "image": "dev/q17-06-paquete-zonos.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "No se volvió a capturar",
+        "image": null
+      },
+      "ref": "Sin definir",
+      "ajustar": "A decidir qué muestra Paquete cuando el contenido se declara en Zonos",
+      "owners": [
+        "Decidir"
+      ]
+    },
+    {
+      "num": "3.9",
+      "tab": "alta",
+      "group": "Paquete",
+      "title": "Medidas máximas",
+      "figma": {
+        "state": "ref",
+        "text": "Error: la suma de los lados no supera 105 cm y ningún lado supera 90 cm (11695:15336)",
+        "image": null
+      },
+      "dev": {
+        "state": "info",
+        "text": "Sin referencia (en la reunión del 15/12 DEV habló de un largo máximo cercano a 1,05 m para EMS)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Mismo error y límites (17/12)",
+        "image": "proto/r10-paquete-error-medidas.jpg"
+      },
+      "ref": "PM-34",
+      "ajustar": "Pedir a DEV (PM-34)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
       "num": "4.1",
       "tab": "alta",
       "group": "Origen",
-      "title": "Títulos y rótulo del selector",
+      "title": "Título del paso y subsección «Remitente»",
       "figma": {
         "state": "ref",
-        "text": "Título «Remitente»; selector «Dirección de devolución» (F-01)",
-        "image": "figma/f05-origen-11695-15612.png"
+        "text": "Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito»",
+        "image": "figma/g08-origen-11695-15612.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Origen» + «Remitente»; selector «Remitente»",
+        "text": "En la reunión del 15/12 QA volvió al título «Remitente» y desarrollo pidió que UX lo defina",
         "image": "dev/e14-origen-inicial.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p16-origen-inicial.jpg"
+        "text": "(17/12)",
+        "image": "proto/r11-origen.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV",
+      "ref": "D-39",
+      "ajustar": "Pedir a DEV (D-39)",
       "owners": [
-        "DEV"
+        "Pedido"
       ]
     },
     {
@@ -1106,17 +1085,17 @@
       "figma": {
         "state": "ref",
         "text": "Dato fijo (texto)",
-        "image": "figma/f05-origen-11695-15612.png"
+        "image": "figma/g08-origen-11695-15612.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Campo deshabilitado (también con el usuario empresa)",
+        "text": "Campo deshabilitado (dev2 04/12)",
         "image": "dev/e14-origen-inicial.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p16-origen-inicial.jpg"
+        "image": "proto/r11-origen.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -1132,17 +1111,17 @@
       "figma": {
         "state": "ref",
         "text": "Mapa",
-        "image": "figma/f05-origen-11695-15612.png"
+        "image": "figma/g08-origen-11695-15612.png"
       },
       "dev": {
         "state": "ok",
-        "text": "Carga",
+        "text": "Carga (dev2 04/12)",
         "image": "dev/e15-origen-completo.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "Recuadro gris (pendiente conocido, 01/12)",
-        "image": "proto/p17-origen-completo.jpg"
+        "text": "Recuadro gris (17/12)",
+        "image": "proto/r11-origen.jpg"
       },
       "ref": "Figma",
       "ajustar": "Prototipo",
@@ -1157,24 +1136,75 @@
       "title": "Resumen › Origen",
       "figma": {
         "state": "ref",
-        "text": "Rótulo arriba, valor abajo",
-        "image": "figma/f05-origen-11695-15612.png"
+        "text": "Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución",
+        "image": "figma/g08-origen-11695-15612.png"
       },
       "dev": {
         "state": "diff",
-        "text": "En filas",
+        "text": "En filas (dev2 04/12)",
         "image": "dev/e15-origen-completo.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Apilado, pero rotula «Remitente» a la dirección",
-        "image": "proto/p17-origen-completo.jpg"
+        "text": "Apilado (17/12)",
+        "image": "proto/r12-origen-completo.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV; prototipo revisa el rótulo",
+      "ref": "Figma, D-47",
+      "ajustar": "DEV",
       "owners": [
-        "DEV",
-        "Prototipo"
+        "DEV"
+      ]
+    },
+    {
+      "num": "4.5",
+      "tab": "alta",
+      "group": "Origen",
+      "title": "Sucursales que se ofrecen",
+      "figma": {
+        "state": "ref",
+        "text": "Solo sucursales con asiento aduanero (sin texto que lo explique)",
+        "image": "figma/g08-origen-11695-15612.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "Muestra solo algunas sucursales; la regla no quedó clara en la reunión del 15/12",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (17/12)",
+        "image": "proto/r12-origen-completo.jpg"
+      },
+      "ref": "D-42",
+      "ajustar": "Pedir a DEV (D-42)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "4.6",
+      "tab": "alta",
+      "group": "Origen",
+      "title": "Bloque «Devolución»",
+      "figma": {
+        "state": "ref",
+        "text": "«Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen",
+        "image": "figma/g08-origen-11695-15612.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "No lo tiene (dev2 04/12)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "(17/12)",
+        "image": "proto/r11-origen.jpg"
+      },
+      "ref": "PM-06",
+      "ajustar": "Pedir a DEV (PM-06)",
+      "owners": [
+        "Pedido"
       ]
     },
     {
@@ -1185,17 +1215,17 @@
       "figma": {
         "state": "ref",
         "text": "Precargado según el destino (🇺🇾 +598)",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Vacío («-»)",
-        "image": "dev/e16-destino-arriba.jpg"
+        "text": "Vacío («-») (QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p18-destino-arriba.jpg"
+        "image": "proto/r13-destino-arriba.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -1210,23 +1240,23 @@
       "title": "Ayudas: teléfono, ID fiscal, código postal",
       "figma": {
         "state": "ref",
-        "text": "«Ej.: 30 12345678», «Ingresá el número fiscal…», «Código postal · Ej.: 11200»",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "text": "Sin ayudas; código postal libre",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "No están",
-        "image": "dev/e16-destino-arriba.jpg"
+        "state": "ok",
+        "text": "Sin ayudas (QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p18-destino-arriba.jpg"
+        "image": "proto/r13-destino-arriba.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV",
+      "ref": "PM-02, PM-03, PM-04",
+      "ajustar": "— (definido el 16/12: se quitaron las ayudas)",
       "owners": [
-        "DEV"
+        "Coincide"
       ]
     },
     {
@@ -1236,49 +1266,49 @@
       "title": "Rótulo del país",
       "figma": {
         "state": "ref",
-        "text": "«País de destino seleccionado:»",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "text": "«País de destino»",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "«País de destino»",
-        "image": "dev/e16-destino-arriba.jpg"
+        "state": "ok",
+        "text": "«País de destino» (QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p18-destino-arriba.jpg"
+        "image": "proto/r13-destino-arriba.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV",
+      "ref": "PM-31",
+      "ajustar": "— (definido el 16/12)",
       "owners": [
-        "DEV"
+        "Coincide"
       ]
     },
     {
       "num": "5.4",
       "tab": "alta",
       "group": "Destino",
-      "title": "Rótulo de la línea de dirección",
+      "title": "Dirección",
       "figma": {
         "state": "ref",
-        "text": "«Línea de dirección 1»",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "text": "«Calle» (40) y «Altura» (10), «Agregar otra línea de dirección» (Líneas 2 y 3)",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "«Línea 1 de dirección»",
-        "image": "dev/e17-destino-servicios.jpg"
+        "state": "ok",
+        "text": "(QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p19-destino-servicio-postal.jpg"
+        "text": "(17/12)",
+        "image": "proto/r13-destino-arriba.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV",
+      "ref": "D-39",
+      "ajustar": "—",
       "owners": [
-        "DEV"
+        "Coincide"
       ]
     },
     {
@@ -1288,20 +1318,20 @@
       "title": "Servicios postales que se ofrecen",
       "figma": {
         "state": "ref",
-        "text": "Sólo los que admiten la categoría, el peso y las medidas, con «Hasta X kg» (D-25)",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "text": "EMS Paquetería y Pequeño Paquete según el destino, el peso y la categoría, con «Hasta X kg»",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
         "state": "ok",
-        "text": "EMS Paquetería (preseleccionado), Encomienda Internacional y Pequeño Paquete, con «Hasta X kg»: los tres admiten 1 kg y 30×20×10",
+        "text": "EMS Paquetería y Pequeño Paquete con «hasta X kg» (reunión 15/12)",
         "image": "dev/e17-destino-servicios.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "Filtra según D-25, pero no muestra «Hasta X kg»",
-        "image": "proto/q04-destino-servicios.jpg"
+        "text": "Filtra bien, pero no muestra «Hasta X kg» (17/12)",
+        "image": "proto/r14-destino-servicio-aduana.jpg"
       },
-      "ref": "Figma, D-25",
+      "ref": "Figma, PM-09",
       "ajustar": "Prototipo (sumar «Hasta X kg»)",
       "owners": [
         "Prototipo"
@@ -1315,17 +1345,17 @@
       "figma": {
         "state": "ref",
         "text": "«Disponibles según destino y peso declarado»",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Disponible…»",
+        "text": "«Disponible…» (reunión 15/12)",
         "image": "dev/e17-destino-servicios.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/q04-destino-servicios.jpg"
+        "image": "proto/r14-destino-servicio-aduana.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
@@ -1340,20 +1370,20 @@
       "title": "Representación ante Aduana",
       "figma": {
         "state": "ref",
-        "text": "Casilla «Representación ante Aduana» con su texto; es obligatoria",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "text": "Casilla «Representación ante Aduana» con «Acepto que Correo Argentino me represente ante Aduana para la gestión de este envío.»; obligatoria",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Otra casilla: «Acepto que Correo Argentino realice todos los pasos correspondientes…»",
+        "text": "Otra casilla: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío» (reunión 15/12)",
         "image": "dev/e17-destino-servicios.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Casilla y texto correctos (la maqueta la marca al autocompletar)",
-        "image": "proto/q04-destino-servicios.jpg"
+        "text": "(17/12)",
+        "image": "proto/r14-destino-servicio-aduana.jpg"
       },
-      "ref": "Figma, D-23, D-28",
+      "ref": "Figma, D-23, D-39",
       "ajustar": "DEV",
       "owners": [
         "DEV"
@@ -1363,26 +1393,26 @@
       "num": "5.8",
       "tab": "alta",
       "group": "Destino",
-      "title": "Resumen › Destino",
+      "title": "Resumen › Destino: datos",
       "figma": {
         "state": "ref",
-        "text": "País, Ciudad, Dirección",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "text": "País de destino, Ciudad, Dirección",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Suma «Servicio postal»",
-        "image": "dev/e16-destino-arriba.jpg"
+        "state": "ok",
+        "text": "Sin «Servicio postal» (QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p18-destino-arriba.jpg"
+        "image": "proto/r13-destino-arriba.jpg"
       },
       "ref": "Figma",
-      "ajustar": "DEV",
+      "ajustar": "— (resuelto en DEV)",
       "owners": [
-        "DEV"
+        "Coincide"
       ]
     },
     {
@@ -1403,7 +1433,7 @@
       "proto": {
         "state": "ok",
         "text": "",
-        "image": "proto/p18-destino-arriba.jpg"
+        "image": "proto/r13-destino-arriba.jpg"
       },
       "ref": "Figma",
       "ajustar": "— (resuelto en DEV)",
@@ -1418,12 +1448,12 @@
       "title": "«Guardar» sin aceptar la representación (D-23)",
       "figma": {
         "state": "ref",
-        "text": "Error Box al final del formulario: «Aceptá la representación ante Aduana para continuar.» (16371:39823)",
+        "text": "Error Box: «Aceptá la representación ante Aduana para continuar.» (16371:39823)",
         "image": "figma/f14-destino-error-representacion-16371-39823.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Valida al presionar, pero el recuadro dice «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.»; además marca cada campo vacío",
+        "text": "«Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.»; además marca cada campo vacío (dev2 04/12)",
         "image": "dev/e19-destino-validacion-error-box.jpg"
       },
       "proto": {
@@ -1432,7 +1462,7 @@
         "image": "proto/q05-destino-error-representacion.jpg"
       },
       "ref": "Figma, D-23",
-      "ajustar": "DEV (texto); a verificar si los errores por campo van (FV-12)",
+      "ajustar": "DEV (texto); a verificar si van los errores por campo (FV-12)",
       "owners": [
         "DEV",
         "Decidir"
@@ -1442,99 +1472,228 @@
       "num": "5.11",
       "tab": "alta",
       "group": "Destino",
-      "title": "Provincia / estado y Ciudad (04/12)",
+      "title": "Provincia / estado y Ciudad",
       "figma": {
         "state": "ref",
         "text": "Campos de texto",
-        "image": "figma/f07-destino-filled-16077-36396.png"
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Lista con 5 departamentos de Uruguay que muestra «Canelones» sin que esté elegido: al guardar pide «Ingresá la provincia / estado» y «Ciudad» queda deshabilitada hasta elegir otro",
-        "image": "dev/e18-destino-validacion-campos.jpg"
+        "state": "info",
+        "text": "Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
         "text": "Campos de texto",
-        "image": "proto/p18-destino-arriba.jpg"
+        "image": "proto/r13-destino-arriba.jpg"
       },
       "ref": "Figma",
-      "ajustar": "DEV (corregir la preselección); a decidir si se usa una lista",
+      "ajustar": "A decidir: listas (DEV) o texto (Figma)",
       "owners": [
-        "DEV",
         "Decidir"
       ]
     },
     {
-      "num": "6.1",
-      "tab": "mis-envios",
-      "group": "Mis envíos",
-      "title": "Lista única con todos los estados (11 filas: pendiente de declaración, prepagado, pendiente de pago, cotización vencida, pendiente de FE, lista para llevar, caducado)",
+      "num": "5.12",
+      "tab": "alta",
+      "group": "Destino",
+      "title": "Un solo «Guardar»",
       "figma": {
         "state": "ref",
-        "text": "Sí",
-        "image": "figma/f21-mis-envios-todos-los-estados-16296-37157.png"
+        "text": "«Guardar» en el resumen y «Atrás» en el pie",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
-        "image": null
+        "state": "ok",
+        "text": "(QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Mismas filas, columnas, textos y botón por fila (D-07)",
-        "image": "proto/p30-mis-envios.jpg"
+        "text": "(17/12)",
+        "image": "proto/r14-destino-servicio-aduana.jpg"
       },
-      "ref": "Figma, D-05, D-07",
+      "ref": "D-39",
       "ajustar": "—",
       "owners": [
         "Coincide"
       ]
     },
     {
-      "num": "6.2",
-      "tab": "mis-envios",
-      "group": "Mis envíos",
-      "title": "Menú de tres puntos abierto",
+      "num": "5.13",
+      "tab": "alta",
+      "group": "Destino",
+      "title": "Resumen › Destino: formato",
       "figma": {
         "state": "ref",
-        "text": "Dibujado: Ver detalle · Modificar · Arrepentimiento · Eliminar (16409:38337)",
-        "image": "figma/f22-mis-envios-menu-arrepentimiento-16409-38337.png"
+        "text": "Etiqueta arriba y valor abajo, como Origen (5638:15681)",
+        "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
-        "image": null
+        "state": "diff",
+        "text": "En filas (QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Mismo menú, con «Arrepentimiento» (según el registro del prototipo, D-29)",
-        "image": "proto/p30-mis-envios.jpg"
+        "text": "Apilado (17/12)",
+        "image": "proto/r13-destino-arriba.jpg"
       },
-      "ref": "Figma, D-29",
-      "ajustar": "— (resuelto en Figma el 03/12)",
+      "ref": "D-47",
+      "ajustar": "Pedir a DEV (D-47)",
       "owners": [
-        "Coincide"
+        "Pedido"
+      ]
+    },
+    {
+      "num": "6.1",
+      "tab": "mis-envios",
+      "group": "Mis envíos",
+      "title": "Tabla: columnas, estados y botón por fila",
+      "figma": {
+        "state": "ref",
+        "text": "Producto · Fecha · Sucursal de origen · Destinatario · Destino · Declaración Zonos · Factura · Seguimiento · Estado; 10 estados (con y sin Zonos)",
+        "image": "figma/g10-mis-envios-16833-55627.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "Mismas columnas. Se vieron Pendiente de pago, Pagado sin factura E, Validando Factura E (ARCA) y Lista para llevar; la cuenta no tiene ejemplos de los demás (M-08) (QA 17/12)",
+        "image": "dev/q17-10-mis-envios.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Mismas columnas y todos los estados (17/12)",
+        "image": "proto/r18-mis-envios.jpg"
+      },
+      "ref": "Figma, D-38",
+      "ajustar": "A verificar en QA los estados que faltan (M-08)",
+      "owners": [
+        "Decidir"
+      ]
+    },
+    {
+      "num": "6.2",
+      "tab": "mis-envios",
+      "group": "Mis envíos",
+      "title": "Menú de tres puntos",
+      "figma": {
+        "state": "ref",
+        "text": "Ver detalle · Modificar · Arrepentimiento, sin «Eliminar» (5793:38120)",
+        "image": "figma/g13-menu-fila-5793-38120.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Suma «Eliminar» (QA 17/12)",
+        "image": "dev/q17-11-menu-fila.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Sin «Eliminar» (17/12)",
+        "image": "proto/r20-menu-fila.jpg"
+      },
+      "ref": "D-48",
+      "ajustar": "Pedir a DEV (D-48)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "6.3",
+      "tab": "mis-envios",
+      "group": "Mis envíos",
+      "title": "Fila con la factura E escrita (M-09)",
+      "figma": {
+        "state": "ref",
+        "text": "Factura «Factura E cargada» con el número; el estado pasa a «Validando Factura E (ARCA)»",
+        "image": "figma/g10-mis-envios-16833-55627.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "Muestra el número, pero el estado sigue «Pagado sin factura E» (QA 17/12; en QA las facturas de prueba no coinciden con el CUIT)",
+        "image": "dev/q17-10-mis-envios.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Como Figma (17/12)",
+        "image": "proto/r18-mis-envios.jpg"
+      },
+      "ref": "Figma, PM-10",
+      "ajustar": "A decidir si «Pagado sin factura E» puede tener la factura escrita",
+      "owners": [
+        "Decidir"
+      ]
+    },
+    {
+      "num": "6.4",
+      "tab": "mis-envios",
+      "group": "Mis envíos",
+      "title": "Modal «Ver detalle» (M-01)",
+      "figma": {
+        "state": "ref",
+        "text": "«Detalles del envío internacional» con Origen, Destino y Datos del paquete; con Zonos el valor dice «Se declara en Zonos» (16970:53515, 16970:53705)",
+        "image": "figma/g11-modal-detalle-16970-53515.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Bloque «Envío» (N.º de orden, estado, fecha, seguimiento), Origen, Destino y Datos del paquete (QA 17/12)",
+        "image": "dev/q17-12-modal-detalle.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Como Figma (17/12)",
+        "image": "proto/r21-modal-detalle.jpg"
+      },
+      "ref": "PM-26",
+      "ajustar": "Pedir a DEV (PM-26)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "6.5",
+      "tab": "mis-envios",
+      "group": "Mis envíos",
+      "title": "Botón de la fila en «Validando Factura E (ARCA)» y «Obteniendo datos del envío»",
+      "figma": {
+        "state": "ref",
+        "text": "«Ver detalle», sin acciones",
+        "image": "figma/g10-mis-envios-16833-55627.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Gestionar» en «Validando Factura E (ARCA)» (QA 17/12)",
+        "image": "dev/q17-10-mis-envios.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "«Ver detalle» (17/12)",
+        "image": "proto/r19-mis-envios-sin-zonos.jpg"
+      },
+      "ref": "PM-27",
+      "ajustar": "Pedir a DEV (PM-27)",
+      "owners": [
+        "Pedido"
       ]
     },
     {
       "num": "7.1",
       "tab": "gestionar",
       "group": "Gestionar · sin fines comerciales",
-      "title": "Indicador de pasos",
+      "title": "Indicador de pasos con Zonos (Tributos · Pago)",
       "figma": {
         "state": "ref",
-        "text": "Stepper segmentado «Tributos · 2 Pago»: al primer paso le falta el «1»",
+        "text": "Stepper segmentado «Tributos · 2 Pago»: al primer paso le falta el «1» (16279:39722, 04/12; no se volvió a mirar en v2.0)",
         "image": "figma/f30-gest-sf-paso1-tutorial-16279-39722.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
+        "state": "info",
+        "text": "No se vio en QA el 17/12",
         "image": null
       },
       "proto": {
         "state": "info",
-        "text": "Stepper segmentado «1 Tributos · 2 Pago» (según D-32)",
+        "text": "Stepper segmentado «1 Tributos · 2 Pago» (01/12)",
         "image": "proto/p31-gestionar-sf-tributos.jpg"
       },
       "ref": "D-32",
@@ -1550,12 +1709,12 @@
       "title": "Error «El ID de declaración es incorrecto»",
       "figma": {
         "state": "ref",
-        "text": "Dice «iconrrecto» (16279:39788, sigue el 04/12)",
+        "text": "Dice «iconrrecto» (16279:39788, 04/12)",
         "image": "figma/f35-gest-sf-id-incorrecto-16279-39788.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
+        "state": "info",
+        "text": "No se vio en QA",
         "image": null
       },
       "proto": {
@@ -1564,7 +1723,7 @@
         "image": null
       },
       "ref": "G-14",
-      "ajustar": "Figma: corregir el tipeo en la sección sin fines comerciales",
+      "ajustar": "Figma: corregir el tipeo",
       "owners": [
         "Figma"
       ]
@@ -1573,52 +1732,53 @@
       "num": "7.3",
       "tab": "gestionar",
       "group": "Gestionar · sin fines comerciales",
-      "title": "Acordeón «¿Cómo declaro en Zonos?»",
+      "title": "Tributos: tabla y acordeón «¿Cómo declaro en Zonos?»",
       "figma": {
         "state": "ref",
-        "text": "Cerrado por defecto; la tabla «Datos para declarar en Zonos» está fuera del acordeón (16279:39722)",
-        "image": "figma/f30-gest-sf-paso1-tutorial-16279-39722.png"
+        "text": "Tabla «Datos para declarar en Zonos» y debajo el acordeón, cerrado por defecto (16235:36801)",
+        "image": "figma/g15-tributos-pagado-16235-36801.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
-        "image": null
+        "state": "diff",
+        "text": "Acordeón abierto por defecto, arriba de la tabla (QA 17/12, envío con fines)",
+        "image": "dev/q17-16-gestionar-tributos-zonos.jpg"
       },
       "proto": {
-        "state": "info",
-        "text": "Abierto por defecto, con pasos, enlaces a tiendas, la tabla adentro y «Ir a Zonos» (01/12)",
-        "image": "proto/p32-gestionar-sf-tributos-pie.jpg"
+        "state": "diff",
+        "text": "Tabla arriba y acordeón abierto por defecto (17/12)",
+        "image": "proto/r25-gestionar-tributos.jpg"
       },
-      "ref": "Figma (comparar también con la variante desplegada 16279:39755)",
-      "ajustar": "A verificar contra la variante desplegada",
+      "ref": "Figma",
+      "ajustar": "DEV y prototipo (acordeón cerrado por defecto)",
       "owners": [
-        "Decidir"
+        "DEV",
+        "Prototipo"
       ]
     },
     {
       "num": "7.4",
       "tab": "gestionar",
       "group": "Gestionar · sin fines comerciales",
-      "title": "Paso Pago pendiente",
+      "title": "Pago: desglose (M-04)",
       "figma": {
         "state": "ref",
-        "text": "Tabla de cotización, Mercado Pago, «Encomienda Internacional $93.800,00 · Derechos de exportación Exento» (D-30)",
-        "image": "figma/f32-gest-sf-paso2-pendiente-16279-39887.png"
+        "text": "Servicio, Derechos de exportación, Tasa de gestión, Costo de no representación, IVA «No aplica», Subtotal y «Cotización USD BNA del…» (16833:57778)",
+        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
-        "image": null
+        "state": "diff",
+        "text": "Sin «Costo de no representación» ni la cotización del dólar (QA 17/12)",
+        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Mismos montos y estructura (01/12)",
-        "image": "proto/p33-gestionar-sf-pago.jpg"
+        "text": "(17/12)",
+        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
       },
-      "ref": "Figma, D-12, D-30",
-      "ajustar": "—",
+      "ref": "Figma, D-28, PM-12",
+      "ajustar": "DEV",
       "owners": [
-        "Coincide"
+        "DEV"
       ]
     },
     {
@@ -1628,18 +1788,18 @@
       "title": "Pagado: medio de pago",
       "figma": {
         "state": "ref",
-        "text": "Visible y deshabilitado («Mercado Pago» en gris, 16279:40088); D-35 usa el mismo criterio con el ID caducado",
-        "image": "figma/f33-gest-sf-paso2-pagado-16279-40088.png"
+        "text": "Visible y deshabilitado («Mercado Pago» en gris, 15989:46334)",
+        "image": "figma/g16-pago-cotizacion-15989-46334.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
+        "state": "info",
+        "text": "No se vio en QA",
         "image": null
       },
       "proto": {
-        "state": "info",
-        "text": "Lo ocultaba (G-11) el 01/12",
-        "image": null
+        "state": "diff",
+        "text": "Lo oculta (17/12, G-11)",
+        "image": "proto/r24-gestionar-pago-pagado.jpg"
       },
       "ref": "Figma, D-35",
       "ajustar": "A decidir: ocultarlo (G-11) o mostrarlo deshabilitado (Figma)",
@@ -1651,25 +1811,26 @@
       "num": "7.6",
       "tab": "gestionar",
       "group": "Gestionar · sin fines comerciales",
-      "title": "Resumen lateral",
+      "title": "Resumen lateral: destino",
       "figma": {
         "state": "ref",
-        "text": "Incluye «Dirección de destino»",
-        "image": "figma/f30-gest-sf-paso1-tutorial-16279-39722.png"
+        "text": "«Dirección de destino» con la dirección completa",
+        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
-        "image": null
+        "state": "diff",
+        "text": "«Destino» con país y ciudad (QA 17/12)",
+        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "Muestra «Destino» (país · ciudad) sin la dirección",
-        "image": "proto/p31-gestionar-sf-tributos.jpg"
+        "text": "«Destino» con país y ciudad (17/12)",
+        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
       },
       "ref": "Figma",
-      "ajustar": "Prototipo",
+      "ajustar": "DEV y prototipo",
       "owners": [
+        "DEV",
         "Prototipo"
       ]
     },
@@ -1684,8 +1845,8 @@
         "image": "figma/f34-gest-sf-exito-16279-40168.png"
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
+        "state": "ok",
+        "text": "«El Éxito es el del Figma» (reunión 15/12, no se recorrió en QA)",
         "image": null
       },
       "proto": {
@@ -1710,13 +1871,13 @@
         "image": null
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
+        "state": "info",
+        "text": "No se recorrió (no se paga en QA)",
         "image": null
       },
       "proto": {
         "state": "info",
-        "text": "Réplica presente (no se recorrió: no se completan verificaciones de seguridad, ni simuladas)",
+        "text": "Réplica presente (no se recorrió: no se completan verificaciones de seguridad)",
         "image": null
       },
       "ref": "Figma",
@@ -1736,8 +1897,8 @@
         "image": null
       },
       "dev": {
-        "state": "na",
-        "text": "No implementado",
+        "state": "info",
+        "text": "No se vio en QA",
         "image": null
       },
       "proto": {
@@ -1752,27 +1913,705 @@
       ]
     },
     {
+      "num": "7.10",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Sin Zonos: solo Pago, sin stepper",
+      "figma": {
+        "state": "ref",
+        "text": "Título «Realizá tu pago», sin stepper (16833:57778)",
+        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Un único nodo «Pago» sobre una línea (QA 17/12)",
+        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Sin stepper (17/12)",
+        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
+      },
+      "ref": "D-38",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "7.11",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Resumen de un envío Documento (M-05)",
+      "figma": {
+        "state": "ref",
+        "text": "No hay pantalla de Gestionar para Documento",
+        "image": null
+      },
+      "dev": {
+        "state": "info",
+        "text": "Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12)",
+        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "No se volvió a capturar",
+        "image": null
+      },
+      "ref": "PM-17",
+      "ajustar": "DEV («Documento» en singular); A decidir si el resumen dice «Artículos» o «Documentos»",
+      "owners": [
+        "DEV",
+        "Decidir"
+      ]
+    },
+    {
+      "num": "7.12",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Encabezado",
+      "figma": {
+        "state": "ref",
+        "text": "«Gestionar envío» y, si existe, el N.º de seguimiento; «Volver a mis envíos» debajo; sin Destinatario, Destino ni Estado",
+        "image": "figma/g16-pago-cotizacion-15989-46334.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Volver a mis envíos» arriba del título y repite Destinatario, Destino y Estado (QA 17/12)",
+        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "(17/12)",
+        "image": "proto/r23-gestionar-factura-e.jpg"
+      },
+      "ref": "PM-13",
+      "ajustar": "Pedir a DEV (PM-13; desarrollo pidió el texto)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "7.13",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Espera «Validando factura E» (M-02)",
+      "figma": {
+        "state": "ref",
+        "text": "«Gestionar envío», «Validando tu factura E con ARCA · Puede tardar unos segundos», sin botones (16930:59839); variante «tarda más de lo normal» con «Ir a Mis envíos»",
+        "image": "figma/g12-espera-factura-e-16930-59839.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Título «Gestionar», «Validando Factura E con ARCA…», texto y botones «Volver a Mis envíos» / «Actualizar estado» (QA 17/12)",
+        "image": "dev/q17-19-gestionar-validando-fe.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "En el panel de la maqueta (no se capturó)",
+        "image": null
+      },
+      "ref": "PM-11",
+      "ajustar": "Pedir a DEV (PM-11)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "7.14",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Pago sin «Ítems cotizados» (M-03)",
+      "figma": {
+        "state": "ref",
+        "text": "Sin el rótulo",
+        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Ítems cotizados: 4» (QA 17/12)",
+        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "(17/12)",
+        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
+      },
+      "ref": "D-43",
+      "ajustar": "Pedir a DEV (D-43)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "9.1",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Declaración con fines",
+      "figma": {
+        "state": "ref",
+        "text": "Categoría «Venta de mercadería» bloqueada; totales con «Derechos de exportación» (16881:46971)",
+        "image": "figma/g04-confines-avisos-zonos-16881-46971.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "Igual (QA 17/12)",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual (17/12)",
+        "image": "proto/r15-confines-decl-arriba.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "9.2",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Casilla de la Declaración de Exportación Simplificada Postal (ARCA)",
+      "figma": {
+        "state": "ref",
+        "text": "Solo con fines: «Los datos ingresados serán utilizados para la Declaración de Exportación Simplificada Postal ante ARCA/DGA…»",
+        "image": "figma/g04-confines-avisos-zonos-16881-46971.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "Igual, sin marcar al entrar (QA 17/12)",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual (17/12)",
+        "image": "proto/r16-confines-avisos-zonos-check.jpg"
+      },
+      "ref": "PM-01, FP-09",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "9.3",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "«Siguiente» sin completar",
+      "figma": {
+        "state": "ref",
+        "text": "«Siguiente» habilitado; al presionar, la Error Box suma los errores",
+        "image": "figma/g04-confines-avisos-zonos-16881-46971.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Siguiente» deshabilitado hasta marcar la casilla (Declaración) y hasta completar el paquete (Paquete) (QA 17/12)",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "No se verificó",
+        "image": "proto/r16-confines-avisos-zonos-check.jpg"
+      },
+      "ref": "FV v0.2",
+      "ajustar": "DEV (no deshabilitar el CTA); A decidir el texto del error de la casilla de ARCA",
+      "owners": [
+        "DEV",
+        "Decidir"
+      ]
+    },
+    {
+      "num": "9.4",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Resumen › Declaración con fines",
+      "figma": {
+        "state": "ref",
+        "text": "Suma «Derechos de exportación»",
+        "image": "figma/g04-confines-avisos-zonos-16881-46971.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "(QA 17/12)",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
+      },
+      "proto": {
+        "state": "diff",
+        "text": "No muestra «Derechos de exportación» (17/12)",
+        "image": "proto/r15-confines-decl-arriba.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "Prototipo",
+      "owners": [
+        "Prototipo"
+      ]
+    },
+    {
+      "num": "9.5",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Avisos de Zonos",
+      "figma": {
+        "state": "ref",
+        "text": "Alternativa A: recuadro amarillo con título, texto genérico, «Ver documento PDF ›» y X (16881:46971)",
+        "image": "figma/g04-confines-avisos-zonos-16881-46971.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Un recuadro por observación con el código técnico (PRODUCT_COMPLIANCE, INFORMATION, COST) y «Consultar regulación» (reunión 15/12; no se vio en QA el 17/12)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Alternativa A (17/12)",
+        "image": "proto/r16-confines-avisos-zonos-check.jpg"
+      },
+      "ref": "PM-21",
+      "ajustar": "Pedir a DEV (PM-21)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "9.6",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "VUCE sin resultados o con error",
+      "figma": {
+        "state": "ref",
+        "text": "«No hay resultados para…»; error de VUCE con «Reintentar» e «Ingresar la posición a mano»",
+        "image": null
+      },
+      "dev": {
+        "state": "info",
+        "text": "No se vio",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Simulado desde el panel (no se capturó)",
+        "image": "proto/r17-confines-vuce-paso1.jpg"
+      },
+      "ref": "D-41",
+      "ajustar": "Pedir a DEV (D-41; confirmar si DEV ya lo tiene)",
+      "owners": [
+        "Pedido"
+      ]
+    },
+    {
+      "num": "9.7",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Gestionar con Zonos: Tributos · Pago · Factura E",
+      "figma": {
+        "state": "ref",
+        "text": "Stepper de tres pasos (16235:36801)",
+        "image": "figma/g15-tributos-pagado-16235-36801.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "(QA 17/12)",
+        "image": "dev/q17-16-gestionar-tributos-zonos.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "(17/12)",
+        "image": "proto/r25-gestionar-tributos.jpg"
+      },
+      "ref": "D-38",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "9.8",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Gestionar sin Zonos: Pago · Factura E",
+      "figma": {
+        "state": "ref",
+        "text": "Stepper de dos pasos (16833:58339)",
+        "image": "figma/g18-gestionar-factura-e-16833-58339.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "(QA 17/12)",
+        "image": "dev/q17-18-gestionar-factura-e-sin-zonos.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "No se volvió a capturar",
+        "image": null
+      },
+      "ref": "D-38",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "9.9",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Factura E",
+      "figma": {
+        "state": "ref",
+        "text": "Texto «Este envío tiene fines comerciales: tenés que asociar la factura E…», campo «N° de factura E», caja «¿Qué factura tenés que cargar?» con «Monto a facturar (valor declarado)», «Atrás» y «Finalizar»",
+        "image": "figma/g18-gestionar-factura-e-16833-58339.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "Igual (QA 17/12)",
+        "image": "dev/q17-17-gestionar-factura-e-vacia.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual (17/12)",
+        "image": "proto/r23-gestionar-factura-e.jpg"
+      },
+      "ref": "Figma, PM-28",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "9.10",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Volver a «Pago» en un envío ya pagado (M-06)",
+      "figma": {
+        "state": "ref",
+        "text": "Aviso verde «Envío pagado» y el detalle del pago (15989:46334)",
+        "image": "figma/g16-pago-cotizacion-15989-46334.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Recuadro rojo «No pudimos cotizar el envío. Intentá de nuevo.» y solo «Siguiente» (QA 17/12)",
+        "image": "dev/q17-15-gestionar-pago-error-ya-pagado.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Como Figma (17/12)",
+        "image": "proto/r24-gestionar-pago-pagado.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "9.11",
+      "tab": "con-fines",
+      "group": "Alta y Gestionar con fines comerciales",
+      "title": "Volver a «Tributos» en un envío ya pagado (M-07)",
+      "figma": {
+        "state": "ref",
+        "text": "No hay pantalla de Tributos después del pago (16235:36801 es antes de pagar)",
+        "image": "figma/g15-tributos-pagado-16235-36801.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "El ID de declaración se ve editable (QA 17/12)",
+        "image": "dev/q17-16-gestionar-tributos-zonos.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "El campo aparece vacío y editable (17/12)",
+        "image": "proto/r25-gestionar-tributos.jpg"
+      },
+      "ref": "Sin definir",
+      "ajustar": "A decidir si el ID queda de solo lectura después del pago",
+      "owners": [
+        "Decidir"
+      ]
+    },
+    {
+      "num": "2.1",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Estructura de dos pasos, niveles y radio en la posición final",
+      "figma": {
+        "state": "ref",
+        "text": "01 a 07",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "",
+        "image": "dev/e06-articulo-niveles.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "",
+        "image": "proto/p06-articulo-niveles.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "— (resuelto en DEV)",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "2.2",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Estado inicial",
+      "figma": {
+        "state": "ref",
+        "text": "Ilustración de lupa, «Todavía no hay resultados» y ayuda «Ej.: Remera»",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "",
+        "image": "dev/e04-articulo-paso1-inicial.jpg"
+      },
+      "proto": {
+        "state": "diff",
+        "text": "Tiene la ayuda pero no la ilustración (17/12)",
+        "image": "proto/r17-confines-vuce-paso1.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "Prototipo",
+      "owners": [
+        "Prototipo"
+      ]
+    },
+    {
+      "num": "2.3",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Ícono junto a «Agregar artículo»",
+      "figma": {
+        "state": "ref",
+        "text": "ⓘ",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "ⓘ",
+        "image": "dev/e04-articulo-paso1-inicial.jpg"
+      },
+      "proto": {
+        "state": "diff",
+        "text": "«!» (17/12)",
+        "image": "proto/r17-confines-vuce-paso1.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "Prototipo",
+      "owners": [
+        "Prototipo"
+      ]
+    },
+    {
+      "num": "2.4",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "«Todavía no hay resultados» con sugerencias a la vista",
+      "figma": {
+        "state": "ref",
+        "text": "No se muestra",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "",
+        "image": "dev/e05-articulo-sugerencia.jpg"
+      },
+      "proto": {
+        "state": "diff",
+        "text": "Se muestra debajo de la lista (01/12)",
+        "image": "proto/p05-articulo-sugerencias.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "Prototipo",
+      "owners": [
+        "Prototipo"
+      ]
+    },
+    {
+      "num": "2.5",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Descripción al elegir una sugerencia",
+      "figma": {
+        "state": "ref",
+        "text": "Pasa al texto de VUCE (03 · Nivel 1)",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Igual, pero con guiones («--Remaches»)",
+        "image": "dev/e06-articulo-niveles.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "",
+        "image": "proto/p06-articulo-niveles.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "DEV (quitar los guiones)",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "2.6",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Paso 2: subtítulo «Datos del artículo»",
+      "figma": {
+        "state": "ref",
+        "text": "Sí",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Solo en el rótulo del paso («Paso 2 de 2 · Datos del artículo»)",
+        "image": "dev/e08-articulo-paso2-completo.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "",
+        "image": "proto/p10-articulo-paso2-completo.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "2.7",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Paso 2: ayuda del peso",
+      "figma": {
+        "state": "ref",
+        "text": "«Hasta 3 decimales. Ej.: 0.582»",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "No",
+        "image": "dev/e08-articulo-paso2-completo.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Sí",
+        "image": "proto/p23-articulo-21kg-modal.jpg"
+      },
+      "ref": "Figma, D-17, D-24",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "2.8",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "«Precio total en dólares»",
+      "figma": {
+        "state": "ref",
+        "text": "Con tilde",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«dolares»",
+        "image": "dev/e08-articulo-paso2-completo.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "",
+        "image": "proto/p10-articulo-paso2-completo.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "2.9",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "«Agregar» deshabilitado hasta completar",
+      "figma": {
+        "state": "ref",
+        "text": "Sí",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "",
+        "image": "dev/d09-articulo-paso2-vacio.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "",
+        "image": "proto/p09-articulo-paso2-vacio.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "— (resuelto en DEV)",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
+      "num": "2.10",
+      "tab": "con-fines",
+      "group": "Agregar artículo con fines · VUCE",
+      "title": "Decimales en los campos y en el detalle",
+      "figma": {
+        "state": "ref",
+        "text": "Punto en los campos («0.582»), coma en el detalle («0,600 kg»)",
+        "image": "figma/f08-modal-articulo-12795-20185.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "",
+        "image": "dev/e09-declaracion-con-articulo.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "",
+        "image": "proto/p10-articulo-paso2-completo.jpg"
+      },
+      "ref": "D-24",
+      "ajustar": "—",
+      "owners": [
+        "Coincide"
+      ]
+    },
+    {
       "num": "8.1",
       "tab": "ambiente",
-      "group": "Problemas del ambiente DEV",
-      "title": "VUCE devuelve una sola sugerencia para «Remera» («Remaches 7318.23.00»), ahora con la marca «IA».",
+      "group": "Problemas del ambiente",
+      "title": "dev2 (04/12): VUCE devuelve una sola sugerencia para «Remera» («Remaches 7318.23.00»), con la marca «IA».",
       "figma": {
         "state": "na",
-        "text": "No es una diferencia con Figma.",
+        "text": "No aplica",
         "image": null
       },
       "dev": {
         "state": "diff",
-        "text": "VUCE devuelve una sola sugerencia para «Remera» («Remaches 7318.23.00»), ahora con la marca «IA».",
+        "text": "dev2 (04/12): VUCE devuelve una sola sugerencia para «Remera» («Remaches 7318.23.00»), con la marca «IA».",
         "image": "dev/e05-articulo-sugerencia.jpg"
       },
       "proto": {
         "state": "na",
-        "text": "—",
+        "text": "No aplica",
         "image": null
       },
       "ref": "—",
-      "ajustar": "DEV (ambiente)",
+      "ajustar": "Ambiente: no es una diferencia de diseño",
       "owners": [
         "DEV"
       ]
@@ -1780,25 +2619,25 @@
     {
       "num": "8.2",
       "tab": "ambiente",
-      "group": "Problemas del ambiente DEV",
-      "title": "Texto con error de codificación en VUCE: «Los dem?s» en el último nivel (el nivel anterior ya dice «Los demás»).",
+      "group": "Problemas del ambiente",
+      "title": "dev2 (04/12): texto con error de codificación en VUCE: «Los dem?s» en el último nivel.",
       "figma": {
         "state": "na",
-        "text": "No es una diferencia con Figma.",
+        "text": "No aplica",
         "image": null
       },
       "dev": {
         "state": "diff",
-        "text": "Texto con error de codificación en VUCE: «Los dem?s» en el último nivel (el nivel anterior ya dice «Los demás»).",
+        "text": "dev2 (04/12): texto con error de codificación en VUCE: «Los dem?s» en el último nivel.",
         "image": "dev/e07-articulo-posicion-final.jpg"
       },
       "proto": {
         "state": "na",
-        "text": "—",
+        "text": "No aplica",
         "image": null
       },
       "ref": "—",
-      "ajustar": "DEV (ambiente)",
+      "ajustar": "Ambiente: no es una diferencia de diseño",
       "owners": [
         "DEV"
       ]
@@ -1806,25 +2645,25 @@
     {
       "num": "8.3",
       "tab": "ambiente",
-      "group": "Problemas del ambiente DEV",
-      "title": "Panel «Analytics Debug» abierto sobre la pantalla.",
+      "group": "Problemas del ambiente",
+      "title": "dev2 (01/12): panel «Analytics Debug» abierto sobre la pantalla.",
       "figma": {
         "state": "na",
-        "text": "No es una diferencia con Figma.",
+        "text": "No aplica",
         "image": null
       },
       "dev": {
         "state": "diff",
-        "text": "Panel «Analytics Debug» abierto sobre la pantalla.",
+        "text": "dev2 (01/12): panel «Analytics Debug» abierto sobre la pantalla.",
         "image": "dev/d06-articulo-sugerencias.jpg"
       },
       "proto": {
         "state": "na",
-        "text": "—",
+        "text": "No aplica",
         "image": null
       },
       "ref": "—",
-      "ajustar": "DEV (ambiente)",
+      "ajustar": "Ambiente: no es una diferencia de diseño",
       "owners": [
         "DEV"
       ]
@@ -1832,25 +2671,25 @@
     {
       "num": "8.4",
       "tab": "ambiente",
-      "group": "Problemas del ambiente DEV",
-      "title": "La validación con Zonos falla: hay que tocar «Siguiente» tres veces para pasar a Paquete (04/12).",
+      "group": "Problemas del ambiente",
+      "title": "dev2 (04/12): la validación con Zonos fallaba y había que tocar «Siguiente» tres veces para pasar a Paquete. Con D-38, sin fines ya no se validan artículos con Zonos.",
       "figma": {
         "state": "na",
-        "text": "No es una diferencia con Figma.",
+        "text": "No aplica",
         "image": null
       },
       "dev": {
         "state": "diff",
-        "text": "La validación con Zonos falla: hay que tocar «Siguiente» tres veces para pasar a Paquete (04/12).",
+        "text": "dev2 (04/12): la validación con Zonos fallaba y había que tocar «Siguiente» tres veces para pasar a Paquete. Con D-38, sin fines ya no se validan artículos con Zonos.",
         "image": "dev/e10-error-zonos-al-agregar.jpg"
       },
       "proto": {
         "state": "na",
-        "text": "—",
+        "text": "No aplica",
         "image": null
       },
       "ref": "—",
-      "ajustar": "DEV (ambiente)",
+      "ajustar": "Ambiente: no es una diferencia de diseño",
       "owners": [
         "DEV"
       ]
@@ -1858,25 +2697,51 @@
     {
       "num": "8.5",
       "tab": "ambiente",
-      "group": "Problemas del ambiente DEV",
-      "title": "La validación del CUIT responde 401 con el usuario empresa y la sesión vuelve a la landing: no se puede probar el envío con fines comerciales (04/12).",
+      "group": "Problemas del ambiente",
+      "title": "dev2 (04/12): la validación del CUIT respondía 401 y la sesión volvía a la landing. En QA (17/12) el envío con fines se pudo activar.",
       "figma": {
         "state": "na",
-        "text": "No es una diferencia con Figma.",
+        "text": "No aplica",
         "image": null
       },
       "dev": {
         "state": "diff",
-        "text": "La validación del CUIT responde 401 con el usuario empresa y la sesión vuelve a la landing: no se puede probar el envío con fines comerciales (04/12).",
-        "image": "dev/e21-fines-comerciales-redirige-landing.jpg"
+        "text": "dev2 (04/12): la validación del CUIT respondía 401 y la sesión volvía a la landing. En QA (17/12) el envío con fines se pudo activar.",
+        "image": "dev/q17-04-confines-espana-check-arca.jpg"
       },
       "proto": {
         "state": "na",
-        "text": "—",
+        "text": "No aplica",
         "image": null
       },
       "ref": "—",
-      "ajustar": "DEV (ambiente)",
+      "ajustar": "Ambiente: no es una diferencia de diseño",
+      "owners": [
+        "DEV"
+      ]
+    },
+    {
+      "num": "8.6",
+      "tab": "ambiente",
+      "group": "Problemas del ambiente",
+      "title": "QA (17/12): las facturas de prueba no coinciden con el CUIT, así que los envíos con fines quedan en «Pagado sin factura E» (reunión 15/12, punto 7.10).",
+      "figma": {
+        "state": "na",
+        "text": "No aplica",
+        "image": null
+      },
+      "dev": {
+        "state": "diff",
+        "text": "QA (17/12): las facturas de prueba no coinciden con el CUIT, así que los envíos con fines quedan en «Pagado sin factura E» (reunión 15/12, punto 7.10).",
+        "image": "dev/q17-14-gestionar-factura-e-zonos.jpg"
+      },
+      "proto": {
+        "state": "na",
+        "text": "No aplica",
+        "image": null
+      },
+      "ref": "—",
+      "ajustar": "Ambiente: no es una diferencia de diseño",
       "owners": [
         "DEV"
       ]

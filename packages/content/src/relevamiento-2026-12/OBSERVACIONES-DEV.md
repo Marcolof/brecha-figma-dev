@@ -1,4 +1,4 @@
-# Relevamiento web DEV · sin fines comerciales (01/12/2026)
+# Relevamiento web DEV · envío internacional (01/12, 04/12 y 17/12/2026)
 
 - **Entorno:** `/internacional` en el entorno dev2 (usuario de prueba). Sólo envíos **sin fines comerciales** (limitación del usuario de prueba).
 - **Datos de prueba:** Uruguay · Regalo · 1 artículo (2 u., USD 10, 0,3 kg) · paquete 30×20×10 cm, 1 kg · sucursal La Plata.
@@ -76,8 +76,41 @@ Capturas e01–e21. Mismo recorrido sin fines comerciales; en Origen se ocultan 
 | E9 | «Provincia / estado» es una lista con 5 departamentos de Uruguay que muestra «Canelones» sin que esté elegido: al guardar pide la provincia, y «Ciudad» queda deshabilitada hasta elegir otro. | Nuevo (5.11) |
 | E10 | «Guardar» con campos vacíos valida: error debajo de cada campo y recuadro rojo «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.» | Resuelve lo pendiente de 5.10; difiere del texto de D-23 |
 
+## Vuelta del 17/12/2026 · ambiente QA, cuenta empresa de prueba
+
+Capturas q17-01 a q17-19 (no hay q17-09). Destinos España y Estados Unidos (con Zonos) y Andorra, Brasil, Chile y Camboya (sin Zonos). No se guardó ningún envío, no se pagó, no se creó rótulo, no se usó Arrepentimiento ni se finalizó ninguna factura. Se difuminaron el remitente, los destinatarios de Mis envíos y los datos personales del modal de detalle. La captura de Origen no se guardó porque muestra datos de la cuenta. Fuente: `Envio internacional CLAUDE/documentation/relevamiento-qa-2026-12-17/`.
+
+### Alta
+
+| # | Observación en QA | Matriz |
+|---|---|---|
+| Q1 | Con Zonos y sin fines (España, Regalo y Ayuda familiar): estado vacío «El contenido se declara en Zonos», sin «Agregar artículo», y casilla sin marcar. Documento: ícono de documento y casilla «exclusivamente documentos…». | 1.30, 1.32, 1.33: coinciden |
+| Q2 | Sin marcar la casilla: «Debés confirmar que declararás el contenido en Zonos para continuar.» Figma: «Tenés que confirmar que vas a declarar el contenido en Zonos.» | 1.31 |
+| Q3 | Resumen con Zonos con ceros («0», «USD 0,00», «0,000 kg») en lugar de «Contenido: Se declara en Zonos» (PM-20). | 1.34 (R-04) |
+| Q4 | Rango geográfico de España: «Europa» en el formulario y «Países de Europa» en el resumen. Estados Unidos: «Resto de América» / «Países del resto de América». | 1.16 |
+| Q5 | Paquete con Zonos muestra «Peso Total de Artículos 0,000 kg»; sigue sin la ayuda del peso y con «Peso máximo» como fila normal. | 3.3, 3.5, 3.7, 3.8 (R-05) |
+| Q6 | Destino: código de país vacío; Provincia / estado es una lista («Seleccione») y Ciudad queda deshabilitada; Calle y Altura; sin ayudas; «País de destino»; un solo «Guardar»; resumen País de destino · Ciudad · Dirección en filas. | 5.1, 5.11, 5.13; resueltos 5.2, 5.3, 5.4, 5.8, 5.12 |
+| Q7 | Con fines (España): «Venta de mercadería» bloqueada, «Derechos de exportación», casilla de ARCA y «Siguiente» deshabilitado hasta marcarla. El interruptor ya no da 401. | 9.1 a 9.4, 1.22 |
+
+### Mis envíos y Gestionar (implementados en QA)
+
+| # | Observación en QA | Matriz |
+|---|---|---|
+| Q8 | Tabla con las columnas de Figma. Estados vistos: Pendiente de pago, Pagado sin factura E, Validando Factura E (ARCA) y Lista para llevar. Los demás no tienen ejemplos en la cuenta (M-08). | 6.1 |
+| Q9 | Menú de la fila: Ver detalle · Modificar · Arrepentimiento · **Eliminar** (D-48 lo quita). | 6.2 |
+| Q10 | «Pagado sin factura E» con la factura escrita: la columna muestra el número y el estado no cambia (M-09). | 6.3 |
+| Q11 | Modal «Ver detalle» con bloque Envío, Origen, Destino y Datos del paquete; Figma (PM-26) tiene otro contenido (M-01). | 6.4 |
+| Q12 | Fila en «Validando Factura E (ARCA)» con «Gestionar» (PM-27: «Ver detalle»). | 6.5 |
+| Q13 | Gestionar repite Destinatario, Destino y Estado en el encabezado y pone «Volver a mis envíos» arriba del título (PM-13). | 7.12 |
+| Q14 | Sin Zonos y sin fines: un único nodo «Pago» sobre una línea (D-38: sin stepper). | 7.10 |
+| Q15 | Pago: «Ítems cotizados: 4» (D-43 lo quita); desglose sin «Costo de no representación» ni cotización del dólar (M-03, M-04). Resumen lateral con «Destino» en vez de «Dirección de destino». | 7.14, 7.4, 7.6 |
+| Q16 | Envío Documento: categoría «Documentos» en plural y «Artículos 3 unidades» en el resumen (M-05). | 7.11 |
+| Q17 | Tributos: acordeón «¿Cómo declaro en Zonos?» abierto por defecto y arriba de la tabla. | 7.3 |
+| Q18 | Con fines: Tributos · Pago · Factura E (con Zonos) y Pago · Factura E (sin Zonos); pantalla de Factura E igual a Figma. | 9.7 a 9.9 |
+| Q19 | Volver a «Pago» desde Factura E en un envío pagado: «No pudimos cotizar el envío. Intentá de nuevo.» (M-06). Volver a «Tributos»: el ID se ve editable (M-07). | 9.10, 9.11 |
+| Q20 | Espera «Validando Factura E con ARCA…» con título «Gestionar» y botones «Volver a Mis envíos» / «Actualizar estado» (PM-11 la define distinta, M-02). | 7.13 |
+
 ## Pendiente
 
-- **Mis envíos y Gestionar: todavía no están implementados en DEV** (informado por el usuario, 01/12). Se relevan cuando estén; la columna DEV queda «No implementado».
-- Con fines comerciales: bloqueado por la validación del CUIT (E4). Se releva cuando DEV la resuelva.
-- Verificar el tab «Masivo» con el usuario consumidor final.
+- Relevar en QA lo que no se vio el 17/12: Origen (sin guardar la captura con datos de la cuenta), el aviso del límite de USD 5.000 (1.21), los avisos de Zonos con fines (9.5), los estados de Mis envíos sin ejemplos (6.1) y lo que pasa después de «Guardar» con Zonos.
+- Verificar el tab «Masivo» con el usuario consumidor final y los modales de cuenta sin CUIT o sin ARCA (1.22).
