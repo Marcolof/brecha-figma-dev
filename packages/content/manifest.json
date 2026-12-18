@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T14:54:30.191Z",
+  "syncedAt": "2026-12-18T15:07:22.701Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -290,6 +290,7 @@
     "relevamiento-2026-12/figma/g10-mis-envios-16833-55627.png",
     "relevamiento-2026-12/figma/g11-modal-detalle-16970-53515.png",
     "relevamiento-2026-12/figma/g12-espera-factura-e-16930-59839.png",
+    "relevamiento-2026-12/figma/g13-declaracion-error-dj-1812-17075-56317.png",
     "relevamiento-2026-12/figma/g13-menu-fila-5793-38120.png",
     "relevamiento-2026-12/figma/g14-decl-zonos-ayuda-familiar-16999-52576.png",
     "relevamiento-2026-12/figma/g15-tributos-pagado-16235-36801.png",
@@ -315,6 +316,7 @@
     "relevamiento-2026-12/proto/p11-declaracion-con-articulo.jpg",
     "relevamiento-2026-12/proto/p12-declaracion-con-articulo-pie.jpg",
     "relevamiento-2026-12/proto/p13-declaracion-error-dj.jpg",
+    "relevamiento-2026-12/proto/p13b-declaracion-error-dj-vercel-1812.jpg",
     "relevamiento-2026-12/proto/p14-paquete-vacio.jpg",
     "relevamiento-2026-12/proto/p15-paquete-completo.jpg",
     "relevamiento-2026-12/proto/p16-origen-inicial.jpg",

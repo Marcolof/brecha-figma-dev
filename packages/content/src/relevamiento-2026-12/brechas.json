@@ -273,25 +273,26 @@
       "group": "Declaración sin fines comerciales",
       "title": "Error al seguir sin la declaración jurada",
       "figma": {
-        "state": "ref",
-        "text": "No hay pantalla de error en Figma",
-        "image": null
+        "state": "ok",
+        "text": "Error Box sin ícono: «Debés aceptar la Declaración Jurada para continuar.» (17075:56317, 18/12)",
+        "image": "figma/g13-declaracion-error-dj-1812-17075-56317.png"
       },
       "dev": {
-        "state": "info",
-        "text": "Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (dev2 01/12)",
+        "state": "diff",
+        "text": "El texto ya es el mismo, pero la Error Box lleva un ícono de advertencia que no es del sistema de diseño (dev2 01/12)",
         "image": "dev/d13-declaracion-error-dj.jpg"
       },
       "proto": {
-        "state": "info",
-        "text": "Recuadro rojo sin ícono: «Tenés que confirmar la declaración jurada.» (01/12)",
-        "image": "proto/p13-declaracion-error-dj.jpg"
+        "state": "ok",
+        "text": "Mismo texto, sin ícono (publicado en Vercel, 18/12)",
+        "image": "proto/p13b-declaracion-error-dj-vercel-1812.jpg"
       },
-      "ref": "FV v0.2 (Error Box); texto sin definir",
-      "ajustar": "A decidir el texto; después DEV o prototipo",
+      "ref": "Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box)",
+      "ajustar": "DEV (quitar el ícono de la Error Box)",
       "owners": [
-        "Decidir"
-      ]
+        "DEV"
+      ],
+      "observacion": "El texto ya es el mismo en los tres: «Debés aceptar la Declaración Jurada para continuar.». En DEV la Error Box lleva un ícono de advertencia que no es del sistema de diseño; hay que quitarlo."
     },
     {
       "num": "1.11",

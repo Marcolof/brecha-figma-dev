@@ -25,7 +25,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») (dev2 04/12) | ✅ | Figma | **DEV** |
 | 1.8 | Tarjeta: fila «Unidad de medida» | Sí | ❌ No (dev2 04/12) | ✅ Sí | Figma | **DEV** |
 | 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ✅ «Editar» y «Eliminar artículo» (17/12) | Figma, PM-16 | — (resuelto en el prototipo el 16/12) |
-| 1.10 | Error al seguir sin la declaración jurada | No hay pantalla de error en Figma | Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (dev2 01/12) | Recuadro rojo sin ícono: «Tenés que confirmar la declaración jurada.» (01/12) | FV v0.2 (Error Box); texto sin definir | **A decidir** el texto; después DEV o prototipo |
+| 1.10 | Error al seguir sin la declaración jurada | ✅ Error Box sin ícono: «Debés aceptar la Declaración Jurada para continuar.» (`17075:56317`, 18/12) | ❌ El texto ya es el mismo, pero la Error Box lleva un ícono de advertencia que no es del sistema de diseño (dev2 01/12) | ✅ Mismo texto, sin ícono (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box) | **DEV** (quitar el ícono de la Error Box) |
 | 1.11 | Categorías de envío | Regalo · Documento · Ayuda familiar | ✅ Regalo · Documento · Ayuda familiar | ✅ Igual, «Documento» en singular (17/12) | D-25, PM-17 | — |
 | 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ❌ Borde azul (17/12) | Figma | **Prototipo** |
 | 1.13 | Switch de fines comerciales | ✅ Versión 2 (`11695:15109`); link «Información a tener en cuenta» en azul, 16 medium, con flecha | ✅ Igual a Figma | ✅ Link en 16 medium con el azul de link de Figma; switch y link a 16 px (publicado en Vercel, 18/12) | Figma | — (resuelto en DEV desde el 10/11) |
@@ -202,7 +202,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 
 | | DEV | Pedir a DEV | Prototipo | Figma | A decidir / verificar |
 |---|---|---|---|---|---|
-| Declaración sin fines y estados | 9 | — | 3 | 1 | 5 |
+| Declaración sin fines y estados | 10 | — | 3 | 1 | 4 |
 | Agregar artículo sin fines | — | 3 | — | — | — |
 | Paquete y panel de resumen | 5 | 1 | 2 | 1 | 2 |
 | Origen | 1 | 2 | 1 | — | 1 |
@@ -210,7 +210,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
-| **Total** | **30** | **14** | **13** | **4** | **17** |
+| **Total** | **31** | **14** | **13** | **4** | **16** |
 
 102 puntos de diseño (32 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
