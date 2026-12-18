@@ -58,6 +58,8 @@ export default function BrechasDetail() {
         </span>
       </header>
 
+      {it.observacion && <p className={s.observacion}>{it.observacion}</p>}
+
       <section className={s.grid3} aria-label="Comparación Figma, web DEV y prototipo">
         <Panel label="Figma" side={it.figma} />
         <Panel label="Web DEV" side={it.dev} />

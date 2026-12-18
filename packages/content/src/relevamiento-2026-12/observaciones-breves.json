@@ -1,0 +1,8 @@
+{
+  "4.1": "Figma y el prototipo titulan el paso «Origen» y dejan «Remitente» como una subsección con el selector del domicilio. En la reunión del 15/12 DEV dijo que el paso volvió a llamarse «Remitente»; falta pedirle que use el título de Figma.",
+  "4.2": "En Figma y en el prototipo, el nombre de quien envía se ve como texto fijo. En DEV es un campo gris deshabilitado, que parece editable.",
+  "4.3": "Figma y DEV muestran un mapa con la ubicación de la sucursal elegida. El prototipo muestra solo un recuadro gris.",
+  "4.4": "Figma y el prototipo muestran el resumen de Origen con cada dato en dos líneas (nombre, dirección, remitente y devolución). DEV lo muestra en filas y no incluye la devolución.",
+  "4.5": "Solo se ofrecen sucursales que pueden despachar al exterior, sin ningún texto que lo explique. El prototipo ya lo hace; DEV muestra solo algunas sucursales y la regla no quedó clara.",
+  "4.6": "Figma y el prototipo agregan el bloque «Devolución» debajo de «Remitente», con su domicilio, y lo repiten en el resumen. DEV todavía no lo tiene."
+}

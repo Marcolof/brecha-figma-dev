@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T13:38:36.917Z",
+  "syncedAt": "2026-12-18T14:06:55.968Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -274,6 +274,7 @@
     "relevamiento-2026-12/figma/f34-gest-sf-exito-16279-40168.png",
     "relevamiento-2026-12/figma/f35-gest-sf-id-incorrecto-16279-39788.png",
     "relevamiento-2026-12/figma/f36-gest-sf-error-confirmar-16279-40207.png",
+    "relevamiento-2026-12/figma/g-origen-comercial-1812-11695-16283.png",
     "relevamiento-2026-12/figma/g01-decl-zonos-regalo-16832-48931.png",
     "relevamiento-2026-12/figma/g02-decl-zonos-error-16832-49104.png",
     "relevamiento-2026-12/figma/g03-decl-zonos-documento-16999-52620.png",
@@ -294,6 +295,7 @@
     "relevamiento-2026-12/figma/g17-gestionar-pago-sin-stepper-16833-57778.png",
     "relevamiento-2026-12/figma/g18-gestionar-factura-e-16833-58339.png",
     "relevamiento-2026-12/figma/g19-documento-sin-zonos-11695-15443.png",
+    "relevamiento-2026-12/observaciones-breves.json",
     "relevamiento-2026-12/proto/p01-declaracion-al-entrar-modal.jpg",
     "relevamiento-2026-12/proto/p02-declaracion-vacia.jpg",
     "relevamiento-2026-12/proto/p02b-declaracion-vacia-1812.jpg",
@@ -342,6 +344,7 @@
     "relevamiento-2026-12/proto/r10-paquete-error-medidas.jpg",
     "relevamiento-2026-12/proto/r11-origen.jpg",
     "relevamiento-2026-12/proto/r12-origen-completo.jpg",
+    "relevamiento-2026-12/proto/r12b-origen-completo-1812.jpg",
     "relevamiento-2026-12/proto/r13-destino-arriba.jpg",
     "relevamiento-2026-12/proto/r14-destino-servicio-aduana.jpg",
     "relevamiento-2026-12/proto/r15-confines-decl-arriba.jpg",

@@ -76,16 +76,16 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 3.8 | Paquete con Zonos y sin fines (R-05) | No hay pantalla para este caso (sin artículos cargados) | Muestra «Peso Total de Artículos 0,000 kg» (QA 17/12) | No se volvió a capturar | Sin definir | **A decidir** qué muestra Paquete cuando el contenido se declara en Zonos |
 | 3.9 | Medidas máximas | Error: la suma de los lados no supera 105 cm y ningún lado supera 90 cm (`11695:15336`) | Sin referencia (en la reunión del 15/12 DEV habló de un largo máximo cercano a 1,05 m para EMS) | ✅ Mismo error y límites (17/12) | PM-34 | **Pedir a DEV** (PM-34) |
 
-## 4. Paso 3 · Origen (`11695:15612`)
+## 4. Paso 3 · Origen (`11695:15612`; con Remitente y Devolución, `11695:16283`)
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 4.1 | Título del paso y subsección «Remitente» | Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito» | ❌ En la reunión del 15/12 QA volvió al título «Remitente» y desarrollo pidió que UX lo defina | ✅ (17/12) | D-39 | **Pedir a DEV** (D-39) |
-| 4.2 | Nombre del remitente | Dato fijo (texto) | ❌ Campo deshabilitado (dev2 04/12) | ✅ | Figma | **DEV** |
-| 4.3 | Mapa de sucursales | Mapa | ✅ Carga (dev2 04/12) | ❌ Recuadro gris (17/12) | Figma | **Prototipo** |
-| 4.4 | Resumen › Origen | Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución | ❌ En filas (dev2 04/12) | ✅ Apilado (17/12) | Figma, D-47 | **DEV** |
-| 4.5 | Sucursales que se ofrecen | Solo sucursales con asiento aduanero (sin texto que lo explique) | Muestra solo algunas sucursales; la regla no quedó clara en la reunión del 15/12 | ✅ Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (17/12) | D-42 | **Pedir a DEV** (D-42) |
-| 4.6 | Bloque «Devolución» | «Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen | No lo tiene (dev2 04/12) | ✅ (17/12) | PM-06 | **Pedir a DEV** (PM-06) |
+| 4.1 | Título del paso y subsección «Remitente» | Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito» (`11695:16283`) | ❌ En la reunión del 15/12 QA volvió al título «Remitente» y desarrollo pidió que UX lo defina | ✅ Título «Origen» y subsección «Remitente» (18/12) | D-39 | **Pedir a DEV** (D-39) |
+| 4.2 | Nombre del remitente | Dato fijo (texto) | ❌ Campo deshabilitado (dev2 04/12) | ✅ Texto fijo (18/12) | Figma | **DEV** |
+| 4.3 | Mapa de sucursales | Mapa | ✅ Carga (dev2 04/12) | ❌ Recuadro gris (18/12) | Figma | **Prototipo** |
+| 4.4 | Resumen › Origen | Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución (`11695:16283`) | ❌ En filas, sin devolución (dev2 04/12) | ✅ Apilado, con Dirección en lugar de «Sucursal de imposición» (18/12) | Figma, D-47 | **DEV** |
+| 4.5 | Sucursales que se ofrecen | Solo sucursales con asiento aduanero (sin texto que lo explique) | Muestra solo algunas sucursales; la regla no quedó clara en la reunión del 15/12 | ✅ Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (18/12) | D-42 | **Pedir a DEV** (D-42) |
+| 4.6 | Bloque «Devolución» | «Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen (`11695:16283`) | No lo tiene (dev2 04/12) | ✅ Bloque «Devolución» con su domicilio y en el resumen (18/12) | PM-06 | **Pedir a DEV** (PM-06) |
 
 ## 5. Paso 4 · Destino (`16077:36396`)
 

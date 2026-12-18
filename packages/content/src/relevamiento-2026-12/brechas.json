@@ -1057,8 +1057,8 @@
       "title": "Título del paso y subsección «Remitente»",
       "figma": {
         "state": "ref",
-        "text": "Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito»",
-        "image": "figma/g08-origen-11695-15612.png"
+        "text": "Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito» (11695:16283)",
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
         "state": "diff",
@@ -1067,14 +1067,15 @@
       },
       "proto": {
         "state": "ok",
-        "text": "(17/12)",
-        "image": "proto/r11-origen.jpg"
+        "text": "Título «Origen» y subsección «Remitente» (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "D-39",
       "ajustar": "Pedir a DEV (D-39)",
       "owners": [
         "Pedido"
-      ]
+      ],
+      "observacion": "Figma y el prototipo titulan el paso «Origen» y dejan «Remitente» como una subsección con el selector del domicilio. En la reunión del 15/12 DEV dijo que el paso volvió a llamarse «Remitente»; falta pedirle que use el título de Figma."
     },
     {
       "num": "4.2",
@@ -1084,7 +1085,7 @@
       "figma": {
         "state": "ref",
         "text": "Dato fijo (texto)",
-        "image": "figma/g08-origen-11695-15612.png"
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
         "state": "diff",
@@ -1093,14 +1094,15 @@
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/r11-origen.jpg"
+        "text": "Texto fijo (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV",
       "owners": [
         "DEV"
-      ]
+      ],
+      "observacion": "En Figma y en el prototipo, el nombre de quien envía se ve como texto fijo. En DEV es un campo gris deshabilitado, que parece editable."
     },
     {
       "num": "4.3",
@@ -1110,7 +1112,7 @@
       "figma": {
         "state": "ref",
         "text": "Mapa",
-        "image": "figma/g08-origen-11695-15612.png"
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
         "state": "ok",
@@ -1119,14 +1121,15 @@
       },
       "proto": {
         "state": "diff",
-        "text": "Recuadro gris (17/12)",
-        "image": "proto/r11-origen.jpg"
+        "text": "Recuadro gris (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "Figma",
       "ajustar": "Prototipo",
       "owners": [
         "Prototipo"
-      ]
+      ],
+      "observacion": "Figma y DEV muestran un mapa con la ubicación de la sucursal elegida. El prototipo muestra solo un recuadro gris."
     },
     {
       "num": "4.4",
@@ -1135,24 +1138,25 @@
       "title": "Resumen › Origen",
       "figma": {
         "state": "ref",
-        "text": "Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución",
-        "image": "figma/g08-origen-11695-15612.png"
+        "text": "Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución (11695:16283)",
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
         "state": "diff",
-        "text": "En filas (dev2 04/12)",
+        "text": "En filas, sin devolución (dev2 04/12)",
         "image": "dev/e15-origen-completo.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Apilado (17/12)",
-        "image": "proto/r12-origen-completo.jpg"
+        "text": "Apilado, con Dirección en lugar de «Sucursal de imposición» (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "Figma, D-47",
       "ajustar": "DEV",
       "owners": [
         "DEV"
-      ]
+      ],
+      "observacion": "Figma y el prototipo muestran el resumen de Origen con cada dato en dos líneas (nombre, dirección, remitente y devolución). DEV lo muestra en filas y no incluye la devolución."
     },
     {
       "num": "4.5",
@@ -1162,7 +1166,7 @@
       "figma": {
         "state": "ref",
         "text": "Solo sucursales con asiento aduanero (sin texto que lo explique)",
-        "image": "figma/g08-origen-11695-15612.png"
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
         "state": "info",
@@ -1171,14 +1175,15 @@
       },
       "proto": {
         "state": "ok",
-        "text": "Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (17/12)",
-        "image": "proto/r12-origen-completo.jpg"
+        "text": "Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "D-42",
       "ajustar": "Pedir a DEV (D-42)",
       "owners": [
         "Pedido"
-      ]
+      ],
+      "observacion": "Solo se ofrecen sucursales que pueden despachar al exterior, sin ningún texto que lo explique. El prototipo ya lo hace; DEV muestra solo algunas sucursales y la regla no quedó clara."
     },
     {
       "num": "4.6",
@@ -1187,8 +1192,8 @@
       "title": "Bloque «Devolución»",
       "figma": {
         "state": "ref",
-        "text": "«Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen",
-        "image": "figma/g08-origen-11695-15612.png"
+        "text": "«Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen (11695:16283)",
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
         "state": "info",
@@ -1197,14 +1202,15 @@
       },
       "proto": {
         "state": "ok",
-        "text": "(17/12)",
-        "image": "proto/r11-origen.jpg"
+        "text": "Bloque «Devolución» con su domicilio y en el resumen (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "PM-06",
       "ajustar": "Pedir a DEV (PM-06)",
       "owners": [
         "Pedido"
-      ]
+      ],
+      "observacion": "Figma y el prototipo agregan el bloque «Devolución» debajo de «Remitente», con su domicilio, y lo repiten en el resumen. DEV todavía no lo tiene."
     },
     {
       "num": "5.1",

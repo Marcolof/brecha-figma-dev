@@ -25,6 +25,8 @@ export interface Brecha {
   ref: string;
   ajustar: string;
   owners: Owner[];
+  /** Descripción breve de lo que se observa (opcional). */
+  observacion?: string;
 }
 
 interface Data {
