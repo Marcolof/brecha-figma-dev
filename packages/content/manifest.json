@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T17:47:04.138Z",
+  "syncedAt": "2026-12-18T17:57:21.541Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -254,6 +254,8 @@
     "relevamiento-2026-12/dev/q18-04-paquete-resumen-sin-aforado.jpg",
     "relevamiento-2026-12/dev/q18-05-origen-buenos-aires-necochea.jpg",
     "relevamiento-2026-12/dev/q18-06-origen-caba-centro-postal-internacional.jpg",
+    "relevamiento-2026-12/dev/q18-07-destino-resumen-en-filas.jpg",
+    "relevamiento-2026-12/dev/q18-08-destino-resumen-en-filas-zoom.png",
     "relevamiento-2026-12/figma/f01-declaracion-vacia-11695-15224.png",
     "relevamiento-2026-12/figma/f02-declaracion-filled-11695-15088.png",
     "relevamiento-2026-12/figma/f03-modal-info-14469-65168.png",
@@ -283,6 +285,7 @@
     "relevamiento-2026-12/figma/f34-gest-sf-exito-16279-40168.png",
     "relevamiento-2026-12/figma/f35-gest-sf-id-incorrecto-16279-39788.png",
     "relevamiento-2026-12/figma/f36-gest-sf-error-confirmar-16279-40207.png",
+    "relevamiento-2026-12/figma/g-destino-resumen-componente-filas-1812-5638-15690.png",
     "relevamiento-2026-12/figma/g-origen-comercial-1812-11695-16283.png",
     "relevamiento-2026-12/figma/g-resumen-chevron-ds-1812-5652-20481.png",
     "relevamiento-2026-12/figma/g01-decl-zonos-regalo-16832-48931.png",
@@ -298,6 +301,7 @@
     "relevamiento-2026-12/figma/g08-origen-11695-15612.png",
     "relevamiento-2026-12/figma/g09-destino-16077-36396.png",
     "relevamiento-2026-12/figma/g09b-destino-servicio-dev-1812-16077-36396.png",
+    "relevamiento-2026-12/figma/g09c-destino-resumen-en-filas-1812-16077-36396.png",
     "relevamiento-2026-12/figma/g10-mis-envios-16833-55627.png",
     "relevamiento-2026-12/figma/g11-modal-detalle-16970-53515.png",
     "relevamiento-2026-12/figma/g12-espera-factura-e-16930-59839.png",

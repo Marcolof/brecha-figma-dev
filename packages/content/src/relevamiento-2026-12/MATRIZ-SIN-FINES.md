@@ -73,7 +73,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
 | 3.11 | Flechas (chevrons) del resumen | ✅ Íconos de flecha arriba y abajo del sistema de diseño, 20 px y en el azul oscuro de «Editar» (`5652:20481`) | ❌ Flecha fina, con poco peso, que no es el ícono del sistema de diseño (QA 18/12) | ✅ Flechas de Lucide con trazo 2 (publicado en Vercel, 18/12) | Figma | **DEV** |
-| 3.12 | Formato de los datos del resumen | ✅ Declaración y Paquete: dato a la izquierda y valor a la derecha. Origen y Destino: dato arriba y valor abajo | ❌ Declaración y Paquete ✅. Origen en filas (dato a la izquierda, valor a la derecha) en vez de apilado (QA 18/12) | ✅ Igual (18/12) | Figma, D-47 | **DEV** (Origen y Destino apilados) |
+| 3.12 | Formato de los datos del resumen | ✅ Declaración y Paquete: dato a la izquierda y valor a la derecha. Origen: dato arriba y valor abajo. Destino: en filas (D-55) | ❌ Declaración y Paquete ✅. Origen en filas (dato a la izquierda, valor a la derecha) en vez de apilado (QA 18/12) | ✅ Igual (18/12) | Figma, D-47 | **DEV** (Origen apilado) |
 
 ## 4. Paso 3 · Origen (`11695:15612`; con Remitente y Devolución, `11695:16283`)
 
@@ -96,9 +96,9 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 5.8 | Resumen › Destino: datos | País de destino, Ciudad, Dirección | ✅ Sin «Servicio postal» (QA 17/12) | ✅ | Figma | — (resuelto en DEV) |
 | 5.9 | «N.º de orden» y datos de ejemplo precargados | No | ✅ | ✅ | Figma | — (resuelto en DEV) |
 | 5.10 | «Guardar» sin aceptar la casilla de Destino | ✅ Error Box: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.» (`16371:39823`, 18/12) | ✅ Mismo texto (dev2 04/12) | ✅ Mismo texto (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-54): se usa el texto de DEV | — |
-| 5.11 | Provincia / estado y Ciudad (pendiente, alto impacto) | Campos de texto | ✅ Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50) | ❌ Campos de texto | Decisión del usuario del 18/12: se hace como DEV (listas) | **Figma** y **prototipo** (pasar a listas, como DEV). Pendiente de alto impacto: toca muchas pantallas; próxima tarea |
+| 5.11 | Provincia / estado y Ciudad (pendiente, alto impacto) | Campos de texto | ✅ Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50). En DEV (QA 18/12), una ciudad escrita a mano no se acepta: aparece «Ingresá la ciudad» y espera que se la elija de una lista | ❌ Campos de texto | Decisión del usuario del 18/12: se hace como DEV (listas) | **Figma** y **prototipo** (pasar a listas, como DEV). Pendiente de alto impacto: toca muchas pantallas; próxima tarea |
 | 5.12 | Un solo «Guardar» | «Guardar» en el resumen y «Atrás» en el pie | ✅ (QA 17/12) | ✅ (17/12) | D-39 | — |
-| 5.13 | Resumen › Destino: formato | Etiqueta arriba y valor abajo, como Origen (`5638:15681`) | ❌ En filas (QA 17/12) | ✅ Apilado (17/12) | D-47 | **DEV** (apilar etiqueta y valor) |
+| 5.13 | Resumen › Destino: formato | ✅ En filas: dato a la izquierda y valor a la derecha; si el valor es largo, salta de línea (`5638:15681`, 18/12) | ✅ En filas, con el mismo formato (QA 18/12) | ❌ Apilado: dato arriba y valor abajo (17/12) | Decisión del usuario del 18/12 (D-55): se adopta el formato de DEV | **Prototipo** (pasar a filas, si el usuario lo pide) |
 
 ## 6. Mis envíos (`16833:55627`)
 
@@ -203,11 +203,11 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Agregar artículo sin fines | — | 2 | — | — | — |
 | Paquete y panel de resumen | 4 | — | — | — | — |
 | Origen | 2 | 2 | — | — | — |
-| Destino | 1 | — | 1 | 1 | — |
+| Destino | — | — | 2 | 1 | — |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **23** | **12** | **7** | **3** | **7** |
+| **Total** | **22** | **12** | **8** | **3** | **7** |
 
 88 puntos de diseño (41 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 

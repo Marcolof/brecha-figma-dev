@@ -888,7 +888,7 @@
       "title": "Formato de los datos del resumen",
       "figma": {
         "state": "ok",
-        "text": "Declaración y Paquete: dato a la izquierda y valor a la derecha. Origen y Destino: dato arriba y valor abajo",
+        "text": "Declaración y Paquete: dato a la izquierda y valor a la derecha. Origen: dato arriba y valor abajo. Destino: en filas (D-55)",
         "image": "figma/g-resumen-chevron-ds-1812-5652-20481.png"
       },
       "dev": {
@@ -902,11 +902,11 @@
         "image": "proto/p-resumen-chevron-lucide-vercel-1812.png"
       },
       "ref": "Figma, D-47",
-      "ajustar": "DEV (Origen y Destino apilados)",
+      "ajustar": "DEV (Origen apilado)",
       "owners": [
         "DEV"
       ],
-      "observacion": "Declaración y Paquete coinciden en los tres. En DEV, Origen muestra el dato y el valor en la misma fila; Figma y el prototipo los apilan (dato arriba, valor abajo)."
+      "observacion": "Declaración y Paquete coinciden en los tres. Origen: Figma y el prototipo apilan el dato (dato arriba, valor abajo); DEV lo muestra en la misma fila. Destino va en filas en Figma y DEV (D-55)."
     },
     {
       "num": "4.1",
@@ -1239,7 +1239,7 @@
       },
       "dev": {
         "state": "ok",
-        "text": "Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50)",
+        "text": "Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50). En DEV (QA 18/12), una ciudad escrita a mano no se acepta: aparece «Ingresá la ciudad» y espera que se la elija de una lista",
         "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
@@ -1253,7 +1253,7 @@
         "Prototipo",
         "Figma"
       ],
-      "observacion": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea."
+      "observacion": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea. En DEV, una ciudad escrita a mano no se acepta («Ingresá la ciudad»): espera que se elija de una lista."
     },
     {
       "num": "5.12",
@@ -1287,26 +1287,26 @@
       "group": "Destino",
       "title": "Resumen › Destino: formato",
       "figma": {
-        "state": "ref",
-        "text": "Etiqueta arriba y valor abajo, como Origen (5638:15681)",
-        "image": "figma/g09-destino-16077-36396.png"
+        "state": "ok",
+        "text": "En filas: dato a la izquierda y valor a la derecha; si el valor es largo, salta de línea (5638:15681, 18/12)",
+        "image": "figma/g09c-destino-resumen-en-filas-1812-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "En filas (QA 17/12)",
-        "image": "dev/q17-07-destino-zonos.jpg"
+        "state": "ok",
+        "text": "En filas, con el mismo formato (QA 18/12)",
+        "image": "dev/q18-07-destino-resumen-en-filas.jpg"
       },
       "proto": {
-        "state": "ok",
-        "text": "Apilado (17/12)",
+        "state": "diff",
+        "text": "Apilado: dato arriba y valor abajo (17/12)",
         "image": "proto/r13-destino-arriba.jpg"
       },
-      "ref": "D-47",
-      "ajustar": "DEV (apilar etiqueta y valor)",
+      "ref": "Decisión del usuario del 18/12 (D-55): se adopta el formato de DEV",
+      "ajustar": "Prototipo (pasar a filas, si el usuario lo pide)",
       "owners": [
-        "DEV"
+        "Prototipo"
       ],
-      "observacion": "En DEV, el resumen de Destino muestra cada dato y su valor en la misma fila (relevado el 17/12). Figma y el prototipo los apilan."
+      "observacion": "Se adopta el formato de DEV: dato y valor en la misma fila (D-55). Figma ya lo cambió (en filas) y DEV lo tiene; falta el prototipo, que sigue apilado."
     },
     {
       "num": "6.1",
