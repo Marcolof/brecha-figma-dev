@@ -61,7 +61,7 @@
 
 ## Vuelta del 04/12/2026 · usuario empresa (con CUIT)
 
-Capturas e01–e21. Mismo recorrido sin fines comerciales; en Origen se ocultan el nombre y la dirección de la cuenta.
+Capturas e01–e21. Mismo recorrido sin fines comerciales; en Origen se ve el nombre y la dirección de la cuenta de prueba, sin difuminar.
 
 | # | Observación en DEV | Respecto del 01/12 |
 |---|---|---|
@@ -78,7 +78,7 @@ Capturas e01–e21. Mismo recorrido sin fines comerciales; en Origen se ocultan 
 
 ## Vuelta del 17/12/2026 · ambiente QA, cuenta empresa de prueba
 
-Capturas q17-01 a q17-19 (no hay q17-09). Destinos España y Estados Unidos (con Zonos) y Andorra, Brasil, Chile y Camboya (sin Zonos). No se guardó ningún envío, no se pagó, no se creó rótulo, no se usó Arrepentimiento ni se finalizó ninguna factura. Se difuminaron el remitente, los destinatarios de Mis envíos y los datos personales del modal de detalle. La captura de Origen no se guardó porque muestra datos de la cuenta. Fuente: `Envio internacional CLAUDE/documentation/relevamiento-qa-2026-12-17/`.
+Capturas q17-01 a q17-19 (no hay q17-09). Destinos España y Estados Unidos (con Zonos) y Andorra, Brasil, Chile y Camboya (sin Zonos). No se guardó ningún envío, no se pagó, no se creó rótulo, no se usó Arrepentimiento ni se finalizó ninguna factura. Las capturas muestran datos de prueba sin difuminar (remitente, destinatarios de Mis envíos y modal de detalle). Fuente: `Envio internacional CLAUDE/documentation/relevamiento-qa-2026-12-17/`.
 
 ### Alta
 
