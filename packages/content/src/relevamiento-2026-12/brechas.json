@@ -173,9 +173,9 @@
         "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Con un artículo de «Cant 2» el resumen mostraba 1, o sea contaba artículos (dev2 04/12 y demo del 15/12). En la reunión del 15/12 DEV dijo que lo estaba corrigiendo; no se volvió a ver en QA",
-        "image": "dev/e09-declaracion-con-articulo.jpg"
+        "state": "ok",
+        "text": "Suma las unidades: con un artículo de «Cant 2» muestra 2 (QA 18/12; el 04/12 mostraba 1)",
+        "image": "dev/q18-03-decl-brasil-articulo-cantidad-2.jpg"
       },
       "proto": {
         "state": "ok",
@@ -183,11 +183,11 @@
         "image": "proto/p11-declaracion-con-articulo.jpg"
       },
       "ref": "Definición del usuario (18/12): suma de unidades; Figma; reunión con desarrollo del 15/12 (hallazgo 2.5)",
-      "ajustar": "DEV (si ya lo corrigió, se cierra al verificarlo en QA)",
+      "ajustar": "—",
       "owners": [
-        "DEV"
+        "Coincide"
       ],
-      "observacion": "Definido: «Cantidad de artículos» es la suma de las unidades de todos los artículos del envío. Figma y el prototipo ya lo hacen (con un artículo de cantidad 2 muestran 2). DEV contaba artículos (mostraba 1) y tiene que cambiarlo."
+      "observacion": "DEV ya suma las unidades: con un artículo de cantidad 2, el resumen muestra 2. Coincide en los tres."
     },
     {
       "num": "1.7",
@@ -562,56 +562,31 @@
       ]
     },
     {
-      "num": "1.30",
-      "tab": "alta",
-      "group": "Destino con Zonos, sin fines (D-38)",
-      "title": "Regalo con Zonos: estado vacío y casilla (R-01)",
-      "figma": {
-        "state": "diff",
-        "text": "Estado vacío «El contenido se declara en Zonos», sin «Agregar artículo»; casilla «Confirmo que declararé el contenido del regalo en Zonos (sin cargar artículos aquí)». La pantalla 16832:48931 la muestra marcada: no está dibujado el estado inicial sin marcar",
-        "image": "figma/g01-decl-zonos-regalo-16832-48931.png"
-      },
-      "dev": {
-        "state": "ok",
-        "text": "Igual; la casilla arranca sin marcar (QA 17/12)",
-        "image": "dev/q17-01-decl-espana-regalo-zonos.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Igual; arranca sin marcar (17/12)",
-        "image": "proto/r01-decl-espana-regalo-zonos.jpg"
-      },
-      "ref": "D-38, FV (requiresExplicitAction)",
-      "ajustar": "Figma (detalle): dibujar el estado inicial con la casilla sin marcar",
-      "owners": [
-        "Figma"
-      ]
-    },
-    {
       "num": "1.31",
       "tab": "alta",
       "group": "Destino con Zonos, sin fines (D-38)",
       "title": "Error al seguir sin marcar la casilla de Zonos",
       "figma": {
-        "state": "ref",
-        "text": "«Tenés que confirmar que vas a declarar el contenido en Zonos.» en Error Box (16832:49104)",
-        "image": "figma/g02-decl-zonos-error-16832-49104.png"
+        "state": "ok",
+        "text": "«Debés confirmar que declararás el contenido en Zonos para continuar.» en Error Box (16832:49104, 18/12)",
+        "image": "figma/g02b-decl-zonos-error-dev-1812-16832-49104.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "«Debés confirmar que declararás el contenido en Zonos para continuar.» (QA 17/12)",
+        "state": "ok",
+        "text": "Mismo texto (QA 17/12)",
         "image": "dev/q17-05-decl-zonos-error-sin-confirmar.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Igual a Figma (17/12)",
-        "image": "proto/r02-decl-zonos-error-sin-confirmar.jpg"
+        "text": "Mismo texto (publicado en Vercel, 18/12)",
+        "image": "proto/r02b-decl-zonos-error-dev-vercel-1812.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV (texto)",
+      "ref": "Decisión del usuario del 18/12 (D-54): se usa el texto de DEV",
+      "ajustar": "—",
       "owners": [
-        "DEV"
-      ]
+        "Coincide"
+      ],
+      "observacion": "Se usa el texto de DEV: «Debés confirmar que declararás el contenido en Zonos para continuar.». Figma y el prototipo ya lo tienen; coincide en los tres."
     },
     {
       "num": "1.32",
@@ -629,67 +604,16 @@
         "image": "dev/q17-03-decl-espana-ayuda-familiar-zonos.jpg"
       },
       "proto": {
-        "state": "info",
-        "text": "No se volvió a capturar",
-        "image": null
+        "state": "ok",
+        "text": "Igual (publicado en Vercel, 18/12)",
+        "image": "proto/r03b-decl-zonos-ayuda-familiar-vercel-1812.jpg"
       },
       "ref": "D-38",
       "ajustar": "—",
       "owners": [
         "Coincide"
-      ]
-    },
-    {
-      "num": "1.33",
-      "tab": "alta",
-      "group": "Destino con Zonos, sin fines (D-38)",
-      "title": "Documento con Zonos (R-03)",
-      "figma": {
-        "state": "ref",
-        "text": "Ícono de documento, sin «Agregar documento»; casilla «Confirmo que el envío contiene exclusivamente documentos y ningún artículo sujeto a tributos» (16999:52620). No hay pantalla de error",
-        "image": "figma/g03-decl-zonos-documento-16999-52620.png"
-      },
-      "dev": {
-        "state": "ok",
-        "text": "Igual (QA 17/12)",
-        "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
-      },
-      "proto": {
-        "state": "info",
-        "text": "Casilla igual; error propio «Tenés que confirmar que el envío contiene solo documentos.», sin referencia (17/12)",
-        "image": "proto/r03-decl-espana-documento-zonos.jpg"
-      },
-      "ref": "D-38, PM-24",
-      "ajustar": "A decidir el texto del error de la casilla de Documento (no está en Figma ni se vio en QA)",
-      "owners": [
-        "Decidir"
-      ]
-    },
-    {
-      "num": "1.34",
-      "tab": "alta",
-      "group": "Destino con Zonos, sin fines (D-38)",
-      "title": "Resumen con Zonos (R-04)",
-      "figma": {
-        "state": "ref",
-        "text": "Regalo: «Contenido: Se declara en Zonos», sin totales. Documento: sin fila «Contenido» (resumen pendiente en Figma)",
-        "image": "figma/g01-decl-zonos-regalo-16832-48931.png"
-      },
-      "dev": {
-        "state": "info",
-        "text": "Regalo ✅: «Contenido: Se declara en Zonos» y sin totales (QA 18/12; el 17/12 mostraba ceros). Documento: sin verificar con la versión nueva (el 17/12 mostraba «Cantidad de documentos 0» y ceros)",
-        "image": "dev/q17-01-decl-espana-regalo-zonos.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Regalo como Figma; Documento sin «Contenido», como Figma (17/12)",
-        "image": "proto/r01-decl-espana-regalo-zonos.jpg"
-      },
-      "ref": "PM-20",
-      "ajustar": "A verificar el resumen de Documento en DEV; A decidir el resumen de Documento con Zonos",
-      "owners": [
-        "Decidir"
-      ]
+      ],
+      "observacion": "Con ayuda familiar y Zonos, los tres se ven igual que con Regalo. El prototipo ya se volvió a capturar."
     },
     {
       "num": "2.11",
@@ -697,14 +621,14 @@
       "group": "Agregar artículo sin fines (D-40)",
       "title": "Un solo paso, sin posición arancelaria ni VUCE",
       "figma": {
-        "state": "ref",
-        "text": "Modal 14534:32859, Fines = Sin fines comerciales: ayuda, descripción, cantidad, valor unitario, peso unitario y total",
-        "image": null
+        "state": "ok",
+        "text": "Modal 14529:27545, Fines = Sin fines comerciales: ayuda, descripción, cantidad, valor unitario, peso unitario y total (18/12)",
+        "image": "figma/g21-modal-articulo-sin-fines-1812-14529-27545.png"
       },
       "dev": {
         "state": "ok",
-        "text": "Un paso con descripción, cantidad, valor y peso, con el texto de ayuda (reunión 15/12, punto 2.6)",
-        "image": null
+        "text": "Un paso con descripción, cantidad, valor y peso, con el texto de ayuda (QA 18/12)",
+        "image": "dev/q18-02-modal-articulo-sin-fines-completo.jpg"
       },
       "proto": {
         "state": "ok",
@@ -715,33 +639,8 @@
       "ajustar": "—",
       "owners": [
         "Coincide"
-      ]
-    },
-    {
-      "num": "2.12",
-      "tab": "alta",
-      "group": "Agregar artículo sin fines (D-40)",
-      "title": "Tarjeta del artículo sin fila «Posición arancelaria»",
-      "figma": {
-        "state": "ref",
-        "text": "Sin la fila en Regalo, Ayuda familiar y Documento (5524:31980, FP-13)",
-        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "Muestra la fila vacía (reunión 15/12)",
-        "image": null
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Sin la fila (17/12)",
-        "image": "proto/r07-tarjeta-articulo.jpg"
-      },
-      "ref": "D-40, FP-13",
-      "ajustar": "Pedir a DEV (D-40)",
-      "owners": [
-        "Pedido"
-      ]
+      ],
+      "observacion": "El modal sin fines comerciales es igual en los tres: un solo paso, sin posición arancelaria. Se probó en DEV vacío y completo."
     },
     {
       "num": "2.13",
@@ -799,27 +698,28 @@
       "num": "3.1",
       "tab": "alta",
       "group": "Paquete",
-      "title": "Peso aforado en el resumen",
+      "title": "Peso aforado: no se muestra en el resumen",
       "figma": {
-        "state": "ref",
-        "text": "Sí (L×A×H/6000)",
-        "image": "figma/g07-paquete-11695-15272.png"
+        "state": "ok",
+        "text": "No aparece (11695:15272, 18/12)",
+        "image": "figma/g07b-paquete-sin-aforado-1812-11695-15272.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "No aparece (dev2 04/12)",
-        "image": "dev/e13-paquete-completo.jpg"
+        "state": "ok",
+        "text": "No aparece (QA 18/12)",
+        "image": "dev/q18-04-paquete-resumen-sin-aforado.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/r09-paquete.jpg"
+        "text": "No aparece (publicado en Vercel, 18/12)",
+        "image": "proto/r09b-paquete-sin-medidas-frecuentes-vercel-1812.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV",
+      "ref": "Decisión del usuario del 18/12: se sigue a DEV",
+      "ajustar": "—",
       "owners": [
-        "DEV"
-      ]
+        "Coincide"
+      ],
+      "observacion": "El peso aforado ya no se muestra en el resumen: se siguió a DEV, que no lo muestra. Figma y el prototipo lo quitaron."
     },
     {
       "num": "3.2",
@@ -829,7 +729,7 @@
       "figma": {
         "state": "ref",
         "text": "No están",
-        "image": "figma/g07-paquete-11695-15272.png"
+        "image": "figma/g07b-paquete-sin-aforado-1812-11695-15272.png"
       },
       "dev": {
         "state": "ok",
@@ -837,42 +737,16 @@
         "image": "dev/e12-paquete-vacio.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Están (17/12)",
-        "image": "proto/r09-paquete.jpg"
+        "state": "ok",
+        "text": "Ya no están (publicado en Vercel, 18/12)",
+        "image": "proto/r09b-paquete-sin-medidas-frecuentes-vercel-1812.jpg"
       },
       "ref": "Figma",
-      "ajustar": "A decidir: quitar del prototipo o sumar a Figma",
+      "ajustar": "—",
       "owners": [
-        "Decidir"
-      ]
-    },
-    {
-      "num": "3.3",
-      "tab": "alta",
-      "group": "Paquete",
-      "title": "Rótulo del peso de los artículos",
-      "figma": {
-        "state": "ref",
-        "text": "«Peso total de artículos declarados»",
-        "image": "figma/g07-paquete-11695-15272.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "«Peso Total de Artículos» (QA 17/12)",
-        "image": "dev/q17-06-paquete-zonos.jpg"
-      },
-      "proto": {
-        "state": "diff",
-        "text": "«Peso total de artículos/documentos declarados» (17/12)",
-        "image": "proto/r09-paquete.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "DEV y prototipo",
-      "owners": [
-        "DEV",
-        "Prototipo"
-      ]
+        "Coincide"
+      ],
+      "observacion": "El prototipo quitó «Medidas frecuentes» y «Guardar medida». Los tres coinciden."
     },
     {
       "num": "3.4",
@@ -880,25 +754,26 @@
       "group": "Paquete",
       "title": "Orden de los bloques",
       "figma": {
-        "state": "ref",
+        "state": "ok",
         "text": "Peso del paquete → peso máximo → peso total",
-        "image": "figma/g07-paquete-11695-15272.png"
+        "image": "figma/g07b-paquete-sin-aforado-1812-11695-15272.png"
       },
       "dev": {
         "state": "ok",
-        "text": "",
-        "image": "dev/e13-paquete-completo.jpg"
+        "text": "Mismo orden (QA 18/12)",
+        "image": "dev/q18-04-paquete-resumen-sin-aforado.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Peso total arriba del peso del paquete (17/12)",
-        "image": "proto/r09-paquete.jpg"
+        "state": "ok",
+        "text": "Mismo orden (publicado en Vercel, 18/12)",
+        "image": "proto/r09b-paquete-sin-medidas-frecuentes-vercel-1812.jpg"
       },
       "ref": "Figma",
-      "ajustar": "Prototipo",
+      "ajustar": "—",
       "owners": [
-        "Prototipo"
-      ]
+        "Coincide"
+      ],
+      "observacion": "Los tres ordenan igual: peso del paquete, peso máximo y peso total."
     },
     {
       "num": "3.5",
@@ -979,83 +854,31 @@
       ]
     },
     {
-      "num": "3.8",
-      "tab": "alta",
-      "group": "Paquete",
-      "title": "Paquete con Zonos y sin fines (R-05)",
-      "figma": {
-        "state": "ref",
-        "text": "No hay pantalla para este caso (sin artículos cargados)",
-        "image": null
-      },
-      "dev": {
-        "state": "info",
-        "text": "Muestra «Peso Total de Artículos 0,000 kg» (QA 17/12)",
-        "image": "dev/q17-06-paquete-zonos.jpg"
-      },
-      "proto": {
-        "state": "info",
-        "text": "No se volvió a capturar",
-        "image": null
-      },
-      "ref": "Sin definir",
-      "ajustar": "A decidir qué muestra Paquete cuando el contenido se declara en Zonos",
-      "owners": [
-        "Decidir"
-      ]
-    },
-    {
-      "num": "3.9",
-      "tab": "alta",
-      "group": "Paquete",
-      "title": "Medidas máximas",
-      "figma": {
-        "state": "ref",
-        "text": "Error: la suma de los lados no supera 105 cm y ningún lado supera 90 cm (11695:15336)",
-        "image": null
-      },
-      "dev": {
-        "state": "info",
-        "text": "Sin referencia (en la reunión del 15/12 DEV habló de un largo máximo cercano a 1,05 m para EMS)",
-        "image": null
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Mismo error y límites (17/12)",
-        "image": "proto/r10-paquete-error-medidas.jpg"
-      },
-      "ref": "PM-34",
-      "ajustar": "Pedir a DEV (PM-34)",
-      "owners": [
-        "Pedido"
-      ]
-    },
-    {
       "num": "3.10",
       "tab": "alta",
       "group": "Paquete",
       "title": "Resumen › Paquete: decimales del peso",
       "figma": {
-        "state": "diff",
-        "text": "Sin decimales: «Peso 12kg» y «Peso aforado 10kg» (11695:15955); el campo y la ayuda sí hablan de 3 decimales",
-        "image": "figma/g20-paquete-resumen-decimales-11695-15955.png"
+        "state": "ok",
+        "text": "Tres decimales: «Peso 12,000 kg» (11695:15955, 18/12)",
+        "image": "figma/g20b-paquete-resumen-3-decimales-1812-11695-15955.png"
       },
       "dev": {
         "state": "ok",
-        "text": "«Peso 12,000 kg» y «Peso aforado 7,000 kg» (QA 18/12)",
-        "image": "dev/e-resumen-chevron-qa-1812.png"
+        "text": "«Peso 1,000 kg» (QA 18/12)",
+        "image": "dev/q18-04-paquete-resumen-sin-aforado.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Tres decimales (D-17; informado por la sesión del prototipo el 18/12, sin captura con datos)",
+        "text": "Tres decimales (D-17; informado por la sesión del prototipo el 18/12)",
         "image": null
       },
       "ref": "D-17",
-      "ajustar": "Figma: mostrar tres decimales en el resumen",
+      "ajustar": "—",
       "owners": [
-        "Figma"
+        "Coincide"
       ],
-      "observacion": "En el resumen de Paquete, Figma muestra el peso sin decimales («12kg»). DEV y el prototipo muestran tres decimales («1,000 kg»), como pide la regla del peso. Es Figma el que hay que ajustar."
+      "observacion": "El resumen de Paquete muestra el peso con tres decimales en los tres (por ejemplo «12,000 kg»). Figma se ajustó."
     },
     {
       "num": "3.11",
@@ -1070,7 +893,7 @@
       "dev": {
         "state": "diff",
         "text": "Flecha fina, con poco peso, que no es el ícono del sistema de diseño (QA 18/12)",
-        "image": "dev/e-resumen-chevron-qa-1812.png"
+        "image": "dev/q18-04-paquete-resumen-sin-aforado.jpg"
       },
       "proto": {
         "state": "ok",
@@ -1082,7 +905,7 @@
       "owners": [
         "DEV"
       ],
-      "observacion": "En DEV los chevrons del resumen son muy finos, con poco peso, y no son el ícono del sistema de diseño. Deben usar las flechas arriba/abajo del sistema (Lucide), como Figma y el prototipo."
+      "observacion": "En DEV las flechas del resumen son muy finas y no son el ícono del sistema de diseño. Figma y el prototipo usan las flechas del sistema."
     },
     {
       "num": "3.12",
@@ -1095,9 +918,9 @@
         "image": "figma/g-resumen-chevron-ds-1812-5652-20481.png"
       },
       "dev": {
-        "state": "ok",
-        "text": "Igual (QA 18/12)",
-        "image": "dev/e-resumen-chevron-qa-1812.png"
+        "state": "diff",
+        "text": "Declaración y Paquete ✅. Origen en filas (dato a la izquierda, valor a la derecha) en vez de apilado (QA 18/12)",
+        "image": "dev/q18-05-origen-buenos-aires-necochea.jpg"
       },
       "proto": {
         "state": "ok",
@@ -1105,11 +928,11 @@
         "image": "proto/p-resumen-chevron-lucide-vercel-1812.png"
       },
       "ref": "Figma, D-47",
-      "ajustar": "—",
+      "ajustar": "DEV (Origen y Destino apilados)",
       "owners": [
-        "Coincide"
+        "DEV"
       ],
-      "observacion": "En los tres, Declaración y Paquete muestran el dato a la izquierda y el valor a la derecha, y Origen y Destino muestran el dato arriba y el valor abajo."
+      "observacion": "Declaración y Paquete coinciden en los tres. En DEV, Origen muestra el dato y el valor en la misma fila; Figma y el prototipo los apilan (dato arriba, valor abajo)."
     },
     {
       "num": "4.1",
@@ -1166,33 +989,6 @@
       "observacion": "En Figma y en el prototipo, el nombre de quien envía se ve como texto fijo. En DEV es un campo gris deshabilitado, que parece editable."
     },
     {
-      "num": "4.3",
-      "tab": "alta",
-      "group": "Origen",
-      "title": "Mapa de sucursales",
-      "figma": {
-        "state": "ref",
-        "text": "Mapa",
-        "image": "figma/g-origen-comercial-1812-11695-16283.png"
-      },
-      "dev": {
-        "state": "ok",
-        "text": "Carga (dev2 04/12)",
-        "image": "dev/e15-origen-completo.jpg"
-      },
-      "proto": {
-        "state": "diff",
-        "text": "Recuadro gris (18/12)",
-        "image": "proto/r12b-origen-completo-1812.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "Prototipo",
-      "owners": [
-        "Prototipo"
-      ],
-      "observacion": "Figma y DEV muestran un mapa con la ubicación de la sucursal elegida. El prototipo muestra solo un recuadro gris."
-    },
-    {
       "num": "4.4",
       "tab": "alta",
       "group": "Origen",
@@ -1203,9 +999,9 @@
         "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
-        "state": "ok",
-        "text": "Apilado, con nombre, dirección, remitente y devolución (QA 18/12; el 04/12 estaba en filas y sin devolución)",
-        "image": "dev/e-resumen-chevron-qa-1812.png"
+        "state": "diff",
+        "text": "En filas, con nombre, dirección y dirección de devolución (QA 18/12; el 04/12 no tenía devolución)",
+        "image": "dev/q18-05-origen-buenos-aires-necochea.jpg"
       },
       "proto": {
         "state": "ok",
@@ -1213,11 +1009,11 @@
         "image": "proto/r12b-origen-completo-1812.jpg"
       },
       "ref": "Figma, D-47",
-      "ajustar": "—",
+      "ajustar": "DEV (apilar etiqueta y valor)",
       "owners": [
-        "Coincide"
+        "DEV"
       ],
-      "observacion": "Figma y el prototipo muestran el resumen de Origen con cada dato en dos líneas (nombre, dirección, remitente y devolución). DEV lo muestra en filas y no incluye la devolución."
+      "observacion": "En DEV, el resumen de Origen muestra cada dato y su valor en la misma fila. Figma y el prototipo los apilan. DEV ya agrega la dirección de devolución."
     },
     {
       "num": "4.5",
@@ -1230,9 +1026,9 @@
         "image": "figma/g-origen-comercial-1812-11695-16283.png"
       },
       "dev": {
-        "state": "info",
-        "text": "Muestra solo algunas sucursales; la regla no quedó clara en la reunión del 15/12",
-        "image": null
+        "state": "diff",
+        "text": "Capital Federal: una sola sucursal, «CENTRO POSTAL INTERNACIONAL». Buenos Aires: Bahía Blanca, Campana, Colón, La Plata, Mar del Plata, Necochea, San Nicolás y San Pedro (QA 18/12). La regla no quedó clara en la reunión del 15/12",
+        "image": "dev/q18-06-origen-caba-centro-postal-internacional.jpg"
       },
       "proto": {
         "state": "ok",
@@ -1244,60 +1040,7 @@
       "owners": [
         "Pedido"
       ],
-      "observacion": "Solo se ofrecen sucursales que pueden despachar al exterior, sin ningún texto que lo explique. El prototipo ya lo hace; DEV muestra solo algunas sucursales y la regla no quedó clara."
-    },
-    {
-      "num": "4.6",
-      "tab": "alta",
-      "group": "Origen",
-      "title": "Bloque «Devolución»",
-      "figma": {
-        "state": "ref",
-        "text": "«Devolución · Para productos ya entregados que el cliente devuelve.» con «Domicilio de devolución»; también en el resumen (11695:16283)",
-        "image": "figma/g-origen-comercial-1812-11695-16283.png"
-      },
-      "dev": {
-        "state": "info",
-        "text": "El resumen ya muestra «Devolución» (QA 18/12); el bloque del formulario no se volvió a ver (el 04/12 no lo tenía)",
-        "image": "dev/e-resumen-chevron-qa-1812.png"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Bloque «Devolución» con su domicilio y en el resumen (18/12)",
-        "image": "proto/r12b-origen-completo-1812.jpg"
-      },
-      "ref": "PM-06",
-      "ajustar": "A verificar en QA que el formulario también tenga el bloque",
-      "owners": [
-        "Decidir"
-      ],
-      "observacion": "Figma y el prototipo agregan el bloque «Devolución» debajo de «Remitente», con su domicilio, y lo repiten en el resumen. DEV todavía no lo tiene."
-    },
-    {
-      "num": "5.1",
-      "tab": "alta",
-      "group": "Destino",
-      "title": "Código de país del teléfono",
-      "figma": {
-        "state": "ref",
-        "text": "Precargado según el destino (🇺🇾 +598)",
-        "image": "figma/g09-destino-16077-36396.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "Vacío («-») (QA 17/12)",
-        "image": "dev/q17-07-destino-zonos.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/r13-destino-arriba.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "DEV",
-      "owners": [
-        "DEV"
-      ]
+      "observacion": "Capital Federal: DEV ofrece una sola sucursal, «CENTRO POSTAL INTERNACIONAL»; el prototipo ofrece «CABA RETIRO (1001)». Buenos Aires: DEV ofrece Bahía Blanca, Campana, Colón, La Plata, Mar del Plata, Necochea, San Nicolás y San Pedro. Falta que DEV confirme la regla y los nombres."
     },
     {
       "num": "5.2",
@@ -1385,7 +1128,7 @@
       "figma": {
         "state": "ref",
         "text": "EMS Paquetería y Pequeño Paquete según el destino, el peso y la categoría, con «Hasta X kg»",
-        "image": "figma/g09-destino-16077-36396.png"
+        "image": "figma/g09b-destino-servicio-dev-1812-16077-36396.png"
       },
       "dev": {
         "state": "ok",
@@ -1393,67 +1136,43 @@
         "image": "dev/e17-destino-servicios.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Filtra bien, pero no muestra «Hasta X kg» (17/12)",
-        "image": "proto/r14-destino-servicio-aduana.jpg"
+        "state": "ok",
+        "text": "Filtra bien y suma «Hasta X kg» en cada servicio (publicado en Vercel, 18/12)",
+        "image": "proto/r14b-destino-servicio-entrega-error-vercel-1812.jpg"
       },
       "ref": "Figma, PM-09",
-      "ajustar": "Prototipo (sumar «Hasta X kg»)",
+      "ajustar": "—",
       "owners": [
-        "Prototipo"
-      ]
-    },
-    {
-      "num": "5.6",
-      "tab": "alta",
-      "group": "Destino",
-      "title": "Subtítulo del servicio",
-      "figma": {
-        "state": "ref",
-        "text": "«Disponibles según destino y peso declarado»",
-        "image": "figma/g09-destino-16077-36396.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "«Disponible…» (reunión 15/12)",
-        "image": "dev/e17-destino-servicios.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/r14-destino-servicio-aduana.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "DEV",
-      "owners": [
-        "DEV"
-      ]
+        "Coincide"
+      ],
+      "observacion": "El prototipo ya suma «Hasta X kg» en cada servicio, como Figma y DEV. Coincide en los tres."
     },
     {
       "num": "5.7",
       "tab": "alta",
       "group": "Destino",
-      "title": "Representación ante Aduana",
+      "title": "Casilla de Destino (sin título)",
       "figma": {
-        "state": "ref",
-        "text": "Casilla «Representación ante Aduana» con «Acepto que Correo Argentino me represente ante Aduana para la gestión de este envío.»; obligatoria",
-        "image": "figma/g09-destino-16077-36396.png"
+        "state": "ok",
+        "text": "Sin título: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío.» (16077:36396, 18/12)",
+        "image": "figma/g09b-destino-servicio-dev-1812-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Otra casilla: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío» (reunión 15/12)",
+        "state": "ok",
+        "text": "Mismo texto (reunión 15/12)",
         "image": "dev/e17-destino-servicios.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "(17/12)",
-        "image": "proto/r14-destino-servicio-aduana.jpg"
+        "text": "Mismo texto (publicado en Vercel, 18/12)",
+        "image": "proto/r14b-destino-servicio-entrega-error-vercel-1812.jpg"
       },
-      "ref": "Figma, D-23, D-39",
-      "ajustar": "DEV",
+      "ref": "Decisión del usuario del 18/12 (D-54): se usa el texto de DEV",
+      "ajustar": "—",
       "owners": [
-        "DEV"
-      ]
+        "Coincide"
+      ],
+      "observacion": "Se usa el texto de DEV, sin título: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío.». Coincide en los tres."
     },
     {
       "num": "5.8",
@@ -1511,54 +1230,56 @@
       "num": "5.10",
       "tab": "alta",
       "group": "Destino",
-      "title": "«Guardar» sin aceptar la representación (D-23)",
+      "title": "«Guardar» sin aceptar la casilla de Destino",
       "figma": {
-        "state": "ref",
-        "text": "Error Box: «Aceptá la representación ante Aduana para continuar.» (16371:39823)",
-        "image": "figma/f14-destino-error-representacion-16371-39823.png"
+        "state": "ok",
+        "text": "Error Box: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.» (16371:39823, 18/12)",
+        "image": "figma/f14b-destino-error-servicio-entrega-1812-16371-39823.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "«Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.»; además marca cada campo vacío (dev2 04/12)",
+        "state": "ok",
+        "text": "Mismo texto (dev2 04/12)",
         "image": "dev/e19-destino-validacion-error-box.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Igual a Figma",
-        "image": "proto/q05-destino-error-representacion.jpg"
+        "text": "Mismo texto (publicado en Vercel, 18/12)",
+        "image": "proto/r14b-destino-servicio-entrega-error-vercel-1812.jpg"
       },
-      "ref": "Figma, D-23",
-      "ajustar": "DEV (texto); a verificar si van los errores por campo (FV-12)",
+      "ref": "Decisión del usuario del 18/12 (D-54): se usa el texto de DEV",
+      "ajustar": "—",
       "owners": [
-        "DEV",
-        "Decidir"
-      ]
+        "Coincide"
+      ],
+      "observacion": "El error de esa casilla usa el texto de DEV: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.». Coincide en los tres."
     },
     {
       "num": "5.11",
       "tab": "alta",
       "group": "Destino",
-      "title": "Provincia / estado y Ciudad",
+      "title": "Provincia / estado y Ciudad (pendiente, alto impacto)",
       "figma": {
         "state": "ref",
         "text": "Campos de texto",
         "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50)",
+        "state": "ok",
+        "text": "Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50)",
         "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
-        "state": "ok",
+        "state": "diff",
         "text": "Campos de texto",
         "image": "proto/r13-destino-arriba.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "A decidir: listas (DEV) o texto (Figma)",
+      "ref": "Decisión del usuario del 18/12: se hace como DEV (listas)",
+      "ajustar": "Figma y prototipo (pasar a listas, como DEV). Pendiente de alto impacto: toca muchas pantallas; próxima tarea",
       "owners": [
-        "Decidir"
-      ]
+        "Prototipo",
+        "Figma"
+      ],
+      "observacion": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea."
     },
     {
       "num": "5.12",
@@ -1597,9 +1318,9 @@
         "image": "figma/g09-destino-16077-36396.png"
       },
       "dev": {
-        "state": "ok",
-        "text": "Apilado: país de destino, ciudad y dirección (QA 18/12; el 17/12 estaba en filas)",
-        "image": "dev/e-resumen-chevron-qa-1812.png"
+        "state": "diff",
+        "text": "En filas (QA 17/12)",
+        "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
         "state": "ok",
@@ -1607,36 +1328,11 @@
         "image": "proto/r13-destino-arriba.jpg"
       },
       "ref": "D-47",
-      "ajustar": "—",
+      "ajustar": "DEV (apilar etiqueta y valor)",
       "owners": [
-        "Coincide"
-      ]
-    },
-    {
-      "num": "5.14",
-      "tab": "alta",
-      "group": "Destino",
-      "title": "Lista abierta del código telefónico",
-      "figma": {
-        "state": "diff",
-        "text": "Las listas abiertas 11695:15767 y 11695:16324 muestran la opción «Seleccione»; el resto de Figma ya usa el label adentro (auditoría del 18/12)",
-        "image": "figma/g09-destino-16077-36396.png"
-      },
-      "dev": {
-        "state": "info",
-        "text": "Sin relevar",
-        "image": null
-      },
-      "proto": {
-        "state": "ok",
-        "text": "Sin opción vacía (18/12)",
-        "image": "proto/r13-destino-arriba.jpg"
-      },
-      "ref": "D-50",
-      "ajustar": "A decidir si Figma quita la opción «Seleccione»",
-      "owners": [
-        "Decidir"
-      ]
+        "DEV"
+      ],
+      "observacion": "En DEV, el resumen de Destino muestra cada dato y su valor en la misma fila (relevado el 17/12). Figma y el prototipo los apilan."
     },
     {
       "num": "6.1",
