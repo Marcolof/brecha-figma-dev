@@ -21,7 +21,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.3 | Valor inicial de los selects | Sin valor, el label hace de placeholder dentro del campo («País de destino», «Categoría de envío») y sube al enfocar o al elegir; la lista no tiene opción vacía. Regla para toda la web: selects, combobox «Hecho en» y código telefónico | ❌ «Seleccione» (dev2 04/12; QA 17/12 en Provincia / estado; QA 18/12 en Categoría de envío) | ✅ Label adentro y sin opción vacía (18/12, ya publicado en Vercel) | Figma, D-50 | **DEV** |
 | 1.4 | Rango geográfico de un país limítrofe | ✅ Igual a DEV (`11695:15088`, 18/12) | ✅ «Rango geográfico: Limítrofes», toda la línea en Regular gris; resumen «Países Limítrofes» (QA 18/12) | ✅ Igual a DEV (18/12) | WEB DEV (D-51) | — |
 | 1.5 | Resumen sin datos | «-» en Cantidad de artículos, Valor total y Peso total (`11695:15224`). Nota para Figma: esa misma pantalla muestra País «Francia», Rango «Países de Europa» y Categoría «Regalo» con los selects vacíos; es una inconsistencia de Figma y no se toma como referencia | ❌ País, Rango geográfico y Categoría de envío con «-» (✅). Cantidad de artículos «0», Valor total declarado «USD 0,00» y Peso total declarado «0,000 kg» (❌) (dev2 04/12; igual en QA 17 y 18/12) | ✅ «-» en las seis filas (18/12) | Figma | **DEV** (los tres totales) |
-| 1.6 | «Cantidad de artículos» | Cuenta unidades (3 artículos × 3 = 9) | Con un artículo de «Cant 2» el resumen mostraba 1, o sea contaba artículos (dev2 04/12 y demo del 15/12). En la reunión del 15/12 DEV dijo que lo estaba corrigiendo; no se volvió a ver | ✅ Cuenta unidades: con «Cant 2» muestra 2 | Figma; reunión con desarrollo del 15/12 (hallazgo 2.5) | **A verificar** en QA con un artículo de cantidad mayor a 1. Pendiente |
+| 1.6 | «Cantidad de artículos» | Suma de las unidades de todos los artículos del envío (3 artículos × 3 = 9) | ❌ Con un artículo de «Cant 2» el resumen mostraba 1, o sea contaba artículos (dev2 04/12 y demo del 15/12). En la reunión del 15/12 DEV dijo que lo estaba corrigiendo; no se volvió a ver en QA | ✅ Suma las unidades: con «Cant 2» muestra 2 | Definición del usuario (18/12): suma de unidades; Figma; reunión con desarrollo del 15/12 (hallazgo 2.5) | **DEV** (si ya lo corrigió, se cierra al verificarlo en QA) |
 | 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») (dev2 04/12) | ✅ | Figma | **DEV** |
 | 1.8 | Tarjeta: fila «Unidad de medida» | Sí | ❌ No (dev2 04/12) | ✅ Sí | Figma | **DEV** |
 | 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ✅ «Editar» y «Eliminar artículo» (17/12) | Figma, PM-16 | — (resuelto en el prototipo el 16/12) |
@@ -202,7 +202,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 
 | | DEV | Pedir a DEV | Prototipo | Figma | A decidir / verificar |
 |---|---|---|---|---|---|
-| Declaración sin fines y estados | 8 | — | 3 | 1 | 6 |
+| Declaración sin fines y estados | 9 | — | 3 | 1 | 5 |
 | Agregar artículo sin fines | — | 3 | — | — | — |
 | Paquete y panel de resumen | 5 | 1 | 2 | 1 | 2 |
 | Origen | 1 | 2 | 1 | — | 1 |
@@ -210,7 +210,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
-| **Total** | **29** | **14** | **13** | **4** | **18** |
+| **Total** | **30** | **14** | **13** | **4** | **17** |
 
 102 puntos de diseño (32 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 

@@ -169,25 +169,25 @@
       "title": "«Cantidad de artículos»",
       "figma": {
         "state": "ref",
-        "text": "Cuenta unidades (3 artículos × 3 = 9)",
+        "text": "Suma de las unidades de todos los artículos del envío (3 artículos × 3 = 9)",
         "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
       },
       "dev": {
-        "state": "info",
-        "text": "Con un artículo de «Cant 2» el resumen mostraba 1, o sea contaba artículos (dev2 04/12 y demo del 15/12). En la reunión del 15/12 DEV dijo que lo estaba corrigiendo; no se volvió a ver",
+        "state": "diff",
+        "text": "Con un artículo de «Cant 2» el resumen mostraba 1, o sea contaba artículos (dev2 04/12 y demo del 15/12). En la reunión del 15/12 DEV dijo que lo estaba corrigiendo; no se volvió a ver en QA",
         "image": "dev/e09-declaracion-con-articulo.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Cuenta unidades: con «Cant 2» muestra 2",
+        "text": "Suma las unidades: con «Cant 2» muestra 2",
         "image": "proto/p11-declaracion-con-articulo.jpg"
       },
-      "ref": "Figma; reunión con desarrollo del 15/12 (hallazgo 2.5)",
-      "ajustar": "A verificar en QA con un artículo de cantidad mayor a 1. Pendiente",
+      "ref": "Definición del usuario (18/12): suma de unidades; Figma; reunión con desarrollo del 15/12 (hallazgo 2.5)",
+      "ajustar": "DEV (si ya lo corrigió, se cierra al verificarlo en QA)",
       "owners": [
-        "Decidir"
+        "DEV"
       ],
-      "observacion": "Con un artículo de cantidad 2, Figma y el prototipo cuentan 2 unidades; DEV mostraba 1 (04/12). En la reunión del 15/12 DEV dijo que lo estaba corrigiendo. Queda pendiente de verificar en QA."
+      "observacion": "Definido: «Cantidad de artículos» es la suma de las unidades de todos los artículos del envío. Figma y el prototipo ya lo hacen (con un artículo de cantidad 2 muestran 2). DEV contaba artículos (mostraba 1) y tiene que cambiarlo."
     },
     {
       "num": "1.7",
