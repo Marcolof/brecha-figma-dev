@@ -76,7 +76,7 @@
       "proto": {
         "state": "ok",
         "text": "Oculto",
-        "image": "proto/p02-declaracion-vacia.jpg"
+        "image": "proto/p02c-declaracion-vacia-vercel-1812.jpg"
       },
       "ref": "D-01",
       "ajustar": "— (pendiente: verificar en DEV con el usuario consumidor final, que el 01/12 sí veía el tab)",
@@ -101,8 +101,8 @@
       },
       "proto": {
         "state": "ok",
-        "text": "Label adentro y sin opción vacía (18/12; todavía no publicado en Vercel)",
-        "image": "proto/p02b-declaracion-vacia-1812.jpg"
+        "text": "Label adentro y sin opción vacía (18/12, ya publicado en Vercel)",
+        "image": "proto/p02c-declaracion-vacia-vercel-1812.jpg"
       },
       "ref": "Figma, D-50",
       "ajustar": "DEV",
@@ -154,7 +154,7 @@
       "proto": {
         "state": "ok",
         "text": "«-» en las seis filas (18/12)",
-        "image": "proto/p02b-declaracion-vacia-1812.jpg"
+        "image": "proto/p02c-declaracion-vacia-vercel-1812.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV (los tres totales)",
@@ -350,25 +350,26 @@
       "group": "Declaración sin fines comerciales",
       "title": "Switch de fines comerciales",
       "figma": {
-        "state": "ref",
-        "text": "Versión 2",
+        "state": "ok",
+        "text": "Versión 2 (11695:15109); link «Información a tener en cuenta» en azul, 16 medium, con flecha",
         "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "ok",
-        "text": "",
+        "text": "Igual a Figma",
         "image": "dev/e02-declaracion-sin-masivo.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p02-declaracion-vacia.jpg"
+        "text": "Link en 16 medium con el azul de link de Figma; switch y link a 16 px (publicado en Vercel, 18/12)",
+        "image": "proto/p02c-declaracion-vacia-vercel-1812.jpg"
       },
       "ref": "Figma",
       "ajustar": "— (resuelto en DEV desde el 10/11)",
       "owners": [
         "Coincide"
-      ]
+      ],
+      "observacion": "El bloque del switch y el link «Información a tener en cuenta» se ven igual en los tres: link en azul, 16 medium, con flecha."
     },
     {
       "num": "1.14",
@@ -1049,6 +1050,33 @@
       "owners": [
         "Pedido"
       ]
+    },
+    {
+      "num": "3.10",
+      "tab": "alta",
+      "group": "Paquete",
+      "title": "Resumen › Paquete: decimales del peso",
+      "figma": {
+        "state": "diff",
+        "text": "Sin decimales: «Peso 12kg» y «Peso aforado 10kg» (11695:15955); el campo y la ayuda sí hablan de 3 decimales",
+        "image": "figma/g20-paquete-resumen-decimales-11695-15955.png"
+      },
+      "dev": {
+        "state": "ok",
+        "text": "«Peso 1,000 kg» (dev2 04/12)",
+        "image": "dev/e13-paquete-completo.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Tres decimales (D-17; informado por la sesión del prototipo el 18/12, sin captura con datos)",
+        "image": null
+      },
+      "ref": "D-17",
+      "ajustar": "Figma: mostrar tres decimales en el resumen",
+      "owners": [
+        "Figma"
+      ],
+      "observacion": "En el resumen de Paquete, Figma muestra el peso sin decimales («12kg»). DEV y el prototipo muestran tres decimales («1,000 kg»), como pide la regla del peso. Es Figma el que hay que ajustar."
     },
     {
       "num": "4.1",

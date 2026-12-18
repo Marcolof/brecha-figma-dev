@@ -18,7 +18,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 |---|---|---|---|---|---|---|
 | 1.1 | Modal «Información a tener en cuenta» al entrar | Se abre solo al elegir Internacional (`14469:65546`) | ✅ Se abre al entrar (dev2, 04/12) | ✅ Se abre | Figma | — (resuelto en DEV el 04/12) |
 | 1.2 | Tab «Masivo» | Oculto | ✅ Oculto con la cuenta empresa (dev2 04/12 y QA 17/12); el 01/12 se veía con el usuario consumidor final | ✅ Oculto | D-01 | — (pendiente: verificar en DEV con el usuario consumidor final, que el 01/12 sí veía el tab) |
-| 1.3 | Valor inicial de los selects | Sin valor, el label hace de placeholder dentro del campo («País de destino», «Categoría de envío») y sube al enfocar o al elegir; la lista no tiene opción vacía. Regla para toda la web: selects, combobox «Hecho en» y código telefónico | ❌ «Seleccione» (dev2 04/12; QA 17/12 en Provincia / estado; QA 18/12 en Categoría de envío) | ✅ Label adentro y sin opción vacía (18/12; todavía no publicado en Vercel) | Figma, D-50 | **DEV** |
+| 1.3 | Valor inicial de los selects | Sin valor, el label hace de placeholder dentro del campo («País de destino», «Categoría de envío») y sube al enfocar o al elegir; la lista no tiene opción vacía. Regla para toda la web: selects, combobox «Hecho en» y código telefónico | ❌ «Seleccione» (dev2 04/12; QA 17/12 en Provincia / estado; QA 18/12 en Categoría de envío) | ✅ Label adentro y sin opción vacía (18/12, ya publicado en Vercel) | Figma, D-50 | **DEV** |
 | 1.4 | Rango geográfico de un país limítrofe | ✅ Igual a DEV (`11695:15088`, 18/12) | ✅ «Rango geográfico: Limítrofes», toda la línea en Regular gris; resumen «Países Limítrofes» (QA 18/12) | ✅ Igual a DEV (18/12) | WEB DEV (D-51) | — |
 | 1.5 | Resumen sin datos | «-» en Cantidad de artículos, Valor total y Peso total (`11695:15224`). Nota para Figma: esa misma pantalla muestra País «Francia», Rango «Países de Europa» y Categoría «Regalo» con los selects vacíos; es una inconsistencia de Figma y no se toma como referencia | ❌ País, Rango geográfico y Categoría de envío con «-» (✅). Cantidad de artículos «0», Valor total declarado «USD 0,00» y Peso total declarado «0,000 kg» (❌) (dev2 04/12; igual en QA 17 y 18/12) | ✅ «-» en las seis filas (18/12) | Figma | **DEV** (los tres totales) |
 | 1.6 | «Cantidad de artículos» | Cuenta unidades (3 artículos × 3 = 9) | ❌ Cuenta artículos (dev2 04/12; en la reunión del 15/12 DEV dijo que lo está corrigiendo) | ✅ Cuenta unidades | Figma | **DEV** |
@@ -28,7 +28,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.10 | Error al seguir sin la declaración jurada | No hay pantalla de error en Figma | Recuadro rojo con ícono: «Debés aceptar la Declaración Jurada para continuar.» (dev2 01/12) | Recuadro rojo sin ícono: «Tenés que confirmar la declaración jurada.» (01/12) | FV v0.2 (Error Box); texto sin definir | **A decidir** el texto; después DEV o prototipo |
 | 1.11 | Categorías de envío | Regalo · Documento · Ayuda familiar | ✅ Regalo · Documento · Ayuda familiar | ✅ Igual, «Documento» en singular (17/12) | D-25, PM-17 | — |
 | 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ❌ Borde azul (17/12) | Figma | **Prototipo** |
-| 1.13 | Switch de fines comerciales | Versión 2 | ✅ | ✅ | Figma | — (resuelto en DEV desde el 10/11) |
+| 1.13 | Switch de fines comerciales | ✅ Versión 2 (`11695:15109`); link «Información a tener en cuenta» en azul, 16 medium, con flecha | ✅ Igual a Figma | ✅ Link en 16 medium con el azul de link de Figma; switch y link a 16 px (publicado en Vercel, 18/12) | Figma | — (resuelto en DEV desde el 10/11) |
 | 1.14 | Leyenda de la declaración | Termina en «…punto E.» | ✅ | ✅ | Figma | — (resuelto en DEV) |
 | 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37) | Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (`14469:65546`) | ❌ No lo tiene: el modal arranca en «También revisá y controlá aquí si:» (dev2 04/12; no se volvió a mirar en QA) | ✅ Igual a Figma | Figma, D-37 (solo sin fines comerciales) | **DEV** |
 | 1.22 | Activar «Envío con fines comerciales» con una cuenta empresa (D-27) | CUIT validado en ARCA: se activa. Sin validar: modal «Inscripción en ARCA requerida» (`11695:15657`). Consumidor final: modal «Cuenta con CUIT requerida» (`11695:15656`) | ✅ En QA (17/12) se activa con la cuenta empresa de prueba. El 04/12, en dev2, respondía 401 y volvía a la landing. No se probaron los modales de cuenta sin CUIT ni sin ARCA | ✅ «Validando CUIT en ARCA…» y después se activa o abre el modal | Figma, D-27 | — (pendiente: verificar en QA los modales de cuenta sin CUIT y sin ARCA) |
@@ -75,6 +75,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 3.7 | Ayuda del peso del paquete | «Hasta 3 decimales. Ej.: 3.200» | ❌ No (QA 17/12) | ✅ | Figma, D-17 | **DEV** |
 | 3.8 | Paquete con Zonos y sin fines (R-05) | No hay pantalla para este caso (sin artículos cargados) | Muestra «Peso Total de Artículos 0,000 kg» (QA 17/12) | No se volvió a capturar | Sin definir | **A decidir** qué muestra Paquete cuando el contenido se declara en Zonos |
 | 3.9 | Medidas máximas | Error: la suma de los lados no supera 105 cm y ningún lado supera 90 cm (`11695:15336`) | Sin referencia (en la reunión del 15/12 DEV habló de un largo máximo cercano a 1,05 m para EMS) | ✅ Mismo error y límites (17/12) | PM-34 | **Pedir a DEV** (PM-34) |
+| 3.10 | Resumen › Paquete: decimales del peso | ❌ Sin decimales: «Peso 12kg» y «Peso aforado 10kg» (`11695:15955`); el campo y la ayuda sí hablan de 3 decimales | ✅ «Peso 1,000 kg» (dev2 04/12) | ✅ Tres decimales (D-17; informado por la sesión del prototipo el 18/12, sin captura con datos) | D-17 | **Figma**: mostrar tres decimales en el resumen |
 
 ## 4. Paso 3 · Origen (`11695:15612`; con Remitente y Devolución, `11695:16283`)
 
@@ -196,15 +197,15 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 |---|---|---|---|---|---|
 | Declaración sin fines y estados | 9 | 1 | 3 | 1 | 5 |
 | Agregar artículo sin fines | — | 3 | — | — | — |
-| Paquete | 4 | 1 | 2 | — | 2 |
+| Paquete | 4 | 1 | 2 | 1 | 2 |
 | Origen | 2 | 3 | 1 | — | — |
 | Destino | 4 | 1 | 1 | — | 3 |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
-| **Total** | **30** | **17** | **13** | **3** | **16** |
+| **Total** | **30** | **17** | **13** | **4** | **16** |
 
-99 puntos de diseño (29 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+100 puntos de diseño (29 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 

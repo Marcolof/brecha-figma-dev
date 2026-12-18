@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T14:06:55.968Z",
+  "syncedAt": "2026-12-18T14:23:00.685Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -295,10 +295,12 @@
     "relevamiento-2026-12/figma/g17-gestionar-pago-sin-stepper-16833-57778.png",
     "relevamiento-2026-12/figma/g18-gestionar-factura-e-16833-58339.png",
     "relevamiento-2026-12/figma/g19-documento-sin-zonos-11695-15443.png",
+    "relevamiento-2026-12/figma/g20-paquete-resumen-decimales-11695-15955.png",
     "relevamiento-2026-12/observaciones-breves.json",
     "relevamiento-2026-12/proto/p01-declaracion-al-entrar-modal.jpg",
     "relevamiento-2026-12/proto/p02-declaracion-vacia.jpg",
     "relevamiento-2026-12/proto/p02b-declaracion-vacia-1812.jpg",
+    "relevamiento-2026-12/proto/p02c-declaracion-vacia-vercel-1812.jpg",
     "relevamiento-2026-12/proto/p03-pais-y-categoria.jpg",
     "relevamiento-2026-12/proto/p04-articulo-paso1-inicial.jpg",
     "relevamiento-2026-12/proto/p05-articulo-sugerencias.jpg",
