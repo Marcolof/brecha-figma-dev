@@ -143,21 +143,21 @@
       "title": "Resumen sin datos",
       "figma": {
         "state": "ref",
-        "text": "«-»",
+        "text": "«-» en Cantidad de artículos, Valor total y Peso total (11695:15224). Nota para Figma: esa misma pantalla muestra País «Francia», Rango «Países de Europa» y Categoría «Regalo» con los selects vacíos; es una inconsistencia de Figma y no se toma como referencia",
         "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«0», «USD 0,00», «0,000 kg» (dev2 04/12; igual en QA el 17/12)",
-        "image": "dev/q17-04-confines-espana-check-arca.jpg"
+        "text": "País, Rango geográfico y Categoría de envío con «-» (✅). Cantidad de artículos «0», Valor total declarado «USD 0,00» y Peso total declarado «0,000 kg» (❌) (dev2 04/12; igual en QA 17 y 18/12)",
+        "image": "dev/e15-resumen-vacio-qa-1812.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/r04-decl-uruguay-sin-zonos.jpg"
+        "text": "«-» en las seis filas (18/12)",
+        "image": "proto/p02b-declaracion-vacia-1812.jpg"
       },
       "ref": "Figma",
-      "ajustar": "DEV",
+      "ajustar": "DEV (los tres totales)",
       "owners": [
         "DEV"
       ]
@@ -696,7 +696,7 @@
       },
       "dev": {
         "state": "diff",
-        "text": "Regalo: «Cantidad de artículos 0», «Valor total declarado USD 0,00», «Peso total declarado 0,000 kg». Documento: «Cantidad de documentos 0» y los mismos ceros (QA 17/12)",
+        "text": "Regalo: «Cantidad de artículos 0», «Valor total declarado USD 0,00», «Peso total declarado 0,000 kg». Documento: «Cantidad de documentos 0» y los mismos ceros (QA 17/12; mismo origen que 1.5)",
         "image": "dev/q17-01-decl-espana-regalo-zonos.jpg"
       },
       "proto": {
