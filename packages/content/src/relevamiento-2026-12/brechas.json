@@ -1,7 +1,7 @@
 {
   "title": "Brechas Figma · web DEV · prototipo",
   "scope": "Envío internacional sin y con fines comerciales",
-  "surveyed": "2026-12-17",
+  "surveyed": "2026-12-18",
   "tabs": [
     {
       "id": "alta",
@@ -25,8 +25,8 @@
     }
   ],
   "notes": [
-    "Relevado el 01/12 y actualizado el 04/12 y el 17/12. DEV: dev2 (01 y 04/12) y ambiente QA (17/12, cuenta empresa de prueba). Cada punto dice de qué ambiente y fecha es la evidencia; algunos citan la reunión con DEV/QA del 15/12.",
-    "Referencia (D-34): 1) Figma v2.0, 2) definiciones acordadas D-01…D-48 y PM-xx, 3) prototipo, 4) DEV. Si ninguna fuente define el punto: a decidir.",
+    "Relevado el 01/12 y actualizado el 04/12, el 17/12 y el 18/12. DEV: dev2 (01 y 04/12) y ambiente QA (17 y 18/12, cuenta empresa de prueba). Cada punto dice de qué ambiente y fecha es la evidencia; algunos citan la reunión con DEV/QA del 15/12.",
+    "Referencia (D-34): 1) Figma v2.0, 2) definiciones acordadas D-01…D-51 y PM-xx, 3) prototipo, 4) DEV. Excepción: el rango de limítrofes (1.4) toma la web DEV (D-51). Si ninguna fuente define el punto: a decidir.",
     "«Pedir a DEV» marca definiciones de UX tomadas desde el 15/12 que DEV todavía no tiene. No son errores de DEV: son pedidos nuevos.",
     "En las capturas de QA se difuminan el remitente, los destinatarios y los datos del detalle del envío; en Origen se ocultan el nombre y la dirección de la cuenta. En QA no se guardó, pagó ni finalizó nada.",
     "Responsive: la brecha compara escritorio. El prototipo se alineó con Figma responsive v1.9 (D-36, 03/12); por decisión del usuario quedaron sin alinear la botonera de Paquete y Origen, el visor PDF, los botones del modal Arrepentimiento e «Ingresar un cupón» en Mercado Pago."
@@ -91,24 +91,23 @@
       "title": "Valor inicial de los selects",
       "figma": {
         "state": "ref",
-        "text": "Placeholder «País de destino» / «Categoría de envío»",
+        "text": "Sin valor, el label hace de placeholder dentro del campo («País de destino», «Categoría de envío») y sube al enfocar o al elegir; la lista no tiene opción vacía. Regla para toda la web: selects, combobox «Hecho en» y código telefónico",
         "image": "figma/g06-decl-vacia-11695-15224.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Seleccione» (dev2 04/12; en QA el 17/12 sigue en Provincia / estado)",
-        "image": "dev/e02-declaracion-sin-masivo.jpg"
+        "text": "«Seleccione» (dev2 04/12; QA 17/12 en Provincia / estado; QA 18/12 en Categoría de envío)",
+        "image": "dev/e15-resumen-vacio-qa-1812.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "«-» (17/12)",
-        "image": "proto/p02-declaracion-vacia.jpg"
+        "state": "ok",
+        "text": "Label adentro y sin opción vacía (18/12; todavía no publicado en Vercel)",
+        "image": "proto/p02b-declaracion-vacia-1812.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV y prototipo",
+      "ref": "Figma, D-50",
+      "ajustar": "DEV",
       "owners": [
-        "DEV",
-        "Prototipo"
+        "DEV"
       ]
     },
     {
@@ -117,24 +116,24 @@
       "group": "Declaración sin fines comerciales",
       "title": "Rango geográfico de un país limítrofe",
       "figma": {
-        "state": "ref",
-        "text": "«Rango geográfico: País limítrofe»",
-        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
+        "state": "ok",
+        "text": "Igual a DEV (11695:15088, 18/12)",
+        "image": "figma/g05b-decl-uruguay-dev-1812-11695-15088.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "«Limítrofes» en el formulario y «Países Limítrofes» en el resumen (dev2 04/12)",
-        "image": "dev/e03-pais-uruguay.jpg"
+        "state": "ok",
+        "text": "«Rango geográfico: Limítrofes», toda la línea en Regular gris; resumen «Países Limítrofes» (QA 18/12)",
+        "image": "dev/e03b-pais-uruguay-qa-1812.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "«País limítrofe» (17/12)",
-        "image": "proto/r04-decl-uruguay-sin-zonos.jpg"
+        "text": "Igual a DEV (18/12)",
+        "image": "proto/r04b-decl-uruguay-1812.jpg"
       },
-      "ref": "D-10",
-      "ajustar": "DEV",
+      "ref": "WEB DEV (D-51)",
+      "ajustar": "—",
       "owners": [
-        "DEV"
+        "Coincide"
       ]
     },
     {
@@ -1480,7 +1479,7 @@
       },
       "dev": {
         "state": "diff",
-        "text": "Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad",
+        "text": "Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50)",
         "image": "dev/q17-07-destino-zonos.jpg"
       },
       "proto": {
@@ -1544,6 +1543,32 @@
       "ajustar": "Pedir a DEV (D-47)",
       "owners": [
         "Pedido"
+      ]
+    },
+    {
+      "num": "5.14",
+      "tab": "alta",
+      "group": "Destino",
+      "title": "Lista abierta del código telefónico",
+      "figma": {
+        "state": "diff",
+        "text": "Las listas abiertas 11695:15767 y 11695:16324 muestran la opción «Seleccione»; el resto de Figma ya usa el label adentro (auditoría del 18/12)",
+        "image": "figma/g09-destino-16077-36396.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "Sin relevar",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Sin opción vacía (18/12)",
+        "image": "proto/r13-destino-arriba.jpg"
+      },
+      "ref": "D-50",
+      "ajustar": "A decidir si Figma quita la opción «Seleccione»",
+      "owners": [
+        "Decidir"
       ]
     },
     {

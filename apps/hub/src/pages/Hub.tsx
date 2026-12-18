@@ -20,7 +20,7 @@ export default function Hub() {
       to: '/brechas/alta',
       icon: 'diff',
       title: 'Brechas Figma · web DEV · prototipo',
-      description: `${brechas.items.length} puntos del envío internacional sin y con fines comerciales: alta, Mis envíos y Gestionar. Relevado el 01/12/2026 y actualizado el 04/12 y el 17/12/2026 (QA).`,
+      description: `${brechas.items.length} puntos del envío internacional sin y con fines comerciales: alta, Mis envíos y Gestionar. Relevado el 01/12/2026 y actualizado el 04/12, el 17/12 y el 18/12/2026 (QA).`,
       status: 'Vigente',
     },
     {

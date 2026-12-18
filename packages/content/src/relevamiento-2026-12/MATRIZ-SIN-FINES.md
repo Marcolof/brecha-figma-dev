@@ -6,7 +6,7 @@
 - **Web DEV:** `/internacional`. Capturas en `dev/`: d01–d23 (dev2, 01/12, consumidor final), e01–e21 (dev2, 04/12, empresa con CUIT) y q17-01–q17-19 (**ambiente QA, 17/12**, cuenta empresa de prueba). Algunos puntos citan la reunión con DEV/QA del 15/12. Cada celda dice de qué ambiente y fecha es la evidencia: lo que QA no mostró el 17/12 sigue con lo visto en dev2. En QA no se guardó, no se pagó, no se creó rótulo, no se usó Arrepentimiento ni se finalizó ninguna factura.
 - **Datos personales:** en las capturas se difuminan el remitente, los destinatarios de Mis envíos y los datos del modal de detalle. En Origen se ocultan el nombre y la dirección de la cuenta.
 - **Prototipo:** `expo-envio-internacional-v2.vercel.app/internacional` (commit `e78d04e`). Capturas en `proto/`: p01–p34 y q01–q05 (01–04/12), r01–r25 (17/12).
-- **Referencia** (orden del proyecto desde D-34): 1) Figma v2.0, 2) definiciones acordadas D-01…D-48 y PM-xx (ALINEACION-FIGMA-PROTO.md §6 y §7), 3) prototipo, 4) DEV. Si ninguna fuente define el punto: **A decidir**.
+- **Referencia** (orden del proyecto desde D-34): 1) Figma v2.0, 2) definiciones acordadas D-01…D-51 y PM-xx (ALINEACION-FIGMA-PROTO.md §6 y §7), 3) prototipo, 4) DEV. Excepción: en el rango de limítrofes (1.4) manda la web DEV por decisión del usuario (D-51, 18/12). Si ninguna fuente define el punto: **A decidir**.
 - **Pedir a DEV:** definiciones de UX tomadas desde el 15/12 que DEV todavía no tiene (D-39 título de Origen, D-40, D-41, D-42, D-43, D-46, D-47, D-48, PM-06, PM-11, PM-13, PM-14, PM-20, PM-21, PM-26, PM-27, PM-34). No son errores de DEV: son pedidos nuevos.
 - **Responsive:** esta matriz compara escritorio. El prototipo se alineó con Figma responsive v1.9 (D-36, 03/12). Por decisión del usuario quedaron sin alinear: la botonera de Paquete y Origen (no entra en 375 px), el visor PDF (más ancho que la pantalla), los botones del modal Arrepentimiento (siguen lado a lado) e «Ingresar un cupón» en Mercado Pago.
 
@@ -18,8 +18,8 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 |---|---|---|---|---|---|---|
 | 1.1 | Modal «Información a tener en cuenta» al entrar | Se abre solo al elegir Internacional (`14469:65546`) | ✅ Se abre al entrar (dev2, 04/12) | ✅ Se abre | Figma | — (resuelto en DEV el 04/12) |
 | 1.2 | Tab «Masivo» | Oculto | ✅ Oculto con la cuenta empresa (dev2 04/12 y QA 17/12); el 01/12 se veía con el usuario consumidor final | ✅ Oculto | D-01 | — (pendiente: verificar en DEV con el usuario consumidor final, que el 01/12 sí veía el tab) |
-| 1.3 | Valor inicial de los selects | Placeholder «País de destino» / «Categoría de envío» | ❌ «Seleccione» (dev2 04/12; en QA el 17/12 sigue en Provincia / estado) | ❌ «-» (17/12) | Figma | **DEV y prototipo** |
-| 1.4 | Rango geográfico de un país limítrofe | «Rango geográfico: País limítrofe» | ❌ «Limítrofes» en el formulario y «Países Limítrofes» en el resumen (dev2 04/12) | ✅ «País limítrofe» (17/12) | D-10 | **DEV** |
+| 1.3 | Valor inicial de los selects | Sin valor, el label hace de placeholder dentro del campo («País de destino», «Categoría de envío») y sube al enfocar o al elegir; la lista no tiene opción vacía. Regla para toda la web: selects, combobox «Hecho en» y código telefónico | ❌ «Seleccione» (dev2 04/12; QA 17/12 en Provincia / estado; QA 18/12 en Categoría de envío) | ✅ Label adentro y sin opción vacía (18/12; todavía no publicado en Vercel) | Figma, D-50 | **DEV** |
+| 1.4 | Rango geográfico de un país limítrofe | ✅ Igual a DEV (`11695:15088`, 18/12) | ✅ «Rango geográfico: Limítrofes», toda la línea en Regular gris; resumen «Países Limítrofes» (QA 18/12) | ✅ Igual a DEV (18/12) | WEB DEV (D-51) | — |
 | 1.5 | Resumen sin datos | «-» | ❌ «0», «USD 0,00», «0,000 kg» (dev2 04/12; igual en QA el 17/12) | ✅ | Figma | **DEV** |
 | 1.6 | «Cantidad de artículos» | Cuenta unidades (3 artículos × 3 = 9) | ❌ Cuenta artículos (dev2 04/12; en la reunión del 15/12 DEV dijo que lo está corrigiendo) | ✅ Cuenta unidades | Figma | **DEV** |
 | 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») (dev2 04/12) | ✅ | Figma | **DEV** |
@@ -101,9 +101,10 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 5.8 | Resumen › Destino: datos | País de destino, Ciudad, Dirección | ✅ Sin «Servicio postal» (QA 17/12) | ✅ | Figma | — (resuelto en DEV) |
 | 5.9 | «N.º de orden» y datos de ejemplo precargados | No | ✅ | ✅ | Figma | — (resuelto en DEV) |
 | 5.10 | «Guardar» sin aceptar la representación (D-23) | Error Box: «Aceptá la representación ante Aduana para continuar.» (`16371:39823`) | ❌ «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.»; además marca cada campo vacío (dev2 04/12) | ✅ Igual a Figma | Figma, D-23 | **DEV** (texto); **a verificar** si van los errores por campo (FV-12) |
-| 5.11 | Provincia / estado y Ciudad | Campos de texto | ❌ Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad | ✅ Campos de texto | Figma | **A decidir**: listas (DEV) o texto (Figma) |
+| 5.11 | Provincia / estado y Ciudad | Campos de texto | ❌ Lista «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50) | ✅ Campos de texto | Figma | **A decidir**: listas (DEV) o texto (Figma) |
 | 5.12 | Un solo «Guardar» | «Guardar» en el resumen y «Atrás» en el pie | ✅ (QA 17/12) | ✅ (17/12) | D-39 | — |
 | 5.13 | Resumen › Destino: formato | Etiqueta arriba y valor abajo, como Origen (`5638:15681`) | ❌ En filas (QA 17/12) | ✅ Apilado (17/12) | D-47 | **Pedir a DEV** (D-47) |
+| 5.14 | Lista abierta del código telefónico | ❌ Las listas abiertas `11695:15767` y `11695:16324` muestran la opción «Seleccione»; el resto de Figma ya usa el label adentro (auditoría del 18/12) | Sin relevar | ✅ Sin opción vacía (18/12) | D-50 | **A decidir** si Figma quita la opción «Seleccione» |
 
 ## 6. Mis envíos (`16833:55627`)
 
@@ -193,17 +194,17 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 
 | | DEV | Pedir a DEV | Prototipo | Figma | A decidir / verificar |
 |---|---|---|---|---|---|
-| Declaración sin fines y estados | 10 | 1 | 4 | 1 | 5 |
+| Declaración sin fines y estados | 9 | 1 | 3 | 1 | 5 |
 | Agregar artículo sin fines | — | 3 | — | — | — |
 | Paquete | 4 | 1 | 2 | — | 2 |
 | Origen | 2 | 3 | 1 | — | — |
-| Destino | 4 | 1 | 1 | — | 2 |
+| Destino | 4 | 1 | 1 | — | 3 |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
-| **Total** | **31** | **17** | **14** | **3** | **15** |
+| **Total** | **30** | **17** | **13** | **3** | **16** |
 
-98 puntos de diseño (28 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+99 puntos de diseño (29 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 
