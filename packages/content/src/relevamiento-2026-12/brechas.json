@@ -1578,24 +1578,25 @@
       "title": "Pago: desglose (M-04)",
       "figma": {
         "state": "ref",
-        "text": "Servicio, Derechos de exportación, Tasa de gestión, Costo de no representación, IVA «No aplica», Subtotal y «Cotización USD BNA del…» (16833:57778)",
-        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
+        "text": "Servicio, Derechos de exportación «Exento», Tasa de gestión, Costo de no representación, IVA «No aplica», Subtotal y «Cotización USD BNA del…» (16833:57778)",
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Sin «Costo de no representación» ni la cotización del dólar (QA 17/12)",
-        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+        "text": "Sin «Costo de no representación» ni la cotización del dólar; Derechos de exportación «$ 0,00» en vez de «Exento» (QA 17/12; igual el 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "(17/12)",
-        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
+        "text": "Igual a Figma (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
       },
       "ref": "Figma, D-28, PM-12",
       "ajustar": "DEV",
       "owners": [
         "DEV"
-      ]
+      ],
+      "observacion": "En DEV el desglose del pago no tiene «Costo de no representación» ni la cotización del dólar, y muestra Derechos de exportación «$ 0,00» en vez de «Exento». Figma y el prototipo coinciden."
     },
     {
       "num": "7.5",
@@ -1630,25 +1631,26 @@
       "title": "Resumen lateral: destino",
       "figma": {
         "state": "ref",
-        "text": "«Dirección de destino» con la dirección completa",
-        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
+        "text": "«Dirección de destino» con la dirección completa (16833:57778)",
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Destino» con país y ciudad (QA 17/12)",
-        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+        "text": "«Destino» con país y ciudad (QA 17/12; igual el 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
       },
       "proto": {
         "state": "diff",
-        "text": "«Destino» con país y ciudad (17/12)",
-        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
+        "text": "«Destino» con país y ciudad (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
       },
       "ref": "Figma",
       "ajustar": "DEV y prototipo",
       "owners": [
         "DEV",
         "Prototipo"
-      ]
+      ],
+      "observacion": "En el resumen lateral, Figma muestra «Dirección de destino» con la dirección completa. DEV y el prototipo muestran «Destino» con país y ciudad."
     },
     {
       "num": "7.7",
@@ -1736,23 +1738,24 @@
       "figma": {
         "state": "ref",
         "text": "Título «Realizá tu pago», sin stepper (16833:57778)",
-        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Un único nodo «Pago» sobre una línea (QA 17/12)",
-        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+        "text": "Un único nodo «Pago» sobre una línea (QA 17/12; igual el 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Sin stepper (17/12)",
-        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
+        "text": "Sin stepper (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
       },
-      "ref": "D-38",
+      "ref": "D-38: con un solo paso no hay stepper",
       "ajustar": "DEV",
       "owners": [
         "DEV"
-      ]
+      ],
+      "observacion": "Sin Zonos hay un solo paso (Pago), y con un solo paso no va stepper. DEV muestra un único punto «Pago» sobre una línea; Figma y el prototipo no muestran stepper."
     },
     {
       "num": "7.11",
@@ -1766,8 +1769,8 @@
       },
       "dev": {
         "state": "diff",
-        "text": "Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12)",
-        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+        "text": "Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12; igual el 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
       },
       "proto": {
         "state": "info",
@@ -1779,7 +1782,8 @@
       "owners": [
         "DEV",
         "Decidir"
-      ]
+      ],
+      "observacion": "En un envío Documento, DEV muestra la categoría «Documentos» en plural y «Artículos 3 unidades». Falta definir si el resumen dice «Artículos» o «Documentos»."
     },
     {
       "num": "7.12",
@@ -1788,24 +1792,25 @@
       "title": "Encabezado",
       "figma": {
         "state": "ref",
-        "text": "«Gestionar envío» y, si existe, el N.º de seguimiento; «Volver a mis envíos» debajo; sin Destinatario, Destino ni Estado",
-        "image": "figma/g16-pago-cotizacion-15989-46334.png"
+        "text": "«Gestionar envío» y debajo «Volver a mis envíos»; sin Destinatario, Destino ni Estado (16833:57778)",
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Volver a mis envíos» arriba del título y repite Destinatario, Destino y Estado (QA 17/12)",
-        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+        "text": "«Volver a mis envíos» arriba del título y debajo un resumen con Destinatario, Destino y Estado (QA 17/12; igual el 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "(17/12)",
-        "image": "proto/r23-gestionar-factura-e.jpg"
+        "text": "Igual a Figma (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
       },
       "ref": "PM-13",
       "ajustar": "Pedir a DEV (PM-13; desarrollo pidió el texto)",
       "owners": [
         "Pedido"
-      ]
+      ],
+      "observacion": "DEV pone «Volver a mis envíos» arriba del título y agrega debajo un resumen con Destinatario, Destino y Estado, que no va. Figma y el prototipo muestran solo el título y debajo «Volver a mis envíos»."
     },
     {
       "num": "7.13",
@@ -1840,24 +1845,79 @@
       "title": "Pago sin «Ítems cotizados» (M-03)",
       "figma": {
         "state": "ref",
-        "text": "Sin el rótulo",
-        "image": "figma/g17-gestionar-pago-sin-stepper-16833-57778.png"
+        "text": "Sin el rótulo (16833:57778)",
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
       },
       "dev": {
         "state": "diff",
-        "text": "«Ítems cotizados: 4» (QA 17/12)",
-        "image": "dev/q17-13-gestionar-pago-pendiente.jpg"
+        "text": "«Ítems cotizados: 4» (QA 17/12; igual el 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "(17/12)",
-        "image": "proto/r22-gestionar-pago-sin-zonos.jpg"
+        "text": "Sin el rótulo (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
       },
       "ref": "D-43",
       "ajustar": "Pedir a DEV (D-43)",
       "owners": [
         "Pedido"
-      ]
+      ],
+      "observacion": "DEV muestra «Ítems cotizados: 4» arriba de la tabla. Figma y el prototipo no lo muestran."
+    },
+    {
+      "num": "7.15",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Pago: «Peso (volumétrico)» en la tabla",
+      "figma": {
+        "state": "ref",
+        "text": "«-» (16833:57778)",
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
+      },
+      "dev": {
+        "state": "info",
+        "text": "Muestra el valor: «0,167 kg» con un paquete de 10 × 10 × 10 cm (QA 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
+      },
+      "proto": {
+        "state": "info",
+        "text": "«-» (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
+      },
+      "ref": "Figma; relacionado con el peso aforado (3.1, se sigue a DEV)",
+      "ajustar": "A decidir si la tabla muestra el peso volumétrico",
+      "owners": [
+        "Decidir"
+      ],
+      "observacion": "En la tabla del pago, DEV muestra el peso volumétrico (0,167 kg). Figma y el prototipo muestran «-». Como en el alta se siguió a DEV con el peso aforado, falta decidir qué se muestra acá."
+    },
+    {
+      "num": "7.16",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Pago: ubicación de «Precio total»",
+      "figma": {
+        "state": "ref",
+        "text": "Debajo del desglose, alineado a la derecha, con «Pagar» a la derecha (16833:57778)",
+        "image": "figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "A la izquierda, debajo de «Seleccioná un medio de pago», lejos del desglose (QA 18/12)",
+        "image": "dev/q18-10-gestionar-pago-sin-zonos-documento.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual a Figma (publicado en Vercel, 18/12)",
+        "image": "proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ],
+      "observacion": "En DEV, «Precio total» queda a la izquierda, lejos del desglose. En Figma y el prototipo va debajo del desglose, alineado a la derecha, junto a «Pagar»."
     },
     {
       "num": "9.1",

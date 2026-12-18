@@ -123,17 +123,19 @@ DEV: implementado en QA (17/12). Se compara con Figma v2.0 y con las definicione
 | 7.1 | Indicador de pasos con Zonos (Tributos · Pago) | ❌ Stepper segmentado «Tributos · 2 Pago»: al primer paso le falta el «1» (`16279:39722`, 04/12; no se volvió a mirar en v2.0) | No se vio en QA el 17/12 | Stepper segmentado «1 Tributos · 2 Pago» (01/12) | D-32 | **Figma**: sumar el «1» a «Tributos» (detalle) |
 | 7.2 | Error «El ID de declaración es incorrecto» | ❌ Dice «iconrrecto» (`16279:39788`, 04/12) | No se vio en QA | Texto corregido (G-14) | G-14 | **Figma**: corregir el tipeo |
 | 7.3 | Tributos: tabla y acordeón «¿Cómo declaro en Zonos?» | Tabla «Datos para declarar en Zonos» y debajo el acordeón, cerrado por defecto (`16235:36801`) | ❌ Acordeón abierto por defecto, arriba de la tabla (QA 17/12, envío con fines) | ❌ Tabla arriba y acordeón abierto por defecto (17/12) | Figma | **DEV y prototipo** (acordeón cerrado por defecto) |
-| 7.4 | Pago: desglose (M-04) | Servicio, Derechos de exportación, Tasa de gestión, Costo de no representación, IVA «No aplica», Subtotal y «Cotización USD BNA del…» (`16833:57778`) | ❌ Sin «Costo de no representación» ni la cotización del dólar (QA 17/12) | ✅ (17/12) | Figma, D-28, PM-12 | **DEV** |
+| 7.4 | Pago: desglose (M-04) | Servicio, Derechos de exportación «Exento», Tasa de gestión, Costo de no representación, IVA «No aplica», Subtotal y «Cotización USD BNA del…» (`16833:57778`) | ❌ Sin «Costo de no representación» ni la cotización del dólar; Derechos de exportación «$ 0,00» en vez de «Exento» (QA 17/12; igual el 18/12) | ✅ Igual a Figma (publicado en Vercel, 18/12) | Figma, D-28, PM-12 | **DEV** |
 | 7.5 | Pagado: medio de pago | Visible y deshabilitado («Mercado Pago» en gris, `15989:46334`) | No se vio en QA | ❌ Lo oculta (17/12, G-11) | Figma, D-35 | **A decidir**: ocultarlo (G-11) o mostrarlo deshabilitado (Figma) |
-| 7.6 | Resumen lateral: destino | «Dirección de destino» con la dirección completa | ❌ «Destino» con país y ciudad (QA 17/12) | ❌ «Destino» con país y ciudad (17/12) | Figma | **DEV y prototipo** |
+| 7.6 | Resumen lateral: destino | «Dirección de destino» con la dirección completa (`16833:57778`) | ❌ «Destino» con país y ciudad (QA 17/12; igual el 18/12) | ❌ «Destino» con país y ciudad (publicado en Vercel, 18/12) | Figma | **DEV y prototipo** |
 | 7.7 | Éxito · envío listo | «Tu envío está listo para llevar a la sucursal», resumen, «Crear rótulo» y «Volver a Mis envíos» | ✅ «El Éxito es el del Figma» (reunión 15/12, no se recorrió en QA) | ✅ | Figma, D-03, D-04 | — |
 | 7.8 | Verificación de seguridad y Mercado Pago | Modal hCaptcha y réplica de Mercado Pago | No se recorrió (no se paga en QA) | Réplica presente (no se recorrió: no se completan verificaciones de seguridad) | Figma | — |
 | 7.9 | ID caducado, pago conservado y error al confirmar (D-08, D-09, D-16, D-35) | Pantallas `16279:39821`, `16279:40246`, `16279:40207` | No se vio en QA | Implementados según el registro del prototipo (no se verificaron en pantalla) | D-08, D-09, D-16, D-35 | **A verificar** |
-| 7.10 | Sin Zonos: solo Pago, sin stepper | Título «Realizá tu pago», sin stepper (`16833:57778`) | ❌ Un único nodo «Pago» sobre una línea (QA 17/12) | ✅ Sin stepper (17/12) | D-38 | **DEV** |
-| 7.11 | Resumen de un envío Documento (M-05) | No hay pantalla de Gestionar para Documento | ❌ Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12) | No se volvió a capturar | PM-17 | **DEV** («Documento» en singular); **A decidir** si el resumen dice «Artículos» o «Documentos» |
-| 7.12 | Encabezado | «Gestionar envío» y, si existe, el N.º de seguimiento; «Volver a mis envíos» debajo; sin Destinatario, Destino ni Estado | ❌ «Volver a mis envíos» arriba del título y repite Destinatario, Destino y Estado (QA 17/12) | ✅ (17/12) | PM-13 | **Pedir a DEV** (PM-13; desarrollo pidió el texto) |
+| 7.10 | Sin Zonos: solo Pago, sin stepper | Título «Realizá tu pago», sin stepper (`16833:57778`) | ❌ Un único nodo «Pago» sobre una línea (QA 17/12; igual el 18/12) | ✅ Sin stepper (publicado en Vercel, 18/12) | D-38: con un solo paso no hay stepper | **DEV** |
+| 7.11 | Resumen de un envío Documento (M-05) | No hay pantalla de Gestionar para Documento | ❌ Categoría «Documentos» (plural) y «Artículos 3 unidades · USD 4,62» (QA 17/12; igual el 18/12) | No se volvió a capturar | PM-17 | **DEV** («Documento» en singular); **A decidir** si el resumen dice «Artículos» o «Documentos» |
+| 7.12 | Encabezado | «Gestionar envío» y debajo «Volver a mis envíos»; sin Destinatario, Destino ni Estado (`16833:57778`) | ❌ «Volver a mis envíos» arriba del título y debajo un resumen con Destinatario, Destino y Estado (QA 17/12; igual el 18/12) | ✅ Igual a Figma (publicado en Vercel, 18/12) | PM-13 | **Pedir a DEV** (PM-13; desarrollo pidió el texto) |
 | 7.13 | Espera «Validando factura E» (M-02) | «Gestionar envío», «Validando tu factura E con ARCA · Puede tardar unos segundos», sin botones (`16930:59839`); variante «tarda más de lo normal» con «Ir a Mis envíos» | ❌ Título «Gestionar», «Validando Factura E con ARCA…», texto y botones «Volver a Mis envíos» / «Actualizar estado» (QA 17/12) | En el panel de la maqueta (no se capturó) | PM-11 | **Pedir a DEV** (PM-11) |
-| 7.14 | Pago sin «Ítems cotizados» (M-03) | Sin el rótulo | ❌ «Ítems cotizados: 4» (QA 17/12) | ✅ (17/12) | D-43 | **Pedir a DEV** (D-43) |
+| 7.14 | Pago sin «Ítems cotizados» (M-03) | Sin el rótulo (`16833:57778`) | ❌ «Ítems cotizados: 4» (QA 17/12; igual el 18/12) | ✅ Sin el rótulo (publicado en Vercel, 18/12) | D-43 | **Pedir a DEV** (D-43) |
+| 7.15 | Pago: «Peso (volumétrico)» en la tabla | «-» (`16833:57778`) | Muestra el valor: «0,167 kg» con un paquete de 10 × 10 × 10 cm (QA 18/12) | «-» (publicado en Vercel, 18/12) | Figma; relacionado con el peso aforado (3.1, se sigue a DEV) | **A decidir** si la tabla muestra el peso volumétrico |
+| 7.16 | Pago: ubicación de «Precio total» | Debajo del desglose, alineado a la derecha, con «Pagar» a la derecha (`16833:57778`) | ❌ A la izquierda, debajo de «Seleccioná un medio de pago», lejos del desglose (QA 18/12) | ✅ Igual a Figma (publicado en Vercel, 18/12) | Figma | **DEV** |
 
 ## 9. Alta y Gestionar con fines comerciales
 
@@ -207,11 +209,11 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Origen | 2 | 2 | — | — | 2 |
 | Destino | — | — | 1 | 1 | — |
 | Mis envíos | — | 3 | — | — | 1 |
-| Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
+| Gestionar sin fines | 6 | 3 | 2 | 2 | 4 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **22** | **12** | **7** | **3** | **9** |
+| **Total** | **23** | **12** | **7** | **3** | **10** |
 
-90 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+92 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 

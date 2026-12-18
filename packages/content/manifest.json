@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T18:11:29.911Z",
+  "syncedAt": "2026-12-18T18:42:28.897Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -257,6 +257,7 @@
     "relevamiento-2026-12/dev/q18-07-destino-resumen-en-filas.jpg",
     "relevamiento-2026-12/dev/q18-08-destino-resumen-en-filas-zoom.png",
     "relevamiento-2026-12/dev/q18-09-origen-caba-resumen-origen.jpg",
+    "relevamiento-2026-12/dev/q18-10-gestionar-pago-sin-zonos-documento.jpg",
     "relevamiento-2026-12/figma/f01-declaracion-vacia-11695-15224.png",
     "relevamiento-2026-12/figma/f02-declaracion-filled-11695-15088.png",
     "relevamiento-2026-12/figma/f03-modal-info-14469-65168.png",
@@ -312,6 +313,7 @@
     "relevamiento-2026-12/figma/g15-tributos-pagado-16235-36801.png",
     "relevamiento-2026-12/figma/g16-pago-cotizacion-15989-46334.png",
     "relevamiento-2026-12/figma/g17-gestionar-pago-sin-stepper-16833-57778.png",
+    "relevamiento-2026-12/figma/g17b-gestionar-pago-sin-zonos-1812-16833-57778.png",
     "relevamiento-2026-12/figma/g18-gestionar-factura-e-16833-58339.png",
     "relevamiento-2026-12/figma/g19-documento-sin-zonos-11695-15443.png",
     "relevamiento-2026-12/figma/g19b-documento-zonos-1812-16999-52620.png",
@@ -389,6 +391,7 @@
     "relevamiento-2026-12/proto/r20-menu-fila.jpg",
     "relevamiento-2026-12/proto/r21-modal-detalle.jpg",
     "relevamiento-2026-12/proto/r22-gestionar-pago-sin-zonos.jpg",
+    "relevamiento-2026-12/proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg",
     "relevamiento-2026-12/proto/r23-gestionar-factura-e.jpg",
     "relevamiento-2026-12/proto/r24-gestionar-pago-pagado.jpg",
     "relevamiento-2026-12/proto/r25-gestionar-tributos.jpg"

@@ -28,5 +28,13 @@
   "9.3": "El texto del error de la casilla de ARCA ya está definido: «Debés aceptar la Declaración Jurada para continuar.». Figma y el prototipo dejan «Siguiente» activo y muestran el error al presionarlo; DEV deshabilita «Siguiente» hasta marcar la casilla.",
   "9.4": "El prototipo muestra «Derechos de exportación» en el formulario, pero no en el resumen de la Declaración. Figma y DEV sí lo muestran en el resumen.",
   "4.7": "Figma y el prototipo tienen tres bloques: «Sucursal de imposición», «Remitente» (con selector de domicilio remitente/depósito) y «Devolución». DEV tiene un solo bloque «Remitente», con el selector de dirección de devolución. Lo decide el usuario.",
-  "4.8": "En Figma y el prototipo el orden es: nombre, sucursal de imposición, remitente y devolución. En DEV «Remitente» va primero y después la sucursal de imposición. Lo decide el usuario."
+  "4.8": "En Figma y el prototipo el orden es: nombre, sucursal de imposición, remitente y devolución. En DEV «Remitente» va primero y después la sucursal de imposición. Lo decide el usuario.",
+  "7.4": "En DEV el desglose del pago no tiene «Costo de no representación» ni la cotización del dólar, y muestra Derechos de exportación «$ 0,00» en vez de «Exento». Figma y el prototipo coinciden.",
+  "7.6": "En el resumen lateral, Figma muestra «Dirección de destino» con la dirección completa. DEV y el prototipo muestran «Destino» con país y ciudad.",
+  "7.10": "Sin Zonos hay un solo paso (Pago), y con un solo paso no va stepper. DEV muestra un único punto «Pago» sobre una línea; Figma y el prototipo no muestran stepper.",
+  "7.11": "En un envío Documento, DEV muestra la categoría «Documentos» en plural y «Artículos 3 unidades». Falta definir si el resumen dice «Artículos» o «Documentos».",
+  "7.12": "DEV pone «Volver a mis envíos» arriba del título y agrega debajo un resumen con Destinatario, Destino y Estado, que no va. Figma y el prototipo muestran solo el título y debajo «Volver a mis envíos».",
+  "7.14": "DEV muestra «Ítems cotizados: 4» arriba de la tabla. Figma y el prototipo no lo muestran.",
+  "7.15": "En la tabla del pago, DEV muestra el peso volumétrico (0,167 kg). Figma y el prototipo muestran «-». Como en el alta se siguió a DEV con el peso aforado, falta decidir qué se muestra acá.",
+  "7.16": "En DEV, «Precio total» queda a la izquierda, lejos del desglose. En Figma y el prototipo va debajo del desglose, alineado a la derecha, junto a «Pagar»."
 }
