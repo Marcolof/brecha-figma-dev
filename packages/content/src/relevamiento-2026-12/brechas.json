@@ -336,15 +336,16 @@
         "image": "dev/e01-modal-info-al-entrar.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Borde azul (17/12)",
-        "image": "proto/q01-modal-info-limite-usd.jpg"
+        "state": "ok",
+        "text": "Sin borde (publicado en Vercel, 18/12)",
+        "image": "proto/q01b-modal-info-sin-borde-vercel-1812.jpg"
       },
       "ref": "Figma",
-      "ajustar": "Prototipo",
+      "ajustar": "—",
       "owners": [
-        "Prototipo"
-      ]
+        "Coincide"
+      ],
+      "observacion": "El modal «Información a tener en cuenta» se ve igual en los tres: sin borde azul."
     },
     {
       "num": "1.13",
@@ -403,27 +404,28 @@
       "num": "1.21",
       "tab": "alta",
       "group": "Declaración sin fines comerciales",
-      "title": "Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37)",
+      "title": "Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-53)",
       "figma": {
-        "state": "ref",
-        "text": "Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (14469:65546)",
-        "image": "figma/f16-modal-info-limite-usd-14469-65546.png"
+        "state": "ok",
+        "text": "Sin el aviso: el modal arranca en «También revisá y controlá aquí si:» (14469:65546, 18/12)",
+        "image": "figma/f16b-modal-info-sin-limite-usd-1812-14469-65546.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "No lo tiene: el modal arranca en «También revisá y controlá aquí si:» (dev2 04/12; no se volvió a mirar en QA)",
+        "state": "ok",
+        "text": "No lo tiene (dev2 04/12)",
         "image": "dev/e01-modal-info-al-entrar.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "Igual a Figma",
-        "image": "proto/q01-modal-info-limite-usd.jpg"
+        "text": "Sin el aviso (publicado en Vercel, 18/12)",
+        "image": "proto/q01b-modal-info-sin-borde-vercel-1812.jpg"
       },
-      "ref": "Figma, D-37 (solo sin fines comerciales)",
-      "ajustar": "DEV",
+      "ref": "Decisión del usuario del 18/12 (D-53), que deja sin efecto D-37",
+      "ajustar": "—",
       "owners": [
-        "DEV"
-      ]
+        "Coincide"
+      ],
+      "observacion": "Se decidió dejar el modal como DEV: sin el aviso del límite de USD 5.000. Figma y el prototipo ya lo quitaron y los tres coinciden."
     },
     {
       "num": "1.22",
@@ -452,37 +454,10 @@
       ]
     },
     {
-      "num": "1.15",
-      "tab": "alta",
-      "group": "Estados de error y categoría Documento",
-      "title": "País no disponible (11695:15177, ejemplo Ucrania)",
-      "figma": {
-        "state": "ref",
-        "text": "País y rango en rojo; recuadro «El país seleccionado no está disponible para envíos internacionales.»; «Siguiente» habilitado",
-        "image": "figma/f09-pais-no-disponible-11695-15177.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "Ucrania se acepta sin aviso (dev2 01/12; puede depender de los datos del servicio)",
-        "image": "dev/d20-ucrania-sin-aviso.jpg"
-      },
-      "proto": {
-        "state": "diff",
-        "text": "Igual a Figma, pero deshabilita «Siguiente» (01/12)",
-        "image": "proto/p21-pais-no-disponible-pie.jpg"
-      },
-      "ref": "Figma + FV v0.2 (el CTA no se deshabilita)",
-      "ajustar": "DEV (verificar qué países no están disponibles); prototipo (no deshabilitar «Siguiente»)",
-      "owners": [
-        "DEV",
-        "Prototipo"
-      ]
-    },
-    {
       "num": "1.16",
       "tab": "alta",
       "group": "Estados de error y categoría Documento",
-      "title": "Rango geográfico de un país no limítrofe",
+      "title": "Rango geográfico de un país no limítrofe (pendiente)",
       "figma": {
         "state": "ref",
         "text": "España: «Países de Europa». Estados Unidos: «Países del resto del mundo» (16881:46971)",
@@ -499,11 +474,12 @@
         "image": "proto/r01-decl-espana-regalo-zonos.jpg"
       },
       "ref": "D-10, FP-20",
-      "ajustar": "DEV (el formulario usa el mismo texto que el resumen); A decidir el rango de Estados Unidos: «resto de América» (QA) o «resto del mundo» (Figma, D-10)",
+      "ajustar": "Pendiente. DEV (el formulario usa el mismo texto que el resumen); A decidir el rango de Estados Unidos: «resto de América» (QA) o «resto del mundo» (Figma, D-10)",
       "owners": [
         "DEV",
         "Decidir"
-      ]
+      ],
+      "observacion": "Pendiente. Hay una duda sobre el rango de Estados Unidos («resto de América» en DEV, «resto del mundo» en Figma). Para España, DEV dice «Europa» en el formulario y «Países de Europa» en el resumen."
     },
     {
       "num": "1.17",
@@ -517,45 +493,47 @@
       },
       "dev": {
         "state": "ok",
-        "text": "Igual, con un ícono en el recuadro (dev2 01/12)",
+        "text": "Igual; el recuadro lleva un ícono que el usuario decidió omitir (18/12)",
         "image": "dev/d22-limite-de-peso.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "«El peso declarado supera el máximo de 20 kg por bulto.»; peso sin rojo; «Siguiente» deshabilitado (01/12)",
-        "image": "proto/p24-limite-de-peso.jpg"
+        "state": "ok",
+        "text": "Igual a Figma: mismo texto, peso en rojo y «Siguiente» activo (publicado en Vercel, 18/12)",
+        "image": "proto/p24b-limite-de-peso-vercel-1812.jpg"
       },
       "ref": "Figma + FV v0.2",
-      "ajustar": "Prototipo",
+      "ajustar": "—",
       "owners": [
-        "Prototipo"
-      ]
+        "Coincide"
+      ],
+      "observacion": "Con más de 20 kg, el texto del error, el peso total en rojo y el botón «Siguiente» activo son iguales en los tres. DEV solo suma un ícono en el recuadro, y se decidió omitirlo."
     },
     {
       "num": "1.18",
       "tab": "alta",
       "group": "Estados de error y categoría Documento",
-      "title": "Categoría Documento sin Zonos (11695:15443)",
+      "title": "Categoría Documento con Zonos (16999:52620)",
       "figma": {
         "state": "ref",
-        "text": "«Documento», «Agregar documento», «Eliminar documento», resumen «Cantidad de documentos» y peso máximo 2,000 kg",
-        "image": "figma/g19-documento-sin-zonos-11695-15443.png"
+        "text": "España y «Documento»: ícono de documento, casilla «Confirmo que el envío contiene exclusivamente documentos y ningún artículo sujeto a tributos»; el resumen solo muestra País, Rango y Categoría, sin totales ni peso máximo",
+        "image": "figma/g19b-documento-zonos-1812-16999-52620.png"
       },
       "dev": {
-        "state": "diff",
-        "text": "Peso máximo 20 kg (dev2 01/12). El resumen ya dice «Cantidad de documentos» (QA 17/12)",
+        "state": "info",
+        "text": "El formulario es igual, pero el resumen mostraba «Cantidad de documentos 0», «Valor total declarado USD 0,00» y «Peso total declarado 0,000 kg» (QA 17/12). El 18/12 el resumen de Regalo ya se corrigió; el de Documento no se volvió a ver",
         "image": "dev/q17-02-decl-espana-documento-zonos.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Peso máximo 20 kg (01/12). La categoría ya dice «Documento» (PM-17)",
-        "image": "proto/p22-categoria-documentos.jpg"
+        "state": "ok",
+        "text": "Igual a Figma: casilla, ícono de documento y resumen sin totales (publicado en Vercel, 18/12)",
+        "image": "proto/p22b-documento-zonos-vercel-1812.jpg"
       },
-      "ref": "Figma, PM-09, PM-17",
-      "ajustar": "A decidir el peso máximo de Documento: 2 kg (Figma) o 20 kg (con PM-09, Documento va por EMS Paquetería)",
+      "ref": "Figma",
+      "ajustar": "A verificar en QA si DEV ya corrigió el resumen de Documento",
       "owners": [
         "Decidir"
-      ]
+      ],
+      "observacion": "Con Documento y un destino con Zonos, Figma y el prototipo muestran el ícono de documento, la casilla de confirmación y un resumen sin totales. DEV mostraba el resumen con ceros el 17/12; falta verificar si ya lo corrigió."
     },
     {
       "num": "1.19",

@@ -27,20 +27,19 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ✅ «Editar» y «Eliminar artículo» (17/12) | Figma, PM-16 | — (resuelto en el prototipo el 16/12) |
 | 1.10 | Error al seguir sin la declaración jurada | ✅ Error Box sin ícono: «Debés aceptar la Declaración Jurada para continuar.» (`17075:56317`, 18/12) | ❌ El texto ya es el mismo, pero la Error Box lleva un ícono de advertencia que no es del sistema de diseño (dev2 01/12) | ✅ Mismo texto, sin ícono (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box) | **DEV** (quitar el ícono de la Error Box) |
 | 1.11 | Categorías de envío | Regalo · Documento · Ayuda familiar | ✅ Regalo · Documento · Ayuda familiar | ✅ Igual, «Documento» en singular (17/12) | D-25, PM-17 | — |
-| 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ❌ Borde azul (17/12) | Figma | **Prototipo** |
+| 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ✅ Sin borde (publicado en Vercel, 18/12) | Figma | — |
 | 1.13 | Switch de fines comerciales | ✅ Versión 2 (`11695:15109`); link «Información a tener en cuenta» en azul, 16 medium, con flecha | ✅ Igual a Figma | ✅ Link en 16 medium con el azul de link de Figma; switch y link a 16 px (publicado en Vercel, 18/12) | Figma | — (resuelto en DEV desde el 10/11) |
 | 1.14 | Leyenda de la declaración | Termina en «…punto E.» | ✅ | ✅ | Figma | — (resuelto en DEV) |
-| 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-37) | Primer párrafo: «Tené en cuenta que los envíos sin fines comerciales tienen un límite de USD 5.000 mensuales por remitente (Decreto 604/2026, art. 2)…» (`14469:65546`) | ❌ No lo tiene: el modal arranca en «También revisá y controlá aquí si:» (dev2 04/12; no se volvió a mirar en QA) | ✅ Igual a Figma | Figma, D-37 (solo sin fines comerciales) | **DEV** |
+| 1.21 | Aviso del límite de USD 5.000 en «Información a tener en cuenta» (D-53) | ✅ Sin el aviso: el modal arranca en «También revisá y controlá aquí si:» (`14469:65546`, 18/12) | ✅ No lo tiene (dev2 04/12) | ✅ Sin el aviso (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-53), que deja sin efecto D-37 | — |
 | 1.22 | Activar «Envío con fines comerciales» con una cuenta empresa (D-27) | CUIT validado en ARCA: se activa. Sin validar: modal «Inscripción en ARCA requerida» (`11695:15657`). Consumidor final: modal «Cuenta con CUIT requerida» (`11695:15656`) | ✅ En QA (17/12) se activa con la cuenta empresa de prueba. El 04/12, en dev2, respondía 401 y volvía a la landing. No se probaron los modales de cuenta sin CUIT ni sin ARCA | ✅ «Validando CUIT en ARCA…» y después se activa o abre el modal | Figma, D-27 | — (pendiente: verificar en QA los modales de cuenta sin CUIT y sin ARCA) |
 
 ## 1b. Paso 1 · Estados de error y categoría Documento
 
 | N.º | Estado | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 1.15 | País no disponible (`11695:15177`, ejemplo Ucrania) | País y rango en rojo; recuadro «El país seleccionado no está disponible para envíos internacionales.»; «Siguiente» habilitado | ❌ Ucrania se acepta sin aviso (dev2 01/12; puede depender de los datos del servicio) | ❌ Igual a Figma, pero deshabilita «Siguiente» (01/12) | Figma + FV v0.2 (el CTA no se deshabilita) | **DEV** (verificar qué países no están disponibles); **prototipo** (no deshabilitar «Siguiente») |
-| 1.16 | Rango geográfico de un país no limítrofe | España: «Países de Europa». Estados Unidos: «Países del resto del mundo» (`16881:46971`) | ❌ España: «Rango geográfico: Europa» en el formulario y «Países de Europa» en el resumen. Estados Unidos: «Resto de América» y «Países del resto de América» (QA 17/12) | ✅ España «Países de Europa»; Estados Unidos «Países del resto del mundo» (17/12) | D-10, FP-20 | **DEV** (el formulario usa el mismo texto que el resumen); **A decidir** el rango de Estados Unidos: «resto de América» (QA) o «resto del mundo» (Figma, D-10) |
-| 1.17 | Límite de peso superado (`11739:25379`) | Peso total en rojo; recuadro «Tus artículos declarados superan el límite de peso de 20 kg. Ajustá los pesos ingresados para continuar.» | ✅ Igual, con un ícono en el recuadro (dev2 01/12) | ❌ «El peso declarado supera el máximo de 20 kg por bulto.»; peso sin rojo; «Siguiente» deshabilitado (01/12) | Figma + FV v0.2 | **Prototipo** |
-| 1.18 | Categoría Documento sin Zonos (`11695:15443`) | «Documento», «Agregar documento», «Eliminar documento», resumen «Cantidad de documentos» y **peso máximo 2,000 kg** | ❌ Peso máximo 20 kg (dev2 01/12). El resumen ya dice «Cantidad de documentos» (QA 17/12) | ❌ Peso máximo 20 kg (01/12). La categoría ya dice «Documento» (PM-17) | Figma, PM-09, PM-17 | **A decidir** el peso máximo de Documento: 2 kg (Figma) o 20 kg (con PM-09, Documento va por EMS Paquetería) |
+| 1.16 | Rango geográfico de un país no limítrofe (pendiente) | España: «Países de Europa». Estados Unidos: «Países del resto del mundo» (`16881:46971`) | ❌ España: «Rango geográfico: Europa» en el formulario y «Países de Europa» en el resumen. Estados Unidos: «Resto de América» y «Países del resto de América» (QA 17/12) | ✅ España «Países de Europa»; Estados Unidos «Países del resto del mundo» (17/12) | D-10, FP-20 | Pendiente. **DEV** (el formulario usa el mismo texto que el resumen); **A decidir** el rango de Estados Unidos: «resto de América» (QA) o «resto del mundo» (Figma, D-10) |
+| 1.17 | Límite de peso superado (`11739:25379`) | Peso total en rojo; recuadro «Tus artículos declarados superan el límite de peso de 20 kg. Ajustá los pesos ingresados para continuar.» | ✅ Igual; el recuadro lleva un ícono que el usuario decidió omitir (18/12) | ✅ Igual a Figma: mismo texto, peso en rojo y «Siguiente» activo (publicado en Vercel, 18/12) | Figma + FV v0.2 | — |
+| 1.18 | Categoría Documento con Zonos (`16999:52620`) | España y «Documento»: ícono de documento, casilla «Confirmo que el envío contiene exclusivamente documentos y ningún artículo sujeto a tributos»; el resumen solo muestra País, Rango y Categoría, sin totales ni peso máximo | El formulario es igual, pero el resumen mostraba «Cantidad de documentos 0», «Valor total declarado USD 0,00» y «Peso total declarado 0,000 kg» (QA 17/12). El 18/12 el resumen de Regalo ya se corrigió; el de Documento no se volvió a ver | ✅ Igual a Figma: casilla, ícono de documento y resumen sin totales (publicado en Vercel, 18/12) | Figma | **A verificar** en QA si DEV ya corrigió el resumen de Documento |
 | 1.19 | Cambiar de categoría con artículos cargados | Modal de confirmación (`11695:15658`, FP-08) | ✅ Modal «¿Querés cambiar la categoría?…»; al confirmar vacía los artículos (reunión 15/12, punto 2.7) | ✅ Modal de confirmación (17/12) | FP-08 | — (definido el 15/12) |
 
 ## 1c. Paso 1 · Destino con Zonos, sin fines comerciales (D-38)
@@ -193,6 +192,10 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | 8.5 | dev2 (04/12): la validación del CUIT respondía 401 y la sesión volvía a la landing. En QA (17/12) el envío con fines se pudo activar. |
 | 8.6 | QA (17/12): las facturas de prueba no coinciden con el CUIT, así que los envíos con fines quedan en «Pagado sin factura E» (reunión 15/12, punto 7.10). |
 
+## Ya no aplica (18/12)
+
+- **1.15** País no disponible (ejemplo Ucrania): se quitó del hub por decisión del usuario. Depende de los servicios y en Figma está solo como ejemplo; no significa que Ucrania no se pueda enviar. El error es muy difícil de reproducir en DEV.
+
 ## Ya no aplica (17/12)
 
 - **1.20** Contenido no permitido sin fines comerciales: desde FP-15 (16/12) el bloqueo de Zonos existe solo con fines comerciales y destino con Zonos; la pantalla sin fines `11695:15714` quedó deprecada.
@@ -202,7 +205,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 
 | | DEV | Pedir a DEV | Prototipo | Figma | A decidir / verificar |
 |---|---|---|---|---|---|
-| Declaración sin fines y estados | 10 | — | 3 | 1 | 4 |
+| Declaración sin fines y estados | 8 | — | — | 1 | 4 |
 | Agregar artículo sin fines | — | 3 | — | — | — |
 | Paquete y panel de resumen | 5 | 1 | 2 | 1 | 2 |
 | Origen | 1 | 2 | 1 | — | 1 |
@@ -210,9 +213,9 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
-| **Total** | **31** | **14** | **13** | **4** | **16** |
+| **Total** | **29** | **14** | **10** | **4** | **16** |
 
-102 puntos de diseño (32 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+101 puntos de diseño (35 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 
