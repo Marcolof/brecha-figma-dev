@@ -828,6 +828,33 @@
       ]
     },
     {
+      "num": "3.8",
+      "tab": "alta",
+      "group": "Paquete",
+      "title": "Paquete con Zonos y sin fines: sin «Peso total de artículos»",
+      "figma": {
+        "state": "ok",
+        "text": "Sin la línea, porque el contenido se declara en Zonos y no se cargan artículos (17132:54533, 18/12)",
+        "image": "figma/g25-paquete-zonos-sin-peso-articulos-1812-17132-54533.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Peso Total de Artículos 0,000 kg» (QA 17/12; bug #31 de desarrollo)",
+        "image": "dev/q17-06-paquete-zonos.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "No la muestra",
+        "image": null
+      },
+      "ref": "Desarrollo propuso dos opciones; se adopta la 2: quitar la línea (18/12)",
+      "ajustar": "DEV (quitar la línea)",
+      "owners": [
+        "DEV"
+      ],
+      "observacion": "Con contenido declarado en Zonos no se cargan artículos, así que Paquete no muestra «Peso total de artículos». Figma (pantalla nueva) y el prototipo no la muestran; DEV muestra «0,000 kg» (bug #31). Se adoptó la opción 2 de desarrollo: quitar la línea."
+    },
+    {
       "num": "3.10",
       "tab": "alta",
       "group": "Paquete",
@@ -1918,6 +1945,33 @@
         "DEV"
       ],
       "observacion": "En DEV, «Precio total» queda a la izquierda, lejos del desglose. En Figma y el prototipo va debajo del desglose, alineado a la derecha, junto a «Pagar»."
+    },
+    {
+      "num": "7.17",
+      "tab": "gestionar",
+      "group": "Gestionar · sin fines comerciales",
+      "title": "Resumen con Zonos: «Artículos» (sin fines, Regalo)",
+      "figma": {
+        "state": "ok",
+        "text": "«Artículos: Se declara en Zonos» (16279:39887, 18/12)",
+        "image": "figma/g26-gestionar-pago-zonos-regalo-1812-16279-39887.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Artículos: 0 unidades · USD 0,00» (bug #37 de desarrollo; sin captura)",
+        "image": null
+      },
+      "proto": {
+        "state": "ok",
+        "text": "«Se declara en Zonos» (publicado en Vercel, 18/12)",
+        "image": "proto/r26-gestionar-pago-zonos-regalo-vercel-1812.jpg"
+      },
+      "ref": "Figma, PM-20",
+      "ajustar": "DEV",
+      "owners": [
+        "DEV"
+      ],
+      "observacion": "Con Zonos, el resumen de Gestionar muestra «Artículos: Se declara en Zonos». DEV muestra «0 unidades · USD 0,00» (bug #37 de desarrollo)."
     },
     {
       "num": "9.1",

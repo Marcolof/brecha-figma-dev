@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T19:19:18.944Z",
+  "syncedAt": "2026-12-18T20:09:24.979Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -323,6 +323,8 @@
     "relevamiento-2026-12/figma/g22-modal-vuce-paso2-descripcion-1812-14914-4292.png",
     "relevamiento-2026-12/figma/g23-modal-vuce-paso2-descripcion-completo-1812-16383-58123.png",
     "relevamiento-2026-12/figma/g24-modal-vuce-paso2-descripcion-responsive-1812-16452-46634.png",
+    "relevamiento-2026-12/figma/g25-paquete-zonos-sin-peso-articulos-1812-17132-54533.png",
+    "relevamiento-2026-12/figma/g26-gestionar-pago-zonos-regalo-1812-16279-39887.png",
     "relevamiento-2026-12/observaciones-breves.json",
     "relevamiento-2026-12/proto/p-resumen-chevron-lucide-vercel-1812.png",
     "relevamiento-2026-12/proto/p01-declaracion-al-entrar-modal.jpg",
@@ -400,6 +402,7 @@
     "relevamiento-2026-12/proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg",
     "relevamiento-2026-12/proto/r23-gestionar-factura-e.jpg",
     "relevamiento-2026-12/proto/r24-gestionar-pago-pagado.jpg",
-    "relevamiento-2026-12/proto/r25-gestionar-tributos.jpg"
+    "relevamiento-2026-12/proto/r25-gestionar-tributos.jpg",
+    "relevamiento-2026-12/proto/r26-gestionar-pago-zonos-regalo-vercel-1812.jpg"
   ]
 }

@@ -66,6 +66,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 3.5 | «Peso máximo» | Ayuda chica debajo del campo | ❌ Fila de texto normal (QA 17/12) | ✅ | Figma | **DEV** |
 | 3.6 | El resumen abre la sección del paso | Sí | ✅ | ✅ | Figma | — (resuelto en DEV) |
 | 3.7 | Ayuda del peso del paquete | «Hasta 3 decimales. Ej.: 3.200» | ❌ No (QA 17/12) | ✅ | Figma, D-17 | **DEV** |
+| 3.8 | Paquete con Zonos y sin fines: sin «Peso total de artículos» | ✅ Sin la línea, porque el contenido se declara en Zonos y no se cargan artículos (`17132:54533`, 18/12) | ❌ «Peso Total de Artículos 0,000 kg» (QA 17/12; bug #31 de desarrollo) | ✅ No la muestra | Desarrollo propuso dos opciones; se adopta la 2: quitar la línea (18/12) | **DEV** (quitar la línea) |
 | 3.10 | Resumen › Paquete: decimales del peso | ✅ Tres decimales: «Peso 12,000 kg» (`11695:15955`, 18/12) | ✅ «Peso 1,000 kg» (QA 18/12) | ✅ Tres decimales (D-17; informado por la sesión del prototipo el 18/12) | D-17 | — |
 
 ## 3b. Panel de resumen
@@ -136,6 +137,7 @@ DEV: implementado en QA (17/12). Se compara con Figma v2.0 y con las definicione
 | 7.14 | Pago sin «Ítems cotizados» (M-03) | Sin el rótulo (`16833:57778`) | ❌ «Ítems cotizados: 4» (QA 17/12; igual el 18/12) | ✅ Sin el rótulo (publicado en Vercel, 18/12) | D-43 | **Pedir a DEV** (D-43) |
 | 7.15 | Pago: «Peso (volumétrico)» en la tabla | «-» (`16833:57778`) | Muestra el valor: «0,167 kg» con un paquete de 10 × 10 × 10 cm (QA 18/12) | «-» (publicado en Vercel, 18/12) | Figma; relacionado con el peso aforado (3.1, se sigue a DEV) | **A decidir** si la tabla muestra el peso volumétrico |
 | 7.16 | Pago: ubicación de «Precio total» | Debajo del desglose, alineado a la derecha, con «Pagar» a la derecha (`16833:57778`) | ❌ A la izquierda, debajo de «Seleccioná un medio de pago», lejos del desglose (QA 18/12) | ✅ Igual a Figma (publicado en Vercel, 18/12) | Figma | **DEV** |
+| 7.17 | Resumen con Zonos: «Artículos» (sin fines, Regalo) | ✅ «Artículos: Se declara en Zonos» (`16279:39887`, 18/12) | ❌ «Artículos: 0 unidades · USD 0,00» (bug #37 de desarrollo; sin captura) | ✅ «Se declara en Zonos» (publicado en Vercel, 18/12) | Figma, PM-20 | **DEV** |
 
 ## 9. Alta y Gestionar con fines comerciales
 
@@ -186,7 +188,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 ## Ya no aplica (18/12)
 
 - **1.7** Título de la tarjeta del artículo: se omite; la diferencia («--Remaches») se debe al nombre de la posición arancelaria (decisión del usuario del 18/12).
-- **1.30, 1.34, 2.12, 3.8, 4.6, 5.1, 5.6 y 5.14:** no aplican o no son relevantes (decisión del usuario del 18/12).
+- **1.30, 1.34, 2.12, 4.6, 5.1, 5.6 y 5.14:** no aplican o no son relevantes (decisión del usuario del 18/12).
 - **1.33** Documento con Zonos: depende de cómo se interactúa con los inputs, y Figma es estático.
 - **3.3** Rótulo del peso de los artículos: mezcla el estado vacío con el completo; ya se trató en otros puntos.
 - **3.9** Medidas máximas: la definición ya está y Figma está bien.
@@ -205,15 +207,15 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 |---|---|---|---|---|---|
 | Declaración sin fines y estados | 5 | — | — | — | 2 |
 | Agregar artículo sin fines | — | 2 | — | — | — |
-| Paquete y panel de resumen | 4 | — | — | — | — |
+| Paquete y panel de resumen | 5 | — | — | — | — |
 | Origen | 2 | 2 | — | — | 2 |
 | Destino | — | — | 1 | 1 | — |
 | Mis envíos | — | 3 | — | — | 1 |
-| Gestionar sin fines | 6 | 3 | 2 | 2 | 4 |
+| Gestionar sin fines | 7 | 3 | 2 | 2 | 4 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **23** | **12** | **7** | **3** | **10** |
+| **Total** | **25** | **12** | **7** | **3** | **10** |
 
-92 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+94 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 
