@@ -287,12 +287,12 @@
         "text": "Mismo texto, sin ícono (publicado en Vercel, 18/12)",
         "image": "proto/p13b-declaracion-error-dj-vercel-1812.jpg"
       },
-      "ref": "Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box)",
+      "ref": "Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box). Nota: la casilla es la de ARCA, que solo aparece con fines comerciales (9.2); Figma y el prototipo son pantallas con fines, y la captura de DEV (01/12) es anterior a ese cambio. Ver también 9.3",
       "ajustar": "DEV (quitar el ícono de la Error Box)",
       "owners": [
         "DEV"
       ],
-      "observacion": "El texto ya es el mismo en los tres: «Debés aceptar la Declaración Jurada para continuar.». En DEV la Error Box lleva un ícono de advertencia que no es del sistema de diseño; hay que quitarlo."
+      "observacion": "El texto ya es el mismo en los tres: «Debés aceptar la Declaración Jurada para continuar.». En DEV la Error Box lleva un ícono de advertencia que no es del sistema de diseño; hay que quitarlo. Esta casilla es la de ARCA, que solo aparece con fines comerciales; el mismo error se sigue en el punto 9.3."
     },
     {
       "num": "1.11",
@@ -1889,9 +1889,9 @@
       "group": "Alta y Gestionar con fines comerciales",
       "title": "«Siguiente» sin completar",
       "figma": {
-        "state": "ref",
-        "text": "«Siguiente» habilitado; al presionar, la Error Box suma los errores",
-        "image": "figma/g04-confines-avisos-zonos-16881-46971.png"
+        "state": "ok",
+        "text": "«Siguiente» habilitado; al presionar, la Error Box muestra «Debés aceptar la Declaración Jurada para continuar.» (17075:56317, 18/12)",
+        "image": "figma/g13-declaracion-error-dj-1812-17075-56317.png"
       },
       "dev": {
         "state": "diff",
@@ -1899,16 +1899,16 @@
         "image": "dev/q17-04-confines-espana-check-arca.jpg"
       },
       "proto": {
-        "state": "info",
-        "text": "No se verificó",
-        "image": "proto/r16-confines-avisos-zonos-check.jpg"
+        "state": "ok",
+        "text": "«Siguiente» activo y la misma Error Box (publicado en Vercel, 18/12)",
+        "image": "proto/p13b-declaracion-error-dj-vercel-1812.jpg"
       },
-      "ref": "FV v0.2",
-      "ajustar": "DEV (no deshabilitar el CTA); A decidir el texto del error de la casilla de ARCA",
+      "ref": "FV v0.2; texto del error por decisión del usuario del 18/12 (D-52)",
+      "ajustar": "DEV (no deshabilitar el CTA)",
       "owners": [
-        "DEV",
-        "Decidir"
-      ]
+        "DEV"
+      ],
+      "observacion": "El texto del error de la casilla de ARCA ya está definido: «Debés aceptar la Declaración Jurada para continuar.». Figma y el prototipo dejan «Siguiente» activo y muestran el error al presionarlo; DEV deshabilita «Siguiente» hasta marcar la casilla."
     },
     {
       "num": "9.4",
@@ -1927,14 +1927,15 @@
       },
       "proto": {
         "state": "diff",
-        "text": "No muestra «Derechos de exportación» (17/12)",
-        "image": "proto/r15-confines-decl-arriba.jpg"
+        "text": "No muestra «Derechos de exportación» en el resumen; el formulario sí (publicado en Vercel, 18/12)",
+        "image": "proto/p24b-limite-de-peso-vercel-1812.jpg"
       },
       "ref": "Figma",
       "ajustar": "Prototipo",
       "owners": [
         "Prototipo"
-      ]
+      ],
+      "observacion": "El prototipo muestra «Derechos de exportación» en el formulario, pero no en el resumen de la Declaración. Figma y DEV sí lo muestran en el resumen."
     },
     {
       "num": "9.5",

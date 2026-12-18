@@ -8,7 +8,7 @@
   "3.11": "En DEV las flechas del resumen son muy finas y no son el ícono del sistema de diseño. Figma y el prototipo usan las flechas del sistema.",
   "3.12": "Declaración y Paquete coinciden en los tres. En DEV, Origen muestra el dato y el valor en la misma fila; Figma y el prototipo los apilan (dato arriba, valor abajo).",
   "1.6": "DEV ya suma las unidades: con un artículo de cantidad 2, el resumen muestra 2. Coincide en los tres.",
-  "1.10": "El texto ya es el mismo en los tres: «Debés aceptar la Declaración Jurada para continuar.». En DEV la Error Box lleva un ícono de advertencia que no es del sistema de diseño; hay que quitarlo.",
+  "1.10": "El texto ya es el mismo en los tres: «Debés aceptar la Declaración Jurada para continuar.». En DEV la Error Box lleva un ícono de advertencia que no es del sistema de diseño; hay que quitarlo. Esta casilla es la de ARCA, que solo aparece con fines comerciales; el mismo error se sigue en el punto 9.3.",
   "1.12": "El modal «Información a tener en cuenta» se ve igual en los tres: sin borde azul.",
   "1.16": "Pendiente. Hay una duda sobre el rango de Estados Unidos («resto de América» en DEV, «resto del mundo» en Figma). Para España, DEV dice «Europa» en el formulario y «Países de Europa» en el resumen.",
   "1.17": "Con más de 20 kg, el texto del error, el peso total en rojo y el botón «Siguiente» activo son iguales en los tres. DEV solo suma un ícono en el recuadro, y se decidió omitirlo.",
@@ -24,5 +24,7 @@
   "5.7": "Se usa el texto de DEV, sin título: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío.». Coincide en los tres.",
   "5.10": "El error de esa casilla usa el texto de DEV: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.». Coincide en los tres.",
   "5.11": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea.",
-  "5.13": "En DEV, el resumen de Destino muestra cada dato y su valor en la misma fila (relevado el 17/12). Figma y el prototipo los apilan."
+  "5.13": "En DEV, el resumen de Destino muestra cada dato y su valor en la misma fila (relevado el 17/12). Figma y el prototipo los apilan.",
+  "9.3": "El texto del error de la casilla de ARCA ya está definido: «Debés aceptar la Declaración Jurada para continuar.». Figma y el prototipo dejan «Siguiente» activo y muestran el error al presionarlo; DEV deshabilita «Siguiente» hasta marcar la casilla.",
+  "9.4": "El prototipo muestra «Derechos de exportación» en el formulario, pero no en el resumen de la Declaración. Figma y DEV sí lo muestran en el resumen."
 }

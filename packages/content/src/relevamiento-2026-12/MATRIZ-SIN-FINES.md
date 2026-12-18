@@ -25,7 +25,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») (dev2 04/12) | ✅ | Figma | **DEV** |
 | 1.8 | Tarjeta: fila «Unidad de medida» | Sí | ❌ No (dev2 04/12) | ✅ Sí | Figma | **DEV** |
 | 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ✅ «Editar» y «Eliminar artículo» (17/12) | Figma, PM-16 | — (resuelto en el prototipo el 16/12) |
-| 1.10 | Error al seguir sin la declaración jurada | ✅ Error Box sin ícono: «Debés aceptar la Declaración Jurada para continuar.» (`17075:56317`, 18/12) | ❌ El texto ya es el mismo, pero la Error Box lleva un ícono de advertencia que no es del sistema de diseño (dev2 01/12) | ✅ Mismo texto, sin ícono (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box) | **DEV** (quitar el ícono de la Error Box) |
+| 1.10 | Error al seguir sin la declaración jurada | ✅ Error Box sin ícono: «Debés aceptar la Declaración Jurada para continuar.» (`17075:56317`, 18/12) | ❌ El texto ya es el mismo, pero la Error Box lleva un ícono de advertencia que no es del sistema de diseño (dev2 01/12) | ✅ Mismo texto, sin ícono (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box). Nota: la casilla es la de ARCA, que solo aparece con fines comerciales (9.2); Figma y el prototipo son pantallas con fines, y la captura de DEV (01/12) es anterior a ese cambio. Ver también 9.3 | **DEV** (quitar el ícono de la Error Box) |
 | 1.11 | Categorías de envío | Regalo · Documento · Ayuda familiar | ✅ Regalo · Documento · Ayuda familiar | ✅ Igual, «Documento» en singular (17/12) | D-25, PM-17 | — |
 | 1.12 | Borde del modal informativo | Sin borde | ✅ Sin borde | ✅ Sin borde (publicado en Vercel, 18/12) | Figma | — |
 | 1.13 | Switch de fines comerciales | ✅ Versión 2 (`11695:15109`); link «Información a tener en cuenta» en azul, 16 medium, con flecha | ✅ Igual a Figma | ✅ Link en 16 medium con el azul de link de Figma; switch y link a 16 px (publicado en Vercel, 18/12) | Figma | — (resuelto en DEV desde el 10/11) |
@@ -142,8 +142,8 @@ Relevado en QA el 17/12 con España (con Zonos) y Brasil (sin Zonos). El 04/12 n
 |---|---|---|---|---|---|---|
 | 9.1 | Declaración con fines | Categoría «Venta de mercadería» bloqueada; totales con «Derechos de exportación» (`16881:46971`) | ✅ Igual (QA 17/12) | ✅ Igual (17/12) | Figma | — |
 | 9.2 | Casilla de la Declaración de Exportación Simplificada Postal (ARCA) | Solo con fines: «Los datos ingresados serán utilizados para la Declaración de Exportación Simplificada Postal ante ARCA/DGA…» | ✅ Igual, sin marcar al entrar (QA 17/12) | ✅ Igual (17/12) | PM-01, FP-09 | — |
-| 9.3 | «Siguiente» sin completar | «Siguiente» habilitado; al presionar, la Error Box suma los errores | ❌ «Siguiente» deshabilitado hasta marcar la casilla (Declaración) y hasta completar el paquete (Paquete) (QA 17/12) | No se verificó | FV v0.2 | **DEV** (no deshabilitar el CTA); **A decidir** el texto del error de la casilla de ARCA |
-| 9.4 | Resumen › Declaración con fines | Suma «Derechos de exportación» | ✅ (QA 17/12) | ❌ No muestra «Derechos de exportación» (17/12) | Figma | **Prototipo** |
+| 9.3 | «Siguiente» sin completar | ✅ «Siguiente» habilitado; al presionar, la Error Box muestra «Debés aceptar la Declaración Jurada para continuar.» (`17075:56317`, 18/12) | ❌ «Siguiente» deshabilitado hasta marcar la casilla (Declaración) y hasta completar el paquete (Paquete) (QA 17/12) | ✅ «Siguiente» activo y la misma Error Box (publicado en Vercel, 18/12) | FV v0.2; texto del error por decisión del usuario del 18/12 (D-52) | **DEV** (no deshabilitar el CTA) |
+| 9.4 | Resumen › Declaración con fines | Suma «Derechos de exportación» | ✅ (QA 17/12) | ❌ No muestra «Derechos de exportación» en el resumen; el formulario sí (publicado en Vercel, 18/12) | Figma | **Prototipo** |
 | 9.5 | Avisos de Zonos | Alternativa A: recuadro amarillo con título, texto genérico, «Ver documento PDF ›» y X (`16881:46971`) | ❌ Un recuadro por observación con el código técnico (PRODUCT_COMPLIANCE, INFORMATION, COST) y «Consultar regulación» (reunión 15/12; no se vio en QA el 17/12) | ✅ Alternativa A (17/12) | PM-21 | **Pedir a DEV** (PM-21) |
 | 9.6 | VUCE sin resultados o con error | «No hay resultados para…»; error de VUCE con «Reintentar» e «Ingresar la posición a mano» | No se vio | ✅ Simulado desde el panel (no se capturó) | D-41 | **Pedir a DEV** (D-41; confirmar si DEV ya lo tiene) |
 | 9.7 | Gestionar con Zonos: Tributos · Pago · Factura E | Stepper de tres pasos (`16235:36801`) | ✅ (QA 17/12) | ✅ (17/12) | D-38 | — |
@@ -206,8 +206,8 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Destino | 1 | — | 1 | 1 | — |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
-| Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 2 |
-| **Total** | **24** | **12** | **7** | **3** | **8** |
+| Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
+| **Total** | **24** | **12** | **7** | **3** | **7** |
 
 89 puntos de diseño (41 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
