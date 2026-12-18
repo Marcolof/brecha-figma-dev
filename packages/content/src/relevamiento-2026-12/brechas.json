@@ -1297,16 +1297,16 @@
         "image": "dev/q18-07-destino-resumen-en-filas.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Apilado: dato arriba y valor abajo (17/12)",
-        "image": "proto/r13-destino-arriba.jpg"
+        "state": "ok",
+        "text": "En filas, igual a Figma (publicado en Vercel, 18/12)",
+        "image": "proto/r13b-destino-resumen-en-filas-vercel-1812.jpg"
       },
       "ref": "Decisión del usuario del 18/12 (D-55): se adopta el formato de DEV",
-      "ajustar": "Prototipo (pasar a filas, si el usuario lo pide)",
+      "ajustar": "—",
       "owners": [
-        "Prototipo"
+        "Coincide"
       ],
-      "observacion": "Se adopta el formato de DEV: dato y valor en la misma fila (D-55). Figma ya lo cambió (en filas) y DEV lo tiene; falta el prototipo, que sigue apilado."
+      "observacion": "Se adopta el formato de DEV: dato y valor en la misma fila (D-55). Figma y el prototipo se alinearon el 18/12; los tres coinciden."
     },
     {
       "num": "6.1",

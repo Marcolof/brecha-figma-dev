@@ -98,7 +98,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 5.10 | «Guardar» sin aceptar la casilla de Destino | ✅ Error Box: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.» (`16371:39823`, 18/12) | ✅ Mismo texto (dev2 04/12) | ✅ Mismo texto (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-54): se usa el texto de DEV | — |
 | 5.11 | Provincia / estado y Ciudad (pendiente, alto impacto) | Campos de texto | ✅ Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50). En DEV (QA 18/12), una ciudad escrita a mano no se acepta: aparece «Ingresá la ciudad» y espera que se la elija de una lista | ❌ Campos de texto | Decisión del usuario del 18/12: se hace como DEV (listas) | **Figma** y **prototipo** (pasar a listas, como DEV). Pendiente de alto impacto: toca muchas pantallas; próxima tarea |
 | 5.12 | Un solo «Guardar» | «Guardar» en el resumen y «Atrás» en el pie | ✅ (QA 17/12) | ✅ (17/12) | D-39 | — |
-| 5.13 | Resumen › Destino: formato | ✅ En filas: dato a la izquierda y valor a la derecha; si el valor es largo, salta de línea (`5638:15681`, 18/12) | ✅ En filas, con el mismo formato (QA 18/12) | ❌ Apilado: dato arriba y valor abajo (17/12) | Decisión del usuario del 18/12 (D-55): se adopta el formato de DEV | **Prototipo** (pasar a filas, si el usuario lo pide) |
+| 5.13 | Resumen › Destino: formato | ✅ En filas: dato a la izquierda y valor a la derecha; si el valor es largo, salta de línea (`5638:15681`, 18/12) | ✅ En filas, con el mismo formato (QA 18/12) | ✅ En filas, igual a Figma (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-55): se adopta el formato de DEV | — |
 
 ## 6. Mis envíos (`16833:55627`)
 
@@ -203,13 +203,13 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Agregar artículo sin fines | — | 2 | — | — | — |
 | Paquete y panel de resumen | 4 | — | — | — | — |
 | Origen | 2 | 2 | — | — | — |
-| Destino | — | — | 2 | 1 | — |
+| Destino | — | — | 1 | 1 | — |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **22** | **12** | **8** | **3** | **7** |
+| **Total** | **22** | **12** | **7** | **3** | **7** |
 
-88 puntos de diseño (41 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+88 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 
