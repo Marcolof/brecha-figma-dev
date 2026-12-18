@@ -22,7 +22,6 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 1.4 | Rango geográfico de un país limítrofe | ✅ Igual a DEV (`11695:15088`, 18/12) | ✅ «Rango geográfico: Limítrofes», toda la línea en Regular gris; resumen «Países Limítrofes» (QA 18/12) | ✅ Igual a DEV (18/12) | WEB DEV (D-51) | — |
 | 1.5 | Resumen sin datos | «-» en Cantidad de artículos, Valor total y Peso total (`11695:15224`). Nota para Figma: esa misma pantalla muestra País «Francia», Rango «Países de Europa» y Categoría «Regalo» con los selects vacíos; es una inconsistencia de Figma y no se toma como referencia | ❌ País, Rango geográfico y Categoría de envío con «-» (✅). Cantidad de artículos «0», Valor total declarado «USD 0,00» y Peso total declarado «0,000 kg» (❌) (dev2 04/12; igual en QA 17 y 18/12) | ✅ «-» en las seis filas (18/12) | Figma | **DEV** (los tres totales) |
 | 1.6 | «Cantidad de artículos» | Suma de las unidades de todos los artículos del envío (3 artículos × 3 = 9) | ✅ Suma las unidades: con un artículo de «Cant 2» muestra 2 (QA 18/12; el 04/12 mostraba 1) | ✅ Suma las unidades: con «Cant 2» muestra 2 | Definición del usuario (18/12): suma de unidades; Figma; reunión con desarrollo del 15/12 (hallazgo 2.5) | — |
-| 1.7 | Título de la tarjeta del artículo | Descripción del usuario («Remera de algodón») | ❌ Texto de VUCE con guiones («--Remaches») (dev2 04/12) | ✅ | Figma | **DEV** |
 | 1.8 | Tarjeta: fila «Unidad de medida» | Sí | ❌ No (dev2 04/12) | ✅ Sí | Figma | **DEV** |
 | 1.9 | Tarjeta: «Editar» | Sí | ✅ Sí | ✅ «Editar» y «Eliminar artículo» (17/12) | Figma, PM-16 | — (resuelto en el prototipo el 16/12) |
 | 1.10 | Error al seguir sin la declaración jurada | ✅ Error Box sin ícono: «Debés aceptar la Declaración Jurada para continuar.» (`17075:56317`, 18/12) | ❌ El texto ya es el mismo, pero la Error Box lleva un ícono de advertencia que no es del sistema de diseño (dev2 01/12) | ✅ Mismo texto, sin ícono (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-52): texto de DEV; FV v0.2 (Error Box). Nota: la casilla es la de ARCA, que solo aparece con fines comerciales (9.2); Figma y el prototipo son pantallas con fines, y la captura de DEV (01/12) es anterior a ese cambio. Ver también 9.3 | **DEV** (quitar el ícono de la Error Box) |
@@ -182,6 +181,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 
 ## Ya no aplica (18/12)
 
+- **1.7** Título de la tarjeta del artículo: se omite; la diferencia («--Remaches») se debe al nombre de la posición arancelaria (decisión del usuario del 18/12).
 - **1.30, 1.34, 2.12, 3.8, 4.6, 5.1, 5.6 y 5.14:** no aplican o no son relevantes (decisión del usuario del 18/12).
 - **1.33** Documento con Zonos: depende de cómo se interactúa con los inputs, y Figma es estático.
 - **3.3** Rótulo del peso de los artículos: mezcla el estado vacío con el completo; ya se trató en otros puntos.
@@ -199,7 +199,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 
 | | DEV | Pedir a DEV | Prototipo | Figma | A decidir / verificar |
 |---|---|---|---|---|---|
-| Declaración sin fines y estados | 6 | — | — | — | 2 |
+| Declaración sin fines y estados | 5 | — | — | — | 2 |
 | Agregar artículo sin fines | — | 2 | — | — | — |
 | Paquete y panel de resumen | 4 | — | — | — | — |
 | Origen | 2 | 2 | — | — | — |
@@ -207,9 +207,9 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **24** | **12** | **7** | **3** | **7** |
+| **Total** | **23** | **12** | **7** | **3** | **7** |
 
-89 puntos de diseño (41 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+88 puntos de diseño (41 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 

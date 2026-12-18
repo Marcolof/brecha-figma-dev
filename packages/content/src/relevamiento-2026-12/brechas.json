@@ -190,32 +190,6 @@
       "observacion": "DEV ya suma las unidades: con un artículo de cantidad 2, el resumen muestra 2. Coincide en los tres."
     },
     {
-      "num": "1.7",
-      "tab": "alta",
-      "group": "Declaración sin fines comerciales",
-      "title": "Título de la tarjeta del artículo",
-      "figma": {
-        "state": "ref",
-        "text": "Descripción del usuario («Remera de algodón»)",
-        "image": "figma/g05-decl-sin-zonos-filled-11695-15088.png"
-      },
-      "dev": {
-        "state": "diff",
-        "text": "Texto de VUCE con guiones («--Remaches») (dev2 04/12)",
-        "image": "dev/e09-declaracion-con-articulo.jpg"
-      },
-      "proto": {
-        "state": "ok",
-        "text": "",
-        "image": "proto/p12-declaracion-con-articulo-pie.jpg"
-      },
-      "ref": "Figma",
-      "ajustar": "DEV",
-      "owners": [
-        "DEV"
-      ]
-    },
-    {
       "num": "1.8",
       "tab": "alta",
       "group": "Declaración sin fines comerciales",
