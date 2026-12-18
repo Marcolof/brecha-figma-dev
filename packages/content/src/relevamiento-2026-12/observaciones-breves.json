@@ -1,7 +1,7 @@
 {
   "4.1": "Figma y el prototipo titulan el paso «Origen» y dejan «Remitente» como una subsección con el selector del domicilio. En la reunión del 15/12 DEV dijo que el paso volvió a llamarse «Remitente»; falta pedirle que use el título de Figma.",
   "4.2": "En Figma y en el prototipo, el nombre de quien envía se ve como texto fijo. En DEV es un campo gris deshabilitado, que parece editable.",
-  "4.4": "En DEV, el resumen de Origen muestra cada dato y su valor en la misma fila. Figma y el prototipo los apilan. DEV ya agrega la dirección de devolución.",
+  "4.4": "En DEV, el resumen de Origen muestra cada dato y su valor en la misma fila, y los valores largos se cortan sin salto de línea. Figma y el prototipo los apilan. DEV ya agrega la dirección de devolución.",
   "4.5": "Capital Federal: DEV ofrece una sola sucursal, «CENTRO POSTAL INTERNACIONAL»; el prototipo ofrece «CABA RETIRO (1001)». Buenos Aires: DEV ofrece Bahía Blanca, Campana, Colón, La Plata, Mar del Plata, Necochea, San Nicolás y San Pedro. Falta que DEV confirme la regla y los nombres.",
   "1.13": "El bloque del switch y el link «Información a tener en cuenta» se ven igual en los tres: link en azul, 16 medium, con flecha.",
   "3.10": "El resumen de Paquete muestra el peso con tres decimales en los tres (por ejemplo «12,000 kg»). Figma se ajustó.",
@@ -26,5 +26,7 @@
   "5.11": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea. En DEV, una ciudad escrita a mano no se acepta («Ingresá la ciudad»): espera que se elija de una lista.",
   "5.13": "Se adopta el formato de DEV: dato y valor en la misma fila (D-55). Figma y el prototipo se alinearon el 18/12; los tres coinciden.",
   "9.3": "El texto del error de la casilla de ARCA ya está definido: «Debés aceptar la Declaración Jurada para continuar.». Figma y el prototipo dejan «Siguiente» activo y muestran el error al presionarlo; DEV deshabilita «Siguiente» hasta marcar la casilla.",
-  "9.4": "El prototipo muestra «Derechos de exportación» en el formulario, pero no en el resumen de la Declaración. Figma y DEV sí lo muestran en el resumen."
+  "9.4": "El prototipo muestra «Derechos de exportación» en el formulario, pero no en el resumen de la Declaración. Figma y DEV sí lo muestran en el resumen.",
+  "4.7": "Figma y el prototipo tienen tres bloques: «Sucursal de imposición», «Remitente» (con selector de domicilio remitente/depósito) y «Devolución». DEV tiene un solo bloque «Remitente», con el selector de dirección de devolución. Lo decide el usuario.",
+  "4.8": "En Figma y el prototipo el orden es: nombre, sucursal de imposición, remitente y devolución. En DEV «Remitente» va primero y después la sucursal de imposición. Lo decide el usuario."
 }

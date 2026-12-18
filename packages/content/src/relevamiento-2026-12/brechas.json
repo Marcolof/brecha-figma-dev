@@ -920,8 +920,8 @@
       },
       "dev": {
         "state": "diff",
-        "text": "En la reunión del 15/12 QA volvió al título «Remitente» y desarrollo pidió que UX lo defina",
-        "image": "dev/e14-origen-inicial.jpg"
+        "text": "El título es «Remitente» (QA 18/12). En la reunión del 15/12 QA lo había vuelto a «Remitente» y desarrollo pidió que UX lo defina",
+        "image": "dev/q18-09-origen-caba-resumen-origen.jpg"
       },
       "proto": {
         "state": "ok",
@@ -947,8 +947,8 @@
       },
       "dev": {
         "state": "diff",
-        "text": "Campo deshabilitado (dev2 04/12)",
-        "image": "dev/e14-origen-inicial.jpg"
+        "text": "Campo gris deshabilitado (dev2 04/12; igual en QA 18/12)",
+        "image": "dev/q18-09-origen-caba-resumen-origen.jpg"
       },
       "proto": {
         "state": "ok",
@@ -974,8 +974,8 @@
       },
       "dev": {
         "state": "diff",
-        "text": "En filas, con nombre, dirección y dirección de devolución (QA 18/12; el 04/12 no tenía devolución)",
-        "image": "dev/q18-05-origen-buenos-aires-necochea.jpg"
+        "text": "En filas, con nombre, dirección y dirección de devolución (QA 18/12; el 04/12 no tenía devolución). Los valores largos se cortan sin salto de línea (por ejemplo, «GRAL. MANUEL BELGRANO 1341, MORENO, B»)",
+        "image": "dev/q18-09-origen-caba-resumen-origen.jpg"
       },
       "proto": {
         "state": "ok",
@@ -987,7 +987,7 @@
       "owners": [
         "DEV"
       ],
-      "observacion": "En DEV, el resumen de Origen muestra cada dato y su valor en la misma fila. Figma y el prototipo los apilan. DEV ya agrega la dirección de devolución."
+      "observacion": "En DEV, el resumen de Origen muestra cada dato y su valor en la misma fila, y los valores largos se cortan sin salto de línea. Figma y el prototipo los apilan. DEV ya agrega la dirección de devolución."
     },
     {
       "num": "4.5",
@@ -1002,7 +1002,7 @@
       "dev": {
         "state": "diff",
         "text": "Capital Federal: una sola sucursal, «CENTRO POSTAL INTERNACIONAL». Buenos Aires: Bahía Blanca, Campana, Colón, La Plata, Mar del Plata, Necochea, San Nicolás y San Pedro (QA 18/12). La regla no quedó clara en la reunión del 15/12",
-        "image": "dev/q18-06-origen-caba-centro-postal-internacional.jpg"
+        "image": "dev/q18-09-origen-caba-resumen-origen.jpg"
       },
       "proto": {
         "state": "ok",
@@ -1015,6 +1015,60 @@
         "Pedido"
       ],
       "observacion": "Capital Federal: DEV ofrece una sola sucursal, «CENTRO POSTAL INTERNACIONAL»; el prototipo ofrece «CABA RETIRO (1001)». Buenos Aires: DEV ofrece Bahía Blanca, Campana, Colón, La Plata, Mar del Plata, Necochea, San Nicolás y San Pedro. Falta que DEV confirme la regla y los nombres."
+    },
+    {
+      "num": "4.7",
+      "tab": "alta",
+      "group": "Origen",
+      "title": "Bloques de Remitente y Devolución",
+      "figma": {
+        "state": "ref",
+        "text": "Tres bloques: «Sucursal de imposición»; «Remitente», con el texto «Si no encuentran al destinatario…» y el selector «Domicilio remitente/depósito»; y «Devolución», con «Para productos ya entregados que el cliente devuelve.» y el selector «Domicilio de devolución» (11695:16283)",
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "Un solo bloque «Remitente»: el nombre, el texto «Si no encuentran al destinatario…» y el selector «Dirección de devolución». No tiene selector de remitente/depósito ni bloque «Devolución» (QA 18/12)",
+        "image": "dev/q18-09-origen-caba-resumen-origen.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual a Figma: Remitente y Devolución con sus selectores (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
+      },
+      "ref": "Figma, PM-06",
+      "ajustar": "A decidir (usuario)",
+      "owners": [
+        "Decidir"
+      ],
+      "observacion": "Figma y el prototipo tienen tres bloques: «Sucursal de imposición», «Remitente» (con selector de domicilio remitente/depósito) y «Devolución». DEV tiene un solo bloque «Remitente», con el selector de dirección de devolución. Lo decide el usuario."
+    },
+    {
+      "num": "4.8",
+      "tab": "alta",
+      "group": "Origen",
+      "title": "Orden de los bloques de Origen",
+      "figma": {
+        "state": "ref",
+        "text": "Nombre; «Sucursal de imposición» (con el mapa y «Utilizar esta sucursal…»); «Remitente»; «Devolución» (11695:16283)",
+        "image": "figma/g-origen-comercial-1812-11695-16283.png"
+      },
+      "dev": {
+        "state": "diff",
+        "text": "«Remitente» (nombre y dirección de devolución) primero y después «Sucursal de imposición» (QA 18/12)",
+        "image": "dev/q18-09-origen-caba-resumen-origen.jpg"
+      },
+      "proto": {
+        "state": "ok",
+        "text": "Igual a Figma (18/12)",
+        "image": "proto/r12b-origen-completo-1812.jpg"
+      },
+      "ref": "Figma",
+      "ajustar": "A decidir (usuario)",
+      "owners": [
+        "Decidir"
+      ],
+      "observacion": "En Figma y el prototipo el orden es: nombre, sucursal de imposición, remitente y devolución. En DEV «Remitente» va primero y después la sucursal de imposición. Lo decide el usuario."
     },
     {
       "num": "5.2",

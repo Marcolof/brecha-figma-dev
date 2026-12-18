@@ -79,10 +79,12 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 
 | N.º | Elemento | Figma | DEV | Prototipo | Referencia | Ajustar |
 |---|---|---|---|---|---|---|
-| 4.1 | Título del paso y subsección «Remitente» | Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito» (`11695:16283`) | ❌ En la reunión del 15/12 QA volvió al título «Remitente» y desarrollo pidió que UX lo defina | ✅ Título «Origen» y subsección «Remitente» (18/12) | D-39 | **Pedir a DEV** (D-39) |
-| 4.2 | Nombre del remitente | Dato fijo (texto) | ❌ Campo deshabilitado (dev2 04/12) | ✅ Texto fijo (18/12) | Figma | **DEV** |
-| 4.4 | Resumen › Origen | Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución (`11695:16283`) | ❌ En filas, con nombre, dirección y dirección de devolución (QA 18/12; el 04/12 no tenía devolución) | ✅ Apilado, con Dirección en lugar de «Sucursal de imposición» (18/12) | Figma, D-47 | **DEV** (apilar etiqueta y valor) |
+| 4.1 | Título del paso y subsección «Remitente» | Título «Origen»; subsección «Remitente» con el selector «Domicilio remitente/depósito» (`11695:16283`) | ❌ El título es «Remitente» (QA 18/12). En la reunión del 15/12 QA lo había vuelto a «Remitente» y desarrollo pidió que UX lo defina | ✅ Título «Origen» y subsección «Remitente» (18/12) | D-39 | **Pedir a DEV** (D-39) |
+| 4.2 | Nombre del remitente | Dato fijo (texto) | ❌ Campo gris deshabilitado (dev2 04/12; igual en QA 18/12) | ✅ Texto fijo (18/12) | Figma | **DEV** |
+| 4.4 | Resumen › Origen | Etiqueta arriba y valor abajo: nombre, dirección, remitente y devolución (`11695:16283`) | ❌ En filas, con nombre, dirección y dirección de devolución (QA 18/12; el 04/12 no tenía devolución). Los valores largos se cortan sin salto de línea (por ejemplo, «GRAL. MANUEL BELGRANO 1341, MORENO, B») | ✅ Apilado, con Dirección en lugar de «Sucursal de imposición» (18/12) | Figma, D-47 | **DEV** (apilar etiqueta y valor) |
 | 4.5 | Sucursales que se ofrecen | Solo sucursales con asiento aduanero (sin texto que lo explique) | ❌ Capital Federal: una sola sucursal, «CENTRO POSTAL INTERNACIONAL». Buenos Aires: Bahía Blanca, Campana, Colón, La Plata, Mar del Plata, Necochea, San Nicolás y San Pedro (QA 18/12). La regla no quedó clara en la reunión del 15/12 | ✅ Solo con asiento aduanero; en Capital Federal, «CABA RETIRO (1001)» (18/12) | D-42 | **Pedir a DEV** (D-42) |
+| 4.7 | Bloques de Remitente y Devolución | Tres bloques: «Sucursal de imposición»; «Remitente», con el texto «Si no encuentran al destinatario…» y el selector «Domicilio remitente/depósito»; y «Devolución», con «Para productos ya entregados que el cliente devuelve.» y el selector «Domicilio de devolución» (`11695:16283`) | ❌ Un solo bloque «Remitente»: el nombre, el texto «Si no encuentran al destinatario…» y el selector «Dirección de devolución». No tiene selector de remitente/depósito ni bloque «Devolución» (QA 18/12) | ✅ Igual a Figma: Remitente y Devolución con sus selectores (18/12) | Figma, PM-06 | **A decidir** (usuario) |
+| 4.8 | Orden de los bloques de Origen | Nombre; «Sucursal de imposición» (con el mapa y «Utilizar esta sucursal…»); «Remitente»; «Devolución» (`11695:16283`) | ❌ «Remitente» (nombre y dirección de devolución) primero y después «Sucursal de imposición» (QA 18/12) | ✅ Igual a Figma (18/12) | Figma | **A decidir** (usuario) |
 
 ## 5. Paso 4 · Destino (`16077:36396`)
 
@@ -202,14 +204,14 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Declaración sin fines y estados | 5 | — | — | — | 2 |
 | Agregar artículo sin fines | — | 2 | — | — | — |
 | Paquete y panel de resumen | 4 | — | — | — | — |
-| Origen | 2 | 2 | — | — | — |
+| Origen | 2 | 2 | — | — | 2 |
 | Destino | — | — | 1 | 1 | — |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 5 | 3 | 2 | 2 | 3 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **22** | **12** | **7** | **3** | **7** |
+| **Total** | **22** | **12** | **7** | **3** | **9** |
 
-88 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
+90 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 
 Resuelto desde el 04/12: «Editar» en la tarjeta (prototipo), modal de cambio de categoría (definido), ayudas de Destino y rótulo «País de destino» (definidos por PM-02, PM-03, PM-04 y PM-31), Calle y Altura, servicio fuera del resumen de Destino y un solo «Guardar» (DEV), servicios postales (DEV, PM-09) y fines comerciales sin el error 401 (QA).
 
