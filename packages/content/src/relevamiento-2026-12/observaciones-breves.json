@@ -36,5 +36,6 @@
   "7.12": "DEV pone «Volver a mis envíos» arriba del título y agrega debajo un resumen con Destinatario, Destino y Estado, que no va. Figma y el prototipo muestran solo el título y debajo «Volver a mis envíos».",
   "7.14": "DEV muestra «Ítems cotizados: 4» arriba de la tabla. Figma y el prototipo no lo muestran.",
   "7.15": "En la tabla del pago, DEV muestra el peso volumétrico (0,167 kg). Figma y el prototipo muestran «-». Como en el alta se siguió a DEV con el peso aforado, falta decidir qué se muestra acá.",
-  "7.16": "En DEV, «Precio total» queda a la izquierda, lejos del desglose. En Figma y el prototipo va debajo del desglose, alineado a la derecha, junto a «Pagar»."
+  "7.16": "En DEV, «Precio total» queda a la izquierda, lejos del desglose. En Figma y el prototipo va debajo del desglose, alineado a la derecha, junto a «Pagar».",
+  "2.5": "Cambio de alto impacto (D-56): con posición arancelaria VUCE, el paso 2 pide primero «Descripción del artículo» (obligatoria, hasta 100 caracteres), porque el nombre de VUCE es poco legible. Esa descripción es el nombre del artículo en la tarjeta, en Gestionar y en los envíos. Figma y el prototipo ya lo tienen; DEV todavía usa el texto de VUCE."
 }

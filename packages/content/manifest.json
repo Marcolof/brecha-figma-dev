@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T18:42:28.897Z",
+  "syncedAt": "2026-12-18T19:19:18.944Z",
   "sources": [
     "auditoria-brecha",
     "design-system-handoff",
@@ -320,6 +320,9 @@
     "relevamiento-2026-12/figma/g20-paquete-resumen-decimales-11695-15955.png",
     "relevamiento-2026-12/figma/g20b-paquete-resumen-3-decimales-1812-11695-15955.png",
     "relevamiento-2026-12/figma/g21-modal-articulo-sin-fines-1812-14529-27545.png",
+    "relevamiento-2026-12/figma/g22-modal-vuce-paso2-descripcion-1812-14914-4292.png",
+    "relevamiento-2026-12/figma/g23-modal-vuce-paso2-descripcion-completo-1812-16383-58123.png",
+    "relevamiento-2026-12/figma/g24-modal-vuce-paso2-descripcion-responsive-1812-16452-46634.png",
     "relevamiento-2026-12/observaciones-breves.json",
     "relevamiento-2026-12/proto/p-resumen-chevron-lucide-vercel-1812.png",
     "relevamiento-2026-12/proto/p01-declaracion-al-entrar-modal.jpg",
@@ -389,7 +392,10 @@
     "relevamiento-2026-12/proto/r18-mis-envios.jpg",
     "relevamiento-2026-12/proto/r19-mis-envios-sin-zonos.jpg",
     "relevamiento-2026-12/proto/r20-menu-fila.jpg",
+    "relevamiento-2026-12/proto/r20-modal-vuce-paso2-descripcion-local-1812.jpg",
+    "relevamiento-2026-12/proto/r20b-modal-vuce-paso2-descripcion-vercel-1812.jpg",
     "relevamiento-2026-12/proto/r21-modal-detalle.jpg",
+    "relevamiento-2026-12/proto/r21-tarjeta-nombre-descripcion-local-1812.jpg",
     "relevamiento-2026-12/proto/r22-gestionar-pago-sin-zonos.jpg",
     "relevamiento-2026-12/proto/r22b-gestionar-pago-sin-zonos-vercel-1812.jpg",
     "relevamiento-2026-12/proto/r23-gestionar-factura-e.jpg",

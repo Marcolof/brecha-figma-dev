@@ -2315,27 +2315,28 @@
       "num": "2.5",
       "tab": "con-fines",
       "group": "Agregar artículo con fines · VUCE",
-      "title": "Descripción al elegir una sugerencia",
+      "title": "Descripción del artículo (paso 2 «Datos del artículo», D-56)",
       "figma": {
-        "state": "ref",
-        "text": "Pasa al texto de VUCE (03 · Nivel 1)",
-        "image": "figma/f08-modal-articulo-12795-20185.png"
+        "state": "ok",
+        "text": "Primer campo «Descripción del artículo», obligatorio, hasta 100 caracteres. Ayuda: «Describí el artículo con detalle (hasta 100 caracteres). Quien envía es responsable de que la descripción coincida con la posición arancelaria.» Error si queda vacío: «Ingresá la descripción del artículo.» Es el nombre del artículo en la tarjeta, en Gestionar y en los envíos (14534:32859, 18/12)",
+        "image": "figma/g23-modal-vuce-paso2-descripcion-completo-1812-16383-58123.png"
       },
       "dev": {
         "state": "diff",
-        "text": "Igual, pero con guiones («--Remaches»)",
+        "text": "No lo pide: el nombre del artículo es el texto de VUCE, con guiones («--Remaches») (dev2 04/12)",
         "image": "dev/e06-articulo-niveles.jpg"
       },
       "proto": {
         "state": "ok",
-        "text": "",
-        "image": "proto/p06-articulo-niveles.jpg"
+        "text": "Igual a Figma; la tarjeta usa la descripción como nombre (publicado en Vercel, 18/12)",
+        "image": "proto/r20b-modal-vuce-paso2-descripcion-vercel-1812.jpg"
       },
-      "ref": "Figma",
-      "ajustar": "DEV (quitar los guiones)",
+      "ref": "Decisión del usuario del 18/12 (D-56)",
+      "ajustar": "DEV (sumar el campo y usarlo como nombre del artículo)",
       "owners": [
         "DEV"
-      ]
+      ],
+      "observacion": "Cambio de alto impacto (D-56): con posición arancelaria VUCE, el paso 2 pide primero «Descripción del artículo» (obligatoria, hasta 100 caracteres), porque el nombre de VUCE es poco legible. Esa descripción es el nombre del artículo en la tarjeta, en Gestionar y en los envíos. Figma y el prototipo ya lo tienen; DEV todavía usa el texto de VUCE."
     },
     {
       "num": "2.6",

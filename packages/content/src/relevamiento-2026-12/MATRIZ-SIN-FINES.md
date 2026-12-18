@@ -165,7 +165,7 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | 2.2 | Estado inicial | Ilustración de lupa, «Todavía no hay resultados» y ayuda «Ej.: Remera» | ✅ | ❌ Tiene la ayuda pero no la ilustración (17/12) | Figma | **Prototipo** |
 | 2.3 | Ícono junto a «Agregar artículo» | ⓘ | ✅ ⓘ | ❌ «!» (17/12) | Figma | **Prototipo** |
 | 2.4 | «Todavía no hay resultados» con sugerencias a la vista | No se muestra | ✅ | ❌ Se muestra debajo de la lista (01/12) | Figma | **Prototipo** |
-| 2.5 | Descripción al elegir una sugerencia | Pasa al texto de VUCE (03 · Nivel 1) | ❌ Igual, pero con guiones («--Remaches») | ✅ | Figma | **DEV** (quitar los guiones) |
+| 2.5 | Descripción del artículo (paso 2 «Datos del artículo», D-56) | ✅ Primer campo «Descripción del artículo», obligatorio, hasta 100 caracteres. Ayuda: «Describí el artículo con detalle (hasta 100 caracteres). Quien envía es responsable de que la descripción coincida con la posición arancelaria.» Error si queda vacío: «Ingresá la descripción del artículo.» Es el nombre del artículo en la tarjeta, en Gestionar y en los envíos (`14534:32859`, 18/12) | ❌ No lo pide: el nombre del artículo es el texto de VUCE, con guiones («--Remaches») (dev2 04/12) | ✅ Igual a Figma; la tarjeta usa la descripción como nombre (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-56) | **DEV** (sumar el campo y usarlo como nombre del artículo) |
 | 2.6 | Paso 2: subtítulo «Datos del artículo» | Sí | ❌ Solo en el rótulo del paso («Paso 2 de 2 · Datos del artículo») | ✅ | Figma | **DEV** |
 | 2.7 | Paso 2: ayuda del peso | «Hasta 3 decimales. Ej.: 0.582» | ❌ No | ✅ Sí | Figma, D-17, D-24 | **DEV** |
 | 2.8 | «Precio total en dólares» | Con tilde | ❌ «dolares» | ✅ | Figma | **DEV** |
