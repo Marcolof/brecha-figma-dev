@@ -99,7 +99,7 @@ Estado de cada lado: ✅ coincide con la referencia · ❌ difiere · — no apl
 | 5.8 | Resumen › Destino: datos | País de destino, Ciudad, Dirección | ✅ Sin «Servicio postal» (QA 17/12) | ✅ | Figma | — (resuelto en DEV) |
 | 5.9 | «N.º de orden» y datos de ejemplo precargados | No | ✅ | ✅ | Figma | — (resuelto en DEV) |
 | 5.10 | «Guardar» sin aceptar la casilla de Destino | ✅ Error Box: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.» (`16371:39823`, 18/12) | ✅ Mismo texto (dev2 04/12) | ✅ Mismo texto (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-54): se usa el texto de DEV | — |
-| 5.11 | Provincia / estado y Ciudad (pendiente, alto impacto) | Campos de texto | ✅ Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50). En DEV (QA 18/12), una ciudad escrita a mano no se acepta: aparece «Ingresá la ciudad» y espera que se la elija de una lista | ❌ Campos de texto | Decisión del usuario del 18/12: se hace como DEV (listas) | **Figma** y **prototipo** (pasar a listas, como DEV). Pendiente de alto impacto: toca muchas pantallas; próxima tarea |
+| 5.11 | Provincia / estado y Ciudad (alto impacto) | ✅ Provincia es un select; Ciudad deshabilitada hasta elegir la provincia, y después un buscador con la lista de ciudades y «Otros» (`17139:57382`, nota para desarrollo `17139:57872`; 12 pantallas de Destino actualizadas, 18/12) | ✅ Provincia / estado es un select y Ciudad dice «Elegí provincia primero» hasta elegirla. Después Ciudad es un buscador («Escribí para buscar») con las ciudades de esa provincia y «Otros» al final. Sin coincidencias: «Sin coincidencias. Podés elegir «Otros».». Con «Otros», el campo pasa a «Ciudad (otros)», acepta texto libre y aparece «Volver al catálogo de ciudades». Si cambia la provincia, Ciudad se vacía (QA 18/12) | ✅ Igual a DEV (prototipo local, 18/12; todavía no publicado en Vercel) | Decisión del usuario del 18/12: se adopta el comportamiento de DEV | **Prototipo** (publicar en Vercel) |
 | 5.12 | Un solo «Guardar» | «Guardar» en el resumen y «Atrás» en el pie | ✅ (QA 17/12) | ✅ (17/12) | D-39 | — |
 | 5.13 | Resumen › Destino: formato | ✅ En filas: dato a la izquierda y valor a la derecha; si el valor es largo, salta de línea (`5638:15681`, 18/12) | ✅ En filas, con el mismo formato (QA 18/12) | ✅ En filas, igual a Figma (publicado en Vercel, 18/12) | Decisión del usuario del 18/12 (D-55): se adopta el formato de DEV | — |
 
@@ -209,11 +209,11 @@ Desde D-40 (16/12) el modal de dos pasos con VUCE es solo para envíos con fines
 | Agregar artículo sin fines | — | 2 | — | — | — |
 | Paquete y panel de resumen | 5 | — | — | — | — |
 | Origen | 2 | 2 | — | — | 2 |
-| Destino | — | — | 1 | 1 | — |
+| Destino | — | — | 1 | — | — |
 | Mis envíos | — | 3 | — | — | 1 |
 | Gestionar sin fines | 7 | 3 | 2 | 2 | 4 |
 | Con fines (alta, VUCE y Gestionar) | 6 | 2 | 4 | — | 1 |
-| **Total** | **25** | **12** | **7** | **3** | **10** |
+| **Total** | **25** | **12** | **7** | **2** | **10** |
 
 94 puntos de diseño (42 coinciden; algunos con una verificación pendiente anotada en «Ajustar») y 6 problemas del ambiente. Cuenta los puntos que piden ajuste en cada lado; un punto puede sumar en más de una columna.
 

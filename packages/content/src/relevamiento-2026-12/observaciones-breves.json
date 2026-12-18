@@ -23,7 +23,7 @@
   "5.5": "El prototipo ya suma «Hasta X kg» en cada servicio, como Figma y DEV. Coincide en los tres.",
   "5.7": "Se usa el texto de DEV, sin título: «Acepto que Correo Argentino realice todos los pasos correspondientes para brindar el servicio de entrega de este envío.». Coincide en los tres.",
   "5.10": "El error de esa casilla usa el texto de DEV: «Debés aceptar que Correo Argentino realice todos los pasos del servicio de entrega para continuar.». Coincide en los tres.",
-  "5.11": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea. En DEV, una ciudad escrita a mano no se acepta («Ingresá la ciudad»): espera que se elija de una lista.",
+  "5.11": "Se adoptó el comportamiento de DEV: Provincia es un select y Ciudad, un buscador con las ciudades de esa provincia, con «Otros» para escribirla a mano. Figma ya lo tiene en las 12 pantallas de Destino. El prototipo lo tiene en local; falta publicarlo en Vercel.",
   "5.13": "Se adopta el formato de DEV: dato y valor en la misma fila (D-55). Figma y el prototipo se alinearon el 18/12; los tres coinciden.",
   "9.3": "El texto del error de la casilla de ARCA ya está definido: «Debés aceptar la Declaración Jurada para continuar.». Figma y el prototipo dejan «Siguiente» activo y muestran el error al presionarlo; DEV deshabilita «Siguiente» hasta marcar la casilla.",
   "9.4": "El prototipo muestra «Derechos de exportación» en el formulario, pero no en el resumen de la Declaración. Figma y DEV sí lo muestran en el resumen.",

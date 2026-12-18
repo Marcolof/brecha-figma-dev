@@ -1312,29 +1312,28 @@
       "num": "5.11",
       "tab": "alta",
       "group": "Destino",
-      "title": "Provincia / estado y Ciudad (pendiente, alto impacto)",
+      "title": "Provincia / estado y Ciudad (alto impacto)",
       "figma": {
-        "state": "ref",
-        "text": "Campos de texto",
-        "image": "figma/g09-destino-16077-36396.png"
+        "state": "ok",
+        "text": "Provincia es un select; Ciudad deshabilitada hasta elegir la provincia, y después un buscador con la lista de ciudades y «Otros» (17139:57382, nota para desarrollo 17139:57872; 12 pantallas de Destino actualizadas, 18/12)",
+        "image": "figma/g26-destino-ciudad-busqueda-lista-1812-17139-57382.png"
       },
       "dev": {
         "state": "ok",
-        "text": "Listas: «Seleccione» y Ciudad deshabilitada hasta elegir provincia (QA 17/12). En la reunión del 15/12 DEV dijo que pasan a selectores, con «Otros» en Ciudad. Si quedan listas, sin valor llevan el label adentro (D-50). En DEV (QA 18/12), una ciudad escrita a mano no se acepta: aparece «Ingresá la ciudad» y espera que se la elija de una lista",
-        "image": "dev/q17-07-destino-zonos.jpg"
+        "text": "Provincia / estado es un select y Ciudad dice «Elegí provincia primero» hasta elegirla. Después Ciudad es un buscador («Escribí para buscar») con las ciudades de esa provincia y «Otros» al final. Sin coincidencias: «Sin coincidencias. Podés elegir «Otros».». Con «Otros», el campo pasa a «Ciudad (otros)», acepta texto libre y aparece «Volver al catálogo de ciudades». Si cambia la provincia, Ciudad se vacía (QA 18/12)",
+        "image": "dev/q18-11-destino-ciudad-lista-por-estado.jpg"
       },
       "proto": {
-        "state": "diff",
-        "text": "Campos de texto",
-        "image": "proto/r13-destino-arriba.jpg"
+        "state": "ok",
+        "text": "Igual a DEV (prototipo local, 18/12; todavía no publicado en Vercel)",
+        "image": "proto/r22-destino-ciudad-lista-por-provincia-local-1812.jpg"
       },
-      "ref": "Decisión del usuario del 18/12: se hace como DEV (listas)",
-      "ajustar": "Figma y prototipo (pasar a listas, como DEV). Pendiente de alto impacto: toca muchas pantallas; próxima tarea",
+      "ref": "Decisión del usuario del 18/12: se adopta el comportamiento de DEV",
+      "ajustar": "Prototipo (publicar en Vercel)",
       "owners": [
-        "Prototipo",
-        "Figma"
+        "Prototipo"
       ],
-      "observacion": "Pendiente de alto impacto. Se hace como DEV, con listas para provincia y ciudad. Hay que cambiar muchas pantallas de Figma y del prototipo; queda como próxima tarea. En DEV, una ciudad escrita a mano no se acepta («Ingresá la ciudad»): espera que se elija de una lista."
+      "observacion": "Se adoptó el comportamiento de DEV: Provincia es un select y Ciudad, un buscador con las ciudades de esa provincia, con «Otros» para escribirla a mano. Figma ya lo tiene en las 12 pantallas de Destino. El prototipo lo tiene en local; falta publicarlo en Vercel."
     },
     {
       "num": "5.12",
